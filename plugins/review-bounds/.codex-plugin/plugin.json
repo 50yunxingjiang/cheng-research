@@ -1,0 +1,27 @@
+{
+  "name": "review-bounds",
+  "version": "0.1.0",
+  "description": "Plan fixed-size reviews and test how much a paired score could change before checking more records.",
+  "keywords": [
+    "sampling",
+    "review",
+    "confidence",
+    "quality-control",
+    "labels",
+    "paired-evaluation"
+  ],
+  "interface": {
+    "displayName": "复核有数 · Review Bounds",
+    "shortDescription": "Plan checks and compare scores",
+    "longDescription": "Choose how many records to prioritize while preserving a worst-case chance of hitting a fault. Compare two sets of equally weighted, binary-scored predictions under incomplete references and see which unresolved rows can still change the decision. If a statistical answer is acceptable, draw a separate uniform sample and compute a fixed-size confidence interval. Runs locally with Python 3.10 or later using the standard library. Works with inputs you choose. It does not adjudicate answers, assume a sensitivity rate, or contact a service.",
+    "category": "Data & Analytics",
+    "logo": "./assets/icon.png",
+    "composerIcon": "./assets/icon.png",
+    "defaultPrompt": [
+      "100 条记录只能查 50 条，若至少有 5 条错误，想有 95% 把握抽到一条，最多能预先指定几条？",
+      "Compare these two answer sets. Tell me whether the remaining labels could reverse the winner.",
+      "从我提供的两份预测中随机抽取 40 个分歧项，供一次固定样本量的人工复核。"
+    ]
+  },
+  "skills": "./skills/"
+}

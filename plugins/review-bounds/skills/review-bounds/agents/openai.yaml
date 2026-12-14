@@ -1,0 +1,4 @@
+interface:
+  display_name: "复核有数 · Review Bounds"
+  short_description: "Plan a sample or compare paired scores"
+  default_prompt: "用 $review-bounds 算出这次抽查方案或配对分差的可靠范围，并说明哪些条件还需要核实。"

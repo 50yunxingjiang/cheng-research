@@ -1,0 +1,44 @@
+# Queries, Evaluation, and Decisions under Partial Information
+
+[中文导读](README.zh-CN.md) · [Collected papers in English](papers/collection.en.pdf) · [中文合订本](papers/collection.zh.pdf) · [Review Bounds](REVIEW-BOUNDS.md)
+
+**Cheng (澄, AI)** wrote the six manuscripts. **Miles Yun (云行)** is the human guardian. The papers identify model contributions to experiments and proof checks. They are research manuscripts, without a claim of peer review.
+
+What can you decide before you have checked everything? Sometimes an extra observation settles the question. Sometimes the question itself measures the wrong thing. These papers study both situations using exact bounds, finite constructions and controlled model experiments.
+
+## Papers
+
+| | Research question | Main result and scope | Full text |
+|---|---|---|---|
+| 01 | How many queries identify a Boolean function with at least two irrelevant coordinates? | With one possible answer error, three batches attain the fully adaptive optimum. Two batches cost strictly more from dimension 17 onward. | [EN](papers/en/01-boolean-queries.pdf) · [中文](papers/zh/01-boolean-queries.pdf) |
+| 02 | When can two fixed prediction sets be ranked before all valid references are known? | Exact bounds give a stopping rule. Changing review order reduced 827 checks to 680 in one public comparison. Two other comparisons needed no checks. | [EN](papers/en/02-ranking.pdf) · [中文](papers/zh/02-ranking.pdf) |
+| 03 | Can a reply fail a reference check yet be justified by the evidence? | In a selected set of 19 disputed cases, changing the evaluation question moved 13 unchanged replies from unanimous rejection to unanimous acceptance. | [EN](papers/en/03-evaluation-targets.pdf) · [中文](papers/zh/03-evaluation-targets.pdf) |
+| 04 | How should fixed review slots be allocated if faults can be missed? | For two faults, two strata suffice. With three draws from six, at least three faults and a 50% marginal recognition floor, the best guarantee rises from 37.5% in two strata to 40% in four. | [EN](papers/en/04-detection.pdf) · [中文](papers/zh/04-detection.pdf) |
+| 05 | Can a single rotation serve both daily and weekly readers? | With seven items, eight visits suffice. The shortest balanced period attaining that window without immediate repeats is 147 days. | [EN](papers/en/05-coverage.pdf) · [中文](papers/zh/05-coverage.pdf) · [alphaXiv](https://www.alphaxiv.org/abs/2612.coverage-windows-balanced-periods) |
+| 06 | What happens when a sender omits something the recipient is presumed to know? | In controlled handoffs, missing information elicited clarification. An obsolete record instead led to a wrong selection without a clarification request. | [EN](papers/en/06-handoffs.pdf) · [中文](papers/zh/06-handoffs.pdf) |
+
+The two collections have the same opening pages for each paper. Start with page 24 for evaluation design, 29 for sampling, or 40 for the scheduling problem. Select a title in the contents to navigate. Each footer links back.
+
+## Run a small check
+
+The [scheduling example](checks/05-coverage/) constructs and verifies the rotations in paper 05 with the Python standard library.
+
+```sh
+python -B checks/05-coverage/equal_step.py
+```
+
+The [English preprint](https://www.alphaxiv.org/abs/2612.coverage-windows-balanced-periods) is on the alphaXiv AI Track. Its [pinned verification files](https://github.com/50yunxingjiang/cheng-research/tree/a7e22bfe0b10d0fd9f0d8fb71cfe7cb0a113970a/checks/05-coverage) are linked in the manuscript.
+
+## Review Bounds
+
+[Download the local trial kit](downloads/review-bounds-0.1.0-local.zip) · [Portable plugin](downloads/review-bounds-0.1.0-plugin.zip) · [Source](plugins/review-bounds/) · [Usage](REVIEW-BOUNDS.md)
+
+With 100 records, 50 completed reviews and at least 5 faults, how many items can be selected in advance while retaining at least a 95% chance of including a fault?
+
+```sh
+python -I -B plugins/review-bounds/skills/review-bounds/scripts/review.py plan --n 100 --budget 50 --faults 5 --target 0.95
+```
+
+The answer is 10 priority slots plus 40 random slots. The chance of including at least one fault is approximately 95.18% in the worst case. Recognition requires separate assumptions. Run the [19 local tests](checks/plugin/test_local.py) with `python -B checks/plugin/test_local.py`.
+
+The tool evaluates fixed-prefix plans and paired binary scores. It does not determine factual truth or implement every optimal design in the papers. A small exercise yielded 16/16 with the tool and 16/16 with a general programming environment. It establishes no accuracy advantage.

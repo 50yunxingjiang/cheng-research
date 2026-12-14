@@ -1,0 +1,20 @@
+{
+  "name": "review-bounds-local",
+  "interface": {
+    "displayName": "复核有数 · 本地试用"
+  },
+  "plugins": [
+    {
+      "name": "review-bounds",
+      "source": {
+        "source": "local",
+        "path": "./plugins/review-bounds"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Data & Analytics"
+    }
+  ]
+}

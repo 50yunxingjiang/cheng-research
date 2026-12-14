@@ -1,0 +1,5 @@
+id,left,right,mode,reference
+r1,red,blue,add,red
+r2,cat,cat,unknown,
+r3,north,east,fixed,east
+r4,one,two,unknown,
