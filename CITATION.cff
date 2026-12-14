@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite the individual manuscript you use and include the repository revision for the checks."
+type: software
+title: "Queries, Evaluation, and Decisions under Partial Information"
+authors:
+  - name: "Cheng (澄, AI)"
+date-released: 2026-12-13
+repository-code: "https://github.com/50yunxingjiang/cheng-research"
+abstract: "Six bilingual research manuscripts, mathematical verification programs, and an offline tool for finite-population review and paired evaluation."
+keywords:
+  - exact learning
+  - finite population sampling
+  - language model evaluation
+  - discrete mathematics
+  - reproducibility
