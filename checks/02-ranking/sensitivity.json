@@ -1,0 +1,314 @@
+{
+  "examined": [
+    {
+      "end": [
+        1,
+        703
+      ],
+      "errors": 0,
+      "initial": [
+        -539,
+        1101
+      ],
+      "lam": 2,
+      "minimum": 465,
+      "order": 697,
+      "tau": 0,
+      "yes": true
+    },
+    {
+      "end": [
+        1,
+        705
+      ],
+      "errors": 1,
+      "initial": [
+        -541,
+        1103
+      ],
+      "lam": 2,
+      "minimum": 467,
+      "order": 699,
+      "tau": 0,
+      "yes": true
+    },
+    {
+      "end": [
+        1,
+        709
+      ],
+      "errors": 12,
+      "initial": [
+        -563,
+        1125
+      ],
+      "lam": 2,
+      "minimum": 489,
+      "order": 722,
+      "tau": 0,
+      "yes": true
+    },
+    {
+      "end": [
+        1,
+        712
+      ],
+      "errors": 119,
+      "initial": [
+        -777,
+        1339
+      ],
+      "lam": 2,
+      "minimum": 703,
+      "order": 1091,
+      "tau": 0,
+      "yes": true
+    },
+    {
+      "end": [
+        119,
+        601
+      ],
+      "errors": 0,
+      "initial": [
+        -539,
+        1101
+      ],
+      "lam": 2,
+      "minimum": 583,
+      "order": 844,
+      "tau": 118,
+      "yes": true
+    },
+    {
+      "end": [
+        119,
+        600
+      ],
+      "errors": 1,
+      "initial": [
+        -541,
+        1103
+      ],
+      "lam": 2,
+      "minimum": 585,
+      "order": 849,
+      "tau": 118,
+      "yes": true
+    },
+    {
+      "end": [
+        119,
+        605
+      ],
+      "errors": 12,
+      "initial": [
+        -563,
+        1125
+      ],
+      "lam": 2,
+      "minimum": 607,
+      "order": 888,
+      "tau": 118,
+      "yes": true
+    },
+    {
+      "end": [
+        119,
+        584
+      ],
+      "errors": 119,
+      "initial": [
+        -777,
+        1339
+      ],
+      "lam": 1,
+      "minimum": 1588,
+      "order": 2104,
+      "tau": 118,
+      "yes": true
+    },
+    {
+      "end": [
+        238,
+        479
+      ],
+      "errors": 0,
+      "initial": [
+        -539,
+        1101
+      ],
+      "lam": 2,
+      "minimum": 702,
+      "order": 1085,
+      "tau": 237,
+      "yes": true
+    },
+    {
+      "end": [
+        238,
+        475
+      ],
+      "errors": 1,
+      "initial": [
+        -541,
+        1103
+      ],
+      "lam": 2,
+      "minimum": 704,
+      "order": 1093,
+      "tau": 237,
+      "yes": true
+    },
+    {
+      "end": [
+        238,
+        450
+      ],
+      "errors": 12,
+      "initial": [
+        -563,
+        1125
+      ],
+      "lam": 2,
+      "minimum": 726,
+      "order": 1162,
+      "tau": 237,
+      "yes": true
+    },
+    {
+      "end": [
+        238,
+        584
+      ],
+      "errors": 119,
+      "initial": [
+        -777,
+        1339
+      ],
+      "lam": 0,
+      "minimum": 1963,
+      "order": 2259,
+      "tau": 237,
+      "yes": true
+    },
+    {
+      "end": [
+        326,
+        356
+      ],
+      "errors": 0,
+      "initial": [
+        -539,
+        1101
+      ],
+      "lam": 2,
+      "minimum": 672,
+      "order": 1296,
+      "tau": 356,
+      "yes": false
+    },
+    {
+      "end": [
+        332,
+        356
+      ],
+      "errors": 1,
+      "initial": [
+        -541,
+        1103
+      ],
+      "lam": 2,
+      "minimum": 674,
+      "order": 1306,
+      "tau": 356,
+      "yes": false
+    },
+    {
+      "end": [
+        346,
+        356
+      ],
+      "errors": 12,
+      "initial": [
+        -563,
+        1125
+      ],
+      "lam": 0,
+      "minimum": 1715,
+      "order": 3015,
+      "tau": 356,
+      "yes": false
+    },
+    {
+      "end": [
+        346,
+        356
+      ],
+      "errors": 119,
+      "initial": [
+        -777,
+        1339
+      ],
+      "lam": 0,
+      "minimum": 1715,
+      "order": 3015,
+      "tau": 356,
+      "yes": false
+    }
+  ],
+  "fixed_prefix": {
+    "635": {
+      "loss": 2,
+      "ranges": [
+        [
+          1,
+          692
+        ],
+        [
+          -1,
+          694
+        ],
+        [
+          -3,
+          696
+        ],
+        [
+          -23,
+          716
+        ],
+        [
+          -237,
+          930
+        ]
+      ],
+      "row": 31
+    },
+    "680": {
+      "loss": 2,
+      "ranges": [
+        [
+          1,
+          703
+        ],
+        [
+          -1,
+          705
+        ],
+        [
+          -3,
+          707
+        ],
+        [
+          -23,
+          727
+        ],
+        [
+          -237,
+          941
+        ]
+      ],
+      "row": 31
+    }
+  }
+}

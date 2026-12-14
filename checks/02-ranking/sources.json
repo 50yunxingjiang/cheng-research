@@ -1,0 +1,22 @@
+{
+  "dev": {
+    "url": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+    "sha256": "80a5225e94905956a6446d296ca1093975c4d3b3260f1d6c8f68bc2ab77182d8",
+    "bytes": 4370528
+  },
+  "BERT": {
+    "url": "https://rajpurkar.github.io/SQuAD-explorer/models/v2.0/BERT%20(single%20model)%20(Google%20AI%20Language).json",
+    "sha256": "d09f3ee9964cda5a651a029bb59137a8f0027219cbbd13ba9e63f51a9a793784",
+    "bytes": 565182
+  },
+  "BiDAF": {
+    "url": "https://rajpurkar.github.io/SQuAD-explorer/models/v2.0/BiDAF%20+%20Self%20Attention%20+%20ELMo%20(single%20model)%20(Allen%20Institute%20for%20Artificial%20Intelligence%20%5Bmodified%20by%20Stanford%5D).json",
+    "sha256": "94c1853faed88c8f101466219c149dd1a478d43e52935c940de35a57ae06501a",
+    "bytes": 485405
+  },
+  "nlnet": {
+    "url": "https://rajpurkar.github.io/SQuAD-explorer/models/v2.0/nlnet%20(single%20model)%20(Microsoft%20Research%20Asia).json",
+    "sha256": "c217f10d8c16c3e10f5cb1d1dd164501837382f7a00faf373df70aaf7dbd0dc0",
+    "bytes": 498727
+  }
+}

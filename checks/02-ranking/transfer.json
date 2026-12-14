@@ -1,0 +1,8000 @@
+{
+  "eligible": true,
+  "groups": {
+    "HotpotQA": {
+      "details": {
+        "DuoRC/HotpotQA": {
+          "best": 800,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -1210,
+              -744,
+              -1
+            ],
+            "hybrid": [
+              -911,
+              -744,
+              -1
+            ],
+            "original": [
+              -1122,
+              -744,
+              -1
+            ],
+            "width": [
+              -880,
+              -744,
+              -1
+            ]
+          },
+          "fraction": "171100/193",
+          "gains": [
+            167,
+            1543,
+            0
+          ],
+          "initial": [
+            -1543,
+            -744,
+            799
+          ],
+          "n": 1710,
+          "prefixes": 3323,
+          "queries": {
+            "challenger": 800,
+            "hybrid": 800,
+            "original": 888,
+            "width": 831
+          },
+          "target": -744,
+          "threshold": 800,
+          "uniform": 886.5284974093264,
+          "widths": [
+            1241,
+            1078,
+            632
+          ],
+          "worst": 967
+        },
+        "DuoRC/NaturalQuestionsShort": {
+          "best": 1161,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              60,
+              561
+            ],
+            "hybrid": [
+              1,
+              60,
+              527
+            ],
+            "original": [
+              1,
+              60,
+              121
+            ],
+            "width": [
+              1,
+              60,
+              115
+            ]
+          },
+          "fraction": "653256/407",
+          "gains": [
+            467,
+            1220,
+            0
+          ],
+          "initial": [
+            -1160,
+            60,
+            1339
+          ],
+          "n": 1687,
+          "prefixes": 5500,
+          "queries": {
+            "challenger": 1161,
+            "hybrid": 1161,
+            "original": 1601,
+            "width": 1573
+          },
+          "target": 60,
+          "threshold": 1161,
+          "uniform": 1605.0515970515971,
+          "widths": [
+            1264,
+            875,
+            812
+          ],
+          "worst": 1628
+        },
+        "DuoRC/NewsQA": {
+          "best": 1123,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -679,
+              -251,
+              -1
+            ],
+            "hybrid": [
+              -539,
+              -251,
+              -1
+            ],
+            "original": [
+              -446,
+              -251,
+              -1
+            ],
+            "width": [
+              -383,
+              -251,
+              -1
+            ]
+          },
+          "fraction": "311071/229",
+          "gains": [
+            288,
+            1373,
+            0
+          ],
+          "initial": [
+            -1371,
+            -251,
+            1122
+          ],
+          "n": 1661,
+          "prefixes": 4885,
+          "queries": {
+            "challenger": 1123,
+            "hybrid": 1123,
+            "original": 1356,
+            "width": 1279
+          },
+          "target": -251,
+          "threshold": 1123,
+          "uniform": 1358.3886462882097,
+          "widths": [
+            1290,
+            829,
+            832
+          ],
+          "worst": 1411
+        },
+        "DuoRC/QAMR": {
+          "best": 1053,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -778,
+              -345,
+              -1
+            ],
+            "hybrid": [
+              -574,
+              -345,
+              -1
+            ],
+            "original": [
+              -602,
+              -345,
+              -1
+            ],
+            "width": [
+              -477,
+              -345,
+              -1
+            ]
+          },
+          "fraction": "571077/466",
+          "gains": [
+            229,
+            1397,
+            0
+          ],
+          "initial": [
+            -1398,
+            -345,
+            1052
+          ],
+          "n": 1626,
+          "prefixes": 4489,
+          "queries": {
+            "challenger": 1053,
+            "hybrid": 1053,
+            "original": 1229,
+            "width": 1150
+          },
+          "target": -345,
+          "threshold": 1053,
+          "uniform": 1225.4871244635194,
+          "widths": [
+            1325,
+            802,
+            824
+          ],
+          "worst": 1282
+        },
+        "DuoRC/SQuAD": {
+          "best": 996,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -822,
+              -379,
+              -1
+            ],
+            "hybrid": [
+              -628,
+              -379,
+              -1
+            ],
+            "original": [
+              -641,
+              -379,
+              -1
+            ],
+            "width": [
+              -523,
+              -379,
+              -1
+            ]
+          },
+          "fraction": "1617504/1375",
+          "gains": [
+            249,
+            1374,
+            0
+          ],
+          "initial": [
+            -1374,
+            -379,
+            995
+          ],
+          "n": 1623,
+          "prefixes": 4274,
+          "queries": {
+            "challenger": 996,
+            "hybrid": 996,
+            "original": 1177,
+            "width": 1101
+          },
+          "target": -379,
+          "threshold": 996,
+          "uniform": 1176.3665454545455,
+          "widths": [
+            1328,
+            877,
+            746
+          ],
+          "worst": 1245
+        },
+        "DuoRC/SearchQA": {
+          "best": 1405,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              259,
+              711
+            ],
+            "hybrid": [
+              1,
+              259,
+              552
+            ],
+            "original": [
+              1,
+              259,
+              461
+            ],
+            "width": [
+              1,
+              259,
+              393
+            ]
+          },
+          "fraction": "2749585/1664",
+          "gains": [
+            293,
+            1663,
+            0
+          ],
+          "initial": [
+            -1404,
+            259,
+            1662
+          ],
+          "n": 1956,
+          "prefixes": 6033,
+          "queries": {
+            "challenger": 1405,
+            "hybrid": 1405,
+            "original": 1655,
+            "width": 1564
+          },
+          "target": 259,
+          "threshold": 1405,
+          "uniform": 1652.3948317307693,
+          "widths": [
+            995,
+            846,
+            1110
+          ],
+          "worst": 1698
+        },
+        "DuoRC/TriviaQA-web": {
+          "best": 1291,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              559,
+              1090
+            ],
+            "hybrid": [
+              1,
+              559,
+              751
+            ],
+            "original": [
+              1,
+              559,
+              964
+            ],
+            "width": [
+              1,
+              559,
+              704
+            ]
+          },
+          "fraction": "1318111/925",
+          "gains": [
+            192,
+            1849,
+            0
+          ],
+          "initial": [
+            -1290,
+            559,
+            1848
+          ],
+          "n": 2041,
+          "prefixes": 5341,
+          "queries": {
+            "challenger": 1291,
+            "hybrid": 1291,
+            "original": 1417,
+            "width": 1338
+          },
+          "target": 559,
+          "threshold": 1291,
+          "uniform": 1424.984864864865,
+          "widths": [
+            910,
+            944,
+            1097
+          ],
+          "worst": 1483
+        },
+        "HotpotQA/NaturalQuestionsShort": {
+          "best": 618,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              804,
+              1304
+            ],
+            "hybrid": [
+              1,
+              804,
+              995
+            ],
+            "original": [
+              1,
+              804,
+              1205
+            ],
+            "width": [
+              1,
+              804,
+              975
+            ]
+          },
+          "fraction": "166139/237",
+          "gains": [
+            191,
+            1421,
+            0
+          ],
+          "initial": [
+            -617,
+            804,
+            1540
+          ],
+          "n": 1612,
+          "prefixes": 2595,
+          "queries": {
+            "challenger": 618,
+            "hybrid": 618,
+            "original": 717,
+            "width": 638
+          },
+          "target": 804,
+          "threshold": 618,
+          "uniform": 701.0084388185654,
+          "widths": [
+            1339,
+            1067,
+            545
+          ],
+          "worst": 809
+        },
+        "HotpotQA/NewsQA": {
+          "best": 744,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              493,
+              936
+            ],
+            "hybrid": [
+              1,
+              493,
+              744
+            ],
+            "original": [
+              1,
+              493,
+              785
+            ],
+            "width": [
+              1,
+              493,
+              654
+            ]
+          },
+          "fraction": "1107072/1237",
+          "gains": [
+            251,
+            1236,
+            0
+          ],
+          "initial": [
+            -743,
+            493,
+            1238
+          ],
+          "n": 1487,
+          "prefixes": 3221,
+          "queries": {
+            "challenger": 744,
+            "hybrid": 744,
+            "original": 895,
+            "width": 834
+          },
+          "target": 493,
+          "threshold": 744,
+          "uniform": 894.965238480194,
+          "widths": [
+            1464,
+            993,
+            494
+          ],
+          "worst": 995
+        },
+        "HotpotQA/QAMR": {
+          "best": 718,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              399,
+              828
+            ],
+            "hybrid": [
+              1,
+              399,
+              652
+            ],
+            "original": [
+              1,
+              399,
+              663
+            ],
+            "width": [
+              1,
+              399,
+              550
+            ]
+          },
+          "fraction": "983660/1117",
+          "gains": [
+            253,
+            1116,
+            0
+          ],
+          "initial": [
+            -717,
+            399,
+            1115
+          ],
+          "n": 1369,
+          "prefixes": 3143,
+          "queries": {
+            "challenger": 718,
+            "hybrid": 718,
+            "original": 883,
+            "width": 820
+          },
+          "target": 399,
+          "threshold": 718,
+          "uniform": 880.626678603402,
+          "widths": [
+            1582,
+            906,
+            463
+          ],
+          "worst": 971
+        },
+        "HotpotQA/SQuAD": {
+          "best": 627,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              365,
+              747
+            ],
+            "hybrid": [
+              1,
+              365,
+              598
+            ],
+            "original": [
+              1,
+              365,
+              608
+            ],
+            "width": [
+              1,
+              365,
+              511
+            ]
+          },
+          "fraction": "768075/992",
+          "gains": [
+            233,
+            991,
+            0
+          ],
+          "initial": [
+            -626,
+            365,
+            991
+          ],
+          "n": 1224,
+          "prefixes": 2738,
+          "queries": {
+            "challenger": 627,
+            "hybrid": 627,
+            "original": 766,
+            "width": 714
+          },
+          "target": 365,
+          "threshold": 627,
+          "uniform": 774.2691532258065,
+          "widths": [
+            1727,
+            831,
+            393
+          ],
+          "worst": 860
+        },
+        "HotpotQA/SearchQA": {
+          "best": 856,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              1003,
+              1527
+            ],
+            "hybrid": [
+              1,
+              1003,
+              1168
+            ],
+            "original": [
+              1,
+              1003,
+              1442
+            ],
+            "width": [
+              1,
+              1003,
+              1130
+            ]
+          },
+          "fraction": "157504/169",
+          "gains": [
+            165,
+            1858,
+            0
+          ],
+          "initial": [
+            -855,
+            1003,
+            1857
+          ],
+          "n": 2023,
+          "prefixes": 3551,
+          "queries": {
+            "challenger": 856,
+            "hybrid": 856,
+            "original": 941,
+            "width": 894
+          },
+          "target": 1003,
+          "threshold": 856,
+          "uniform": 931.9763313609468,
+          "widths": [
+            928,
+            1334,
+            689
+          ],
+          "worst": 1021
+        },
+        "HotpotQA/TriviaQA-web": {
+          "best": 993,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              1303,
+              1879
+            ],
+            "hybrid": [
+              1,
+              1303,
+              1368
+            ],
+            "original": [
+              1,
+              1303,
+              1849
+            ],
+            "width": [
+              1,
+              1303,
+              1365
+            ]
+          },
+          "fraction": "2344473/2296",
+          "gains": [
+            65,
+            2295,
+            0
+          ],
+          "initial": [
+            -992,
+            1303,
+            2294
+          ],
+          "n": 2360,
+          "prefixes": 4009,
+          "queries": {
+            "challenger": 993,
+            "hybrid": 993,
+            "original": 1023,
+            "width": 996
+          },
+          "target": 1303,
+          "threshold": 993,
+          "uniform": 1021.1119337979094,
+          "widths": [
+            591,
+            1434,
+            926
+          ],
+          "worst": 1058
+        },
+        "NaturalQuestionsShort/NewsQA": {
+          "best": 1066,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -889,
+              -311,
+              -1
+            ],
+            "hybrid": [
+              -718,
+              -311,
+              -1
+            ],
+            "original": [
+              -557,
+              -311,
+              -1
+            ],
+            "width": [
+              -526,
+              -311,
+              -1
+            ]
+          },
+          "fraction": "1901744/1377",
+          "gains": [
+            407,
+            1376,
+            0
+          ],
+          "initial": [
+            -1493,
+            -311,
+            1065
+          ],
+          "n": 1783,
+          "prefixes": 4792,
+          "queries": {
+            "challenger": 1066,
+            "hybrid": 1066,
+            "original": 1398,
+            "width": 1258
+          },
+          "target": -311,
+          "threshold": 1066,
+          "uniform": 1381.0777051561365,
+          "widths": [
+            1168,
+            1008,
+            775
+          ],
+          "worst": 1473
+        },
+        "NaturalQuestionsShort/QAMR": {
+          "best": 1001,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -983,
+              -405,
+              -1
+            ],
+            "hybrid": [
+              -758,
+              -405,
+              -1
+            ],
+            "original": [
+              -719,
+              -405,
+              -1
+            ],
+            "width": [
+              -632,
+              -405,
+              -1
+            ]
+          },
+          "fraction": "1760759/1406",
+          "gains": [
+            353,
+            1405,
+            0
+          ],
+          "initial": [
+            -1525,
+            -405,
+            1000
+          ],
+          "n": 1758,
+          "prefixes": 4398,
+          "queries": {
+            "challenger": 1001,
+            "hybrid": 1001,
+            "original": 1265,
+            "width": 1127
+          },
+          "target": -405,
+          "threshold": 1001,
+          "uniform": 1252.3179231863442,
+          "widths": [
+            1193,
+            991,
+            767
+          ],
+          "worst": 1354
+        },
+        "NaturalQuestionsShort/SQuAD": {
+          "best": 770,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -921,
+              -439,
+              -1
+            ],
+            "hybrid": [
+              -701,
+              -439,
+              -1
+            ],
+            "original": [
+              -745,
+              -439,
+              -1
+            ],
+            "width": [
+              -633,
+              -439,
+              -1
+            ]
+          },
+          "fraction": "1132670/1209",
+          "gains": [
+            262,
+            1208,
+            0
+          ],
+          "initial": [
+            -1327,
+            -439,
+            769
+          ],
+          "n": 1470,
+          "prefixes": 3328,
+          "queries": {
+            "challenger": 770,
+            "hybrid": 770,
+            "original": 946,
+            "width": 838
+          },
+          "target": -439,
+          "threshold": 770,
+          "uniform": 936.8651778329198,
+          "widths": [
+            1481,
+            844,
+            626
+          ],
+          "worst": 1032
+        },
+        "NaturalQuestionsShort/SearchQA": {
+          "best": 1533,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              199,
+              661
+            ],
+            "hybrid": [
+              1,
+              199,
+              537
+            ],
+            "original": [
+              1,
+              199,
+              361
+            ],
+            "width": [
+              1,
+              199,
+              303
+            ]
+          },
+          "fraction": "1586655/866",
+          "gains": [
+            338,
+            1731,
+            0
+          ],
+          "initial": [
+            -1532,
+            199,
+            1611
+          ],
+          "n": 2069,
+          "prefixes": 6670,
+          "queries": {
+            "challenger": 1533,
+            "hybrid": 1533,
+            "original": 1833,
+            "width": 1767
+          },
+          "target": 199,
+          "threshold": 1533,
+          "uniform": 1832.1651270207851,
+          "widths": [
+            882,
+            995,
+            1074
+          ],
+          "worst": 1871
+        },
+        "NaturalQuestionsShort/TriviaQA-web": {
+          "best": 1549,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              499,
+              979
+            ],
+            "hybrid": [
+              1,
+              499,
+              669
+            ],
+            "original": [
+              1,
+              499,
+              857
+            ],
+            "width": [
+              1,
+              499,
+              611
+            ]
+          },
+          "fraction": "1717841/1024",
+          "gains": [
+            170,
+            2047,
+            0
+          ],
+          "initial": [
+            -1548,
+            499,
+            1927
+          ],
+          "n": 2217,
+          "prefixes": 6380,
+          "queries": {
+            "challenger": 1549,
+            "hybrid": 1549,
+            "original": 1671,
+            "width": 1607
+          },
+          "target": 499,
+          "threshold": 1549,
+          "uniform": 1677.5791015625,
+          "widths": [
+            734,
+            959,
+            1258
+          ],
+          "worst": 1719
+        },
+        "NewsQA/QAMR": {
+          "best": 948,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -459,
+              -94,
+              -1
+            ],
+            "hybrid": [
+              -411,
+              -94,
+              -1
+            ],
+            "original": [
+              -174,
+              -94,
+              -1
+            ],
+            "width": [
+              -181,
+              -94,
+              -1
+            ]
+          },
+          "fraction": "644166/521",
+          "gains": [
+            317,
+            1041,
+            0
+          ],
+          "initial": [
+            -1044,
+            -94,
+            947
+          ],
+          "n": 1358,
+          "prefixes": 4311,
+          "queries": {
+            "challenger": 948,
+            "hybrid": 948,
+            "original": 1233,
+            "width": 1178
+          },
+          "target": -94,
+          "threshold": 948,
+          "uniform": 1236.4030710172744,
+          "widths": [
+            1593,
+            725,
+            633
+          ],
+          "worst": 1265
+        },
+        "NewsQA/SQuAD": {
+          "best": 917,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -507,
+              -128,
+              -1
+            ],
+            "hybrid": [
+              -447,
+              -128,
+              -1
+            ],
+            "original": [
+              -237,
+              -128,
+              -1
+            ],
+            "width": [
+              -219,
+              -128,
+              -1
+            ]
+          },
+          "fraction": "113708/95",
+          "gains": [
+            319,
+            1044,
+            0
+          ],
+          "initial": [
+            -1046,
+            -128,
+            916
+          ],
+          "n": 1363,
+          "prefixes": 4170,
+          "queries": {
+            "challenger": 917,
+            "hybrid": 917,
+            "original": 1187,
+            "width": 1145
+          },
+          "target": -128,
+          "threshold": 917,
+          "uniform": 1196.9263157894736,
+          "widths": [
+            1588,
+            764,
+            599
+          ],
+          "worst": 1236
+        },
+        "NewsQA/SearchQA": {
+          "best": 1256,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              510,
+              1094
+            ],
+            "hybrid": [
+              1,
+              510,
+              817
+            ],
+            "original": [
+              1,
+              510,
+              862
+            ],
+            "width": [
+              1,
+              510,
+              683
+            ]
+          },
+          "fraction": "1301844/883",
+          "gains": [
+            307,
+            1765,
+            0
+          ],
+          "initial": [
+            -1255,
+            510,
+            1762
+          ],
+          "n": 2072,
+          "prefixes": 5394,
+          "queries": {
+            "challenger": 1256,
+            "hybrid": 1256,
+            "original": 1488,
+            "width": 1390
+          },
+          "target": 510,
+          "threshold": 1256,
+          "uniform": 1474.3420158550396,
+          "widths": [
+            879,
+            1127,
+            945
+          ],
+          "worst": 1563
+        },
+        "NewsQA/TriviaQA-web": {
+          "best": 1468,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              810,
+              1420
+            ],
+            "hybrid": [
+              1,
+              810,
+              946
+            ],
+            "original": [
+              1,
+              810,
+              1336
+            ],
+            "width": [
+              1,
+              810,
+              930
+            ]
+          },
+          "fraction": "104228/67",
+          "gains": [
+            136,
+            2277,
+            0
+          ],
+          "initial": [
+            -1467,
+            810,
+            2274
+          ],
+          "n": 2413,
+          "prefixes": 5976,
+          "queries": {
+            "challenger": 1468,
+            "hybrid": 1468,
+            "original": 1552,
+            "width": 1484
+          },
+          "target": 810,
+          "threshold": 1468,
+          "uniform": 1555.641791044776,
+          "widths": [
+            538,
+            1085,
+            1328
+          ],
+          "worst": 1604
+        },
+        "QAMR/SQuAD": {
+          "best": 882,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -377,
+              -34,
+              -1
+            ],
+            "hybrid": [
+              -363,
+              -34,
+              -1
+            ],
+            "original": [
+              -58,
+              -34,
+              -1
+            ],
+            "width": [
+              -60,
+              -34,
+              -1
+            ]
+          },
+          "fraction": "549045/458",
+          "gains": [
+            329,
+            915,
+            0
+          ],
+          "initial": [
+            -914,
+            -34,
+            881
+          ],
+          "n": 1244,
+          "prefixes": 4154,
+          "queries": {
+            "challenger": 882,
+            "hybrid": 882,
+            "original": 1201,
+            "width": 1185
+          },
+          "target": -34,
+          "threshold": 882,
+          "uniform": 1198.7882096069868,
+          "widths": [
+            1707,
+            693,
+            551
+          ],
+          "worst": 1211
+        },
+        "QAMR/SearchQA": {
+          "best": 1153,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              604,
+              1155
+            ],
+            "hybrid": [
+              1,
+              604,
+              834
+            ],
+            "original": [
+              1,
+              604,
+              995
+            ],
+            "width": [
+              1,
+              604,
+              755
+            ]
+          },
+          "fraction": "2291011/1757",
+          "gains": [
+            230,
+            1756,
+            0
+          ],
+          "initial": [
+            -1152,
+            604,
+            1756
+          ],
+          "n": 1986,
+          "prefixes": 4855,
+          "queries": {
+            "challenger": 1153,
+            "hybrid": 1153,
+            "original": 1313,
+            "width": 1232
+          },
+          "target": 604,
+          "threshold": 1153,
+          "uniform": 1303.9334092202619,
+          "widths": [
+            965,
+            1064,
+            922
+          ],
+          "worst": 1383
+        },
+        "QAMR/TriviaQA-web": {
+          "best": 1348,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              904,
+              1494
+            ],
+            "hybrid": [
+              1,
+              904,
+              1009
+            ],
+            "original": [
+              1,
+              904,
+              1435
+            ],
+            "width": [
+              1,
+              904,
+              1001
+            ]
+          },
+          "fraction": "794309/563",
+          "gains": [
+            105,
+            2251,
+            0
+          ],
+          "initial": [
+            -1347,
+            904,
+            2251
+          ],
+          "n": 2356,
+          "prefixes": 5463,
+          "queries": {
+            "challenger": 1348,
+            "hybrid": 1348,
+            "original": 1407,
+            "width": 1356
+          },
+          "target": 904,
+          "threshold": 1348,
+          "uniform": 1410.8507992895204,
+          "widths": [
+            595,
+            1114,
+            1242
+          ],
+          "worst": 1453
+        },
+        "SQuAD/SearchQA": {
+          "best": 1090,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              638,
+              1203
+            ],
+            "hybrid": [
+              1,
+              638,
+              902
+            ],
+            "original": [
+              1,
+              638,
+              1026
+            ],
+            "width": [
+              1,
+              638,
+              805
+            ]
+          },
+          "fraction": "45235/36",
+          "gains": [
+            264,
+            1727,
+            0
+          ],
+          "initial": [
+            -1089,
+            638,
+            1726
+          ],
+          "n": 1991,
+          "prefixes": 4638,
+          "queries": {
+            "challenger": 1090,
+            "hybrid": 1090,
+            "original": 1267,
+            "width": 1187
+          },
+          "target": 638,
+          "threshold": 1090,
+          "uniform": 1256.5277777777778,
+          "widths": [
+            960,
+            1167,
+            824
+          ],
+          "worst": 1354
+        },
+        "SQuAD/TriviaQA-web": {
+          "best": 1310,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              938,
+              1515
+            ],
+            "hybrid": [
+              1,
+              938,
+              1014
+            ],
+            "original": [
+              1,
+              938,
+              1471
+            ],
+            "width": [
+              1,
+              938,
+              1008
+            ]
+          },
+          "fraction": "380555/281",
+          "gains": [
+            76,
+            2247,
+            0
+          ],
+          "initial": [
+            -1309,
+            938,
+            2246
+          ],
+          "n": 2323,
+          "prefixes": 5294,
+          "queries": {
+            "challenger": 1310,
+            "hybrid": 1310,
+            "original": 1354,
+            "width": 1316
+          },
+          "target": 938,
+          "threshold": 1310,
+          "uniform": 1354.288256227758,
+          "widths": [
+            628,
+            1091,
+            1232
+          ],
+          "worst": 1386
+        },
+        "SearchQA/TriviaQA-web": {
+          "best": 1999,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              300,
+              835
+            ],
+            "hybrid": [
+              1,
+              300,
+              609
+            ],
+            "original": [
+              1,
+              300,
+              560
+            ],
+            "width": [
+              1,
+              300,
+              460
+            ]
+          },
+          "fraction": "5213392/2299",
+          "gains": [
+            309,
+            2298,
+            0
+          ],
+          "initial": [
+            -1998,
+            300,
+            2298
+          ],
+          "n": 2607,
+          "prefixes": 8424,
+          "queries": {
+            "challenger": 1999,
+            "hybrid": 1999,
+            "original": 2274,
+            "width": 2148
+          },
+          "target": 300,
+          "threshold": 1999,
+          "uniform": 2267.67812092214,
+          "widths": [
+            344,
+            918,
+            1689
+          ],
+          "worst": 2308
+        }
+      },
+      "empty": 0,
+      "multiple": 0,
+      "new": 0,
+      "requiresAll": [],
+      "systems": {
+        "DuoRC": {
+          "full": 1098,
+          "initial": 1098
+        },
+        "HotpotQA": {
+          "full": 1842,
+          "initial": 1842
+        },
+        "NaturalQuestionsShort": {
+          "full": 1038,
+          "initial": 1038
+        },
+        "NewsQA": {
+          "full": 1349,
+          "initial": 1349
+        },
+        "QAMR": {
+          "full": 1443,
+          "initial": 1443
+        },
+        "SQuAD": {
+          "full": 1477,
+          "initial": 1477
+        },
+        "SearchQA": {
+          "full": 839,
+          "initial": 839
+        },
+        "TriviaQA-web": {
+          "full": 539,
+          "initial": 539
+        }
+      },
+      "threshold": true,
+      "total": 2951,
+      "totals": {
+        "certified0": 0,
+        "challengerDelta": 0.0,
+        "changes": 0,
+        "first_behind": 0,
+        "informative": 51389,
+        "mincost": 30675,
+        "n": 28,
+        "prefixes": 131349,
+        "steps": {
+          "challenger": 30675,
+          "hybrid": 30675,
+          "original": 35937,
+          "width": 33950
+        },
+        "ties": 0,
+        "uniform": 35868.54468305935,
+        "uniformDelta": 0.14479385012551826,
+        "versus_uniform": {
+          "challenger": [
+            28,
+            0,
+            0
+          ],
+          "hybrid": [
+            28,
+            0,
+            0
+          ],
+          "original": [
+            10,
+            0,
+            18
+          ],
+          "width": [
+            28,
+            0,
+            0
+          ]
+        },
+        "worst": 37640
+      },
+      "worst": "HotpotQA/TriviaQA-web"
+    },
+    "NaturalQuestionsShort": {
+      "details": {
+        "DuoRC/HotpotQA": {
+          "best": 2053,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -1173,
+              -474,
+              -1
+            ],
+            "hybrid": [
+              -861,
+              -473,
+              -1
+            ],
+            "original": [
+              -868,
+              -484,
+              -1
+            ],
+            "width": [
+              -681,
+              -479,
+              -1
+            ]
+          },
+          "fraction": "32974622552660911685300637361315107360606864140199663741256439168/13802825121197869267542636149269532166416170696985348675767545",
+          "gains": [
+            408,
+            2509,
+            26
+          ],
+          "initial": [
+            -2538,
+            -477,
+            2078
+          ],
+          "n": 2943,
+          "prefixes": 8826,
+          "queries": {
+            "challenger": 2082,
+            "hybrid": 2083,
+            "original": 2394,
+            "width": 2263
+          },
+          "target": -483,
+          "threshold": 2079,
+          "uniform": 2388.9763336941583,
+          "widths": [
+            3475,
+            1270,
+            1673
+          ],
+          "worst": 2487
+        },
+        "DuoRC/NaturalQuestionsShort": {
+          "best": 1308,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -2561,
+              -1737,
+              -1
+            ],
+            "hybrid": [
+              -1960,
+              -1761,
+              -1
+            ],
+            "original": [
+              -2475,
+              -1742,
+              -1
+            ],
+            "width": [
+              -1944,
+              -1762,
+              -1
+            ]
+          },
+          "fraction": "69142184412688670599921445072864241367766849728347715/48499214933063302737784723638426398355461296680546",
+          "gains": [
+            246,
+            3015,
+            19
+          ],
+          "initial": [
+            -3081,
+            -1755,
+            1326
+          ],
+          "n": 3280,
+          "prefixes": 5439,
+          "queries": {
+            "challenger": 1345,
+            "hybrid": 1321,
+            "original": 1432,
+            "width": 1337
+          },
+          "target": -1727,
+          "threshold": 1327,
+          "uniform": 1425.6351264266025,
+          "widths": [
+            3138,
+            2153,
+            1127
+          ],
+          "worst": 1573
+        },
+        "DuoRC/NewsQA": {
+          "best": 2057,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -1310,
+              -567,
+              -1
+            ],
+            "hybrid": [
+              -973,
+              -575,
+              -1
+            ],
+            "original": [
+              -1017,
+              -569,
+              -1
+            ],
+            "width": [
+              -833,
+              -577,
+              -1
+            ]
+          },
+          "fraction": "2441425119790974735977010016573988720069303045538653453114237054933691/1014976840861595927291942379963470662733485256265562352595226890850",
+          "gains": [
+            436,
+            2598,
+            28
+          ],
+          "initial": [
+            -2663,
+            -580,
+            2084
+          ],
+          "n": 3062,
+          "prefixes": 8815,
+          "queries": {
+            "challenger": 2098,
+            "hybrid": 2090,
+            "original": 2393,
+            "width": 2230
+          },
+          "target": -570,
+          "threshold": 2085,
+          "uniform": 2405.3998293384625,
+          "widths": [
+            3356,
+            1377,
+            1685
+          ],
+          "worst": 2521
+        },
+        "DuoRC/QAMR": {
+          "best": 2278,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -992,
+              -291,
+              -1
+            ],
+            "hybrid": [
+              -783,
+              -291,
+              -1
+            ],
+            "original": [
+              -569,
+              -301,
+              -1
+            ],
+            "width": [
+              -498,
+              -299,
+              -1
+            ]
+          },
+          "fraction": "32364529171572471439584997418827697233399352069331423932278505723615767372701539/11824729600859358276524003158433760416606405747790249292518887163654394309800",
+          "gains": [
+            514,
+            2542,
+            34
+          ],
+          "initial": [
+            -2598,
+            -287,
+            2311
+          ],
+          "n": 3090,
+          "prefixes": 9951,
+          "queries": {
+            "challenger": 2308,
+            "hybrid": 2308,
+            "original": 2738,
+            "width": 2593
+          },
+          "target": -299,
+          "threshold": 2312,
+          "uniform": 2737.0206562034527,
+          "widths": [
+            3328,
+            1271,
+            1819
+          ],
+          "worst": 2826
+        },
+        "DuoRC/SQuAD": {
+          "best": 1871,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -1490,
+              -750,
+              -1
+            ],
+            "hybrid": [
+              -1076,
+              -751,
+              -1
+            ],
+            "original": [
+              -1281,
+              -758,
+              -1
+            ],
+            "width": [
+              -977,
+              -753,
+              -1
+            ]
+          },
+          "fraction": "854574058436271206116334588321833355511836506618768136794603375533157431/401581149802181117679149362268091059653877308097452518104286877943000",
+          "gains": [
+            348,
+            2599,
+            29
+          ],
+          "initial": [
+            -2633,
+            -752,
+            1899
+          ],
+          "n": 2976,
+          "prefixes": 7922,
+          "queries": {
+            "challenger": 1902,
+            "hybrid": 1901,
+            "original": 2115,
+            "width": 2000
+          },
+          "target": -758,
+          "threshold": 1900,
+          "uniform": 2128.0233368952563,
+          "widths": [
+            3442,
+            1420,
+            1556
+          ],
+          "worst": 2248
+        },
+        "DuoRC/SearchQA": {
+          "best": 2859,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              608,
+              1510
+            ],
+            "hybrid": [
+              1,
+              609,
+              1105
+            ],
+            "original": [
+              1,
+              618,
+              1108
+            ],
+            "width": [
+              1,
+              615,
+              847
+            ]
+          },
+          "fraction": "9192332619024957282477925913361331347561495765588450642420843879129328602813809/2775720519533512370712764280474570895053918774268905826157214332456842348656",
+          "gains": [
+            542,
+            3439,
+            31
+          ],
+          "initial": [
+            -2889,
+            627,
+            3518
+          ],
+          "n": 4012,
+          "prefixes": 12303,
+          "queries": {
+            "challenger": 2909,
+            "hybrid": 2908,
+            "original": 3316,
+            "width": 3166
+          },
+          "target": 612,
+          "threshold": 2890,
+          "uniform": 3311.6924252049052,
+          "widths": [
+            2406,
+            1617,
+            2395
+          ],
+          "worst": 3432
+        },
+        "DuoRC/TriviaQA-web": {
+          "best": 2641,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              205,
+              964
+            ],
+            "hybrid": [
+              1,
+              211,
+              842
+            ],
+            "original": [
+              1,
+              210,
+              391
+            ],
+            "width": [
+              1,
+              216,
+              372
+            ]
+          },
+          "fraction": "5016001372124527156191703136663644732913542387188022572422224958574583517009743/1527355105725038182983250171287596598050069223010487495756519593643989082700",
+          "gains": [
+            691,
+            2818,
+            31
+          ],
+          "initial": [
+            -2671,
+            238,
+            2909
+          ],
+          "n": 3540,
+          "prefixes": 11859,
+          "queries": {
+            "challenger": 2705,
+            "hybrid": 2699,
+            "original": 3282,
+            "width": 3169
+          },
+          "target": 209,
+          "threshold": 2672,
+          "uniform": 3284.1094735093857,
+          "widths": [
+            2878,
+            1500,
+            2040
+          ],
+          "worst": 3363
+        },
+        "HotpotQA/NaturalQuestionsShort": {
+          "best": 1193,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -1988,
+              -1249,
+              -1
+            ],
+            "hybrid": [
+              -1523,
+              -1260,
+              -1
+            ],
+            "original": [
+              -1860,
+              -1256,
+              -1
+            ],
+            "width": [
+              -1480,
+              -1262,
+              -1
+            ]
+          },
+          "fraction": "831584958104206873462587829/617411919992194897483914",
+          "gains": [
+            305,
+            2428,
+            8
+          ],
+          "initial": [
+            -2495,
+            -1278,
+            1200
+          ],
+          "n": 2741,
+          "prefixes": 5075,
+          "queries": {
+            "challenger": 1230,
+            "hybrid": 1219,
+            "original": 1360,
+            "width": 1262
+          },
+          "target": -1244,
+          "threshold": 1201,
+          "uniform": 1346.8884081711922,
+          "widths": [
+            3677,
+            1787,
+            954
+          ],
+          "worst": 1506
+        },
+        "HotpotQA/NewsQA": {
+          "best": 2020,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -712,
+              -77,
+              -1
+            ],
+            "hybrid": [
+              -667,
+              -79,
+              -1
+            ],
+            "original": [
+              -171,
+              -88,
+              -1
+            ],
+            "width": [
+              -175,
+              -89,
+              -1
+            ]
+          },
+          "fraction": "5354318113627593609011332351378982959510864332941/2044981142992531935971484254042383856333730285",
+          "gains": [
+            623,
+            2087,
+            19
+          ],
+          "initial": [
+            -2157,
+            -103,
+            2038
+          ],
+          "n": 2729,
+          "prefixes": 9300,
+          "queries": {
+            "challenger": 2065,
+            "hybrid": 2063,
+            "original": 2613,
+            "width": 2555
+          },
+          "target": -87,
+          "threshold": 2039,
+          "uniform": 2618.2726094932736,
+          "widths": [
+            3689,
+            1263,
+            1466
+          ],
+          "worst": 2662
+        },
+        "HotpotQA/QAMR": {
+          "best": 2022,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              170,
+              765
+            ],
+            "hybrid": [
+              1,
+              178,
+              659
+            ],
+            "original": [
+              1,
+              181,
+              344
+            ],
+            "width": [
+              1,
+              186,
+              305
+            ]
+          },
+          "fraction": "28190793918215842256398816987993969495867945231412327455117/11313477807712873561275789978349128738009424324848924450",
+          "gains": [
+            510,
+            2182,
+            23
+          ],
+          "initial": [
+            -2044,
+            190,
+            2217
+          ],
+          "n": 2715,
+          "prefixes": 9032,
+          "queries": {
+            "challenger": 2065,
+            "hybrid": 2057,
+            "original": 2495,
+            "width": 2411
+          },
+          "target": 184,
+          "threshold": 2045,
+          "uniform": 2491.7885019403134,
+          "widths": [
+            3703,
+            1169,
+            1546
+          ],
+          "worst": 2555
+        },
+        "HotpotQA/SQuAD": {
+          "best": 1719,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -844,
+              -263,
+              -1
+            ],
+            "hybrid": [
+              -670,
+              -265,
+              -1
+            ],
+            "original": [
+              -513,
+              -273,
+              -2
+            ],
+            "width": [
+              -449,
+              -271,
+              -1
+            ]
+          },
+          "fraction": "63368126348979721368052441195451340601061824377672879/30338680436165689558074130451777444121695419483730",
+          "gains": [
+            425,
+            1973,
+            20
+          ],
+          "initial": [
+            -2012,
+            -275,
+            1738
+          ],
+          "n": 2418,
+          "prefixes": 7564,
+          "queries": {
+            "challenger": 1751,
+            "hybrid": 1749,
+            "original": 2090,
+            "width": 1970
+          },
+          "target": -275,
+          "threshold": 1739,
+          "uniform": 2088.69091990701,
+          "widths": [
+            4000,
+            1086,
+            1332
+          ],
+          "worst": 2164
+        },
+        "HotpotQA/SearchQA": {
+          "best": 2529,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              1098,
+              2072
+            ],
+            "hybrid": [
+              1,
+              1096,
+              1433
+            ],
+            "original": [
+              1,
+              1106,
+              1827
+            ],
+            "width": [
+              1,
+              1098,
+              1342
+            ]
+          },
+          "fraction": "16993259298042192255192139430222679711348203693149251012869135925363030168753424036173385252740/6048422899792394579323694546726765383477201204675152080392355109089317804733094515453311261",
+          "gains": [
+            384,
+            3585,
+            38
+          ],
+          "initial": [
+            -2566,
+            1104,
+            3655
+          ],
+          "n": 4007,
+          "prefixes": 10640,
+          "queries": {
+            "challenger": 2573,
+            "hybrid": 2575,
+            "original": 2822,
+            "width": 2666
+          },
+          "target": 1095,
+          "threshold": 2567,
+          "uniform": 2809.535573087237,
+          "widths": [
+            2411,
+            1793,
+            2214
+          ],
+          "worst": 2951
+        },
+        "HotpotQA/TriviaQA-web": {
+          "best": 2386,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              697,
+              1567
+            ],
+            "hybrid": [
+              1,
+              700,
+              1155
+            ],
+            "original": [
+              1,
+              701,
+              1219
+            ],
+            "width": [
+              1,
+              703,
+              945
+            ]
+          },
+          "fraction": "21983687369276384537345833428574520017038895984850298566716093925792988578063825950962824/7868824032856642055355959236101163672275512899502165920185347709603777644993942719023",
+          "gains": [
+            514,
+            3041,
+            36
+          ],
+          "initial": [
+            -2421,
+            715,
+            3119
+          ],
+          "n": 3591,
+          "prefixes": 10320,
+          "queries": {
+            "challenger": 2440,
+            "hybrid": 2437,
+            "original": 2792,
+            "width": 2647
+          },
+          "target": 692,
+          "threshold": 2422,
+          "uniform": 2793.770362316208,
+          "widths": [
+            2827,
+            1642,
+            1949
+          ],
+          "worst": 2936
+        },
+        "NaturalQuestionsShort/NewsQA": {
+          "best": 1132,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              1164,
+              1855
+            ],
+            "hybrid": [
+              1,
+              1179,
+              1439
+            ],
+            "original": [
+              1,
+              1168,
+              1719
+            ],
+            "width": [
+              1,
+              1181,
+              1388
+            ]
+          },
+          "fraction": "3304055511700881400080210514260813025801039506659/2564109295559603395749630094908797118067631664",
+          "gains": [
+            296,
+            2270,
+            18
+          ],
+          "initial": [
+            -1149,
+            1175,
+            2325
+          ],
+          "n": 2584,
+          "prefixes": 4805,
+          "queries": {
+            "challenger": 1161,
+            "hybrid": 1146,
+            "original": 1297,
+            "width": 1197
+          },
+          "target": 1157,
+          "threshold": 1150,
+          "uniform": 1288.5782666997386,
+          "widths": [
+            3834,
+            1694,
+            890
+          ],
+          "worst": 1446
+        },
+        "NaturalQuestionsShort/QAMR": {
+          "best": 1281,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              1443,
+              2210
+            ],
+            "hybrid": [
+              1,
+              1461,
+              1704
+            ],
+            "original": [
+              1,
+              1446,
+              2096
+            ],
+            "width": [
+              1,
+              1461,
+              1669
+            ]
+          },
+          "fraction": "3632665648509432535561104577446697090913/2542931820659443829317155457074301464",
+          "gains": [
+            296,
+            2695,
+            13
+          ],
+          "initial": [
+            -1293,
+            1468,
+            2761
+          ],
+          "n": 3004,
+          "prefixes": 5395,
+          "queries": {
+            "challenger": 1319,
+            "hybrid": 1301,
+            "original": 1435,
+            "width": 1336
+          },
+          "target": 1428,
+          "threshold": 1294,
+          "uniform": 1428.5344258924702,
+          "widths": [
+            3414,
+            1954,
+            1050
+          ],
+          "worst": 1590
+        },
+        "NaturalQuestionsShort/SQuAD": {
+          "best": 1053,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              979,
+              1615
+            ],
+            "hybrid": [
+              1,
+              998,
+              1260
+            ],
+            "original": [
+              1,
+              984,
+              1475
+            ],
+            "width": [
+              1,
+              1001,
+              1206
+            ]
+          },
+          "fraction": "112130647743928417362052364515837284290960615/91510528176892212656677651778888881511038",
+          "gains": [
+            313,
+            2004,
+            17
+          ],
+          "initial": [
+            -1069,
+            1003,
+            2090
+          ],
+          "n": 2334,
+          "prefixes": 4538,
+          "queries": {
+            "challenger": 1094,
+            "hybrid": 1075,
+            "original": 1236,
+            "width": 1129
+          },
+          "target": 969,
+          "threshold": 1070,
+          "uniform": 1225.3305710046498,
+          "widths": [
+            4084,
+            1509,
+            825
+          ],
+          "worst": 1383
+        },
+        "NaturalQuestionsShort/SearchQA": {
+          "best": 1544,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              2361,
+              3335
+            ],
+            "hybrid": [
+              1,
+              2381,
+              2571
+            ],
+            "original": [
+              1,
+              2365,
+              3251
+            ],
+            "width": [
+              1,
+              2383,
+              2553
+            ]
+          },
+          "fraction": "15902075044327353583572732507105314944097106653374273453420426/9582796890424304869001951996325992622962591092466129320425",
+          "gains": [
+            255,
+            3860,
+            22
+          ],
+          "initial": [
+            -1565,
+            2382,
+            3949
+          ],
+          "n": 4137,
+          "prefixes": 6416,
+          "queries": {
+            "challenger": 1587,
+            "hybrid": 1567,
+            "original": 1673,
+            "width": 1585
+          },
+          "target": 2339,
+          "threshold": 1566,
+          "uniform": 1659.4398510332244,
+          "widths": [
+            2281,
+            2760,
+            1377
+          ],
+          "worst": 1821
+        },
+        "NaturalQuestionsShort/TriviaQA-web": {
+          "best": 1461,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              1967,
+              2887
+            ],
+            "hybrid": [
+              1,
+              1987,
+              2205
+            ],
+            "original": [
+              1,
+              1970,
+              2786
+            ],
+            "width": [
+              1,
+              1988,
+              2182
+            ]
+          },
+          "fraction": "4336963259344201103992372716825584645205590203548452199/2712049590153048843205691779409841212225094730902226",
+          "gains": [
+            294,
+            3377,
+            19
+          ],
+          "initial": [
+            -1479,
+            1993,
+            3472
+          ],
+          "n": 3690,
+          "prefixes": 6114,
+          "queries": {
+            "challenger": 1506,
+            "hybrid": 1486,
+            "original": 1609,
+            "width": 1509
+          },
+          "target": 1936,
+          "threshold": 1480,
+          "uniform": 1599.1460020092973,
+          "widths": [
+            2728,
+            2429,
+            1261
+          ],
+          "worst": 1774
+        },
+        "NewsQA/QAMR": {
+          "best": 1972,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              266,
+              913
+            ],
+            "hybrid": [
+              1,
+              273,
+              742
+            ],
+            "original": [
+              1,
+              271,
+              513
+            ],
+            "width": [
+              1,
+              276,
+              456
+            ]
+          },
+          "fraction": "55261236846626240172166656108279390034355583416021/22805370127629050958735051521170924833926416740",
+          "gains": [
+            510,
+            2223,
+            19
+          ],
+          "initial": [
+            -1990,
+            293,
+            2282
+          ],
+          "n": 2752,
+          "prefixes": 8751,
+          "queries": {
+            "challenger": 2018,
+            "hybrid": 2011,
+            "original": 2421,
+            "width": 2297
+          },
+          "target": 271,
+          "threshold": 1991,
+          "uniform": 2423.167724854262,
+          "widths": [
+            3666,
+            1232,
+            1520
+          ],
+          "worst": 2501
+        },
+        "NewsQA/SQuAD": {
+          "best": 1737,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -763,
+              -170,
+              -1
+            ],
+            "hybrid": [
+              -659,
+              -173,
+              -1
+            ],
+            "original": [
+              -346,
+              -185,
+              -1
+            ],
+            "width": [
+              -321,
+              -186,
+              -1
+            ]
+          },
+          "fraction": "167948631841719276084548998487378041814260026066832734951277/76805508025543951539109163186516872254111090808680998313",
+          "gains": [
+            495,
+            1899,
+            25
+          ],
+          "initial": [
+            -1916,
+            -172,
+            1761
+          ],
+          "n": 2419,
+          "prefixes": 7816,
+          "queries": {
+            "challenger": 1764,
+            "hybrid": 1761,
+            "original": 2188,
+            "width": 2099
+          },
+          "target": -188,
+          "threshold": 1762,
+          "uniform": 2186.6743174963826,
+          "widths": [
+            3999,
+            1161,
+            1258
+          ],
+          "worst": 2257
+        },
+        "NewsQA/SearchQA": {
+          "best": 2507,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              1184,
+              2242
+            ],
+            "hybrid": [
+              1,
+              1190,
+              1596
+            ],
+            "original": [
+              1,
+              1189,
+              1971
+            ],
+            "width": [
+              1,
+              1190,
+              1498
+            ]
+          },
+          "fraction": "136610002554963750037427116143239188141079943742420884051839492485664782235252523259417/48184232821793735245891754385214445464200052673711432349775006476025090798017147730",
+          "gains": [
+            465,
+            3654,
+            34
+          ],
+          "initial": [
+            -2540,
+            1207,
+            3748
+          ],
+          "n": 4153,
+          "prefixes": 10621,
+          "queries": {
+            "challenger": 2564,
+            "hybrid": 2558,
+            "original": 2839,
+            "width": 2656
+          },
+          "target": 1182,
+          "threshold": 2541,
+          "uniform": 2835.1598553038502,
+          "widths": [
+            2265,
+            2018,
+            2135
+          ],
+          "worst": 3006
+        },
+        "NewsQA/TriviaQA-web": {
+          "best": 2423,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              779,
+              1734
+            ],
+            "hybrid": [
+              1,
+              788,
+              1292
+            ],
+            "original": [
+              1,
+              786,
+              1376
+            ],
+            "width": [
+              1,
+              791,
+              1089
+            ]
+          },
+          "fraction": "486243281634070247076372179059756921718054606161263225938430122712586419/169773160683764146461922637165055247954635773345579765949551563477525",
+          "gains": [
+            572,
+            3172,
+            29
+          ],
+          "initial": [
+            -2451,
+            818,
+            3268
+          ],
+          "n": 3773,
+          "prefixes": 10517,
+          "queries": {
+            "challenger": 2491,
+            "hybrid": 2482,
+            "original": 2855,
+            "width": 2685
+          },
+          "target": 779,
+          "threshold": 2452,
+          "uniform": 2864.0762749289556,
+          "widths": [
+            2645,
+            1827,
+            1946
+          ],
+          "worst": 3024
+        },
+        "QAMR/SQuAD": {
+          "best": 1702,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -1074,
+              -448,
+              -1
+            ],
+            "hybrid": [
+              -806,
+              -454,
+              -1
+            ],
+            "original": [
+              -805,
+              -457,
+              -1
+            ],
+            "width": [
+              -648,
+              -460,
+              -1
+            ]
+          },
+          "fraction": "4090251767518451822199859032290779638551663617870414723/2038277560240001009095193379955210024317211037524590",
+          "gains": [
+            380,
+            2138,
+            22
+          ],
+          "initial": [
+            -2170,
+            -465,
+            1723
+          ],
+          "n": 2540,
+          "prefixes": 7389,
+          "queries": {
+            "challenger": 1741,
+            "hybrid": 1735,
+            "original": 2016,
+            "width": 1893
+          },
+          "target": -459,
+          "threshold": 1724,
+          "uniform": 2006.7197163456174,
+          "widths": [
+            3878,
+            1187,
+            1353
+          ],
+          "worst": 2104
+        },
+        "QAMR/SearchQA": {
+          "best": 2701,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              911,
+              1870
+            ],
+            "hybrid": [
+              1,
+              912,
+              1308
+            ],
+            "original": [
+              1,
+              919,
+              1579
+            ],
+            "width": [
+              1,
+              915,
+              1174
+            ]
+          },
+          "fraction": "141190540271141113987241130993910757746727288101328323283691300004355256604407825608790325624578837337426957548383/46296447171079254953345867653040983995298964317975414192546420674524787087170266058373195481210435483046644485",
+          "gains": [
+            448,
+            3562,
+            49
+          ],
+          "initial": [
+            -2749,
+            914,
+            3665
+          ],
+          "n": 4059,
+          "prefixes": 11443,
+          "queries": {
+            "challenger": 2753,
+            "hybrid": 2752,
+            "original": 3048,
+            "width": 2886
+          },
+          "target": 911,
+          "threshold": 2750,
+          "uniform": 3049.705731184938,
+          "widths": [
+            2359,
+            1704,
+            2355
+          ],
+          "worst": 3198
+        },
+        "QAMR/TriviaQA-web": {
+          "best": 2627,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              497,
+              1368
+            ],
+            "hybrid": [
+              1,
+              503,
+              1050
+            ],
+            "original": [
+              1,
+              513,
+              938
+            ],
+            "width": [
+              1,
+              513,
+              774
+            ]
+          },
+          "fraction": "116654999343366012901267331536009149319949303909133268811587989388643225872/37288903520971645190829955018412588703782613931083588451421538576598125",
+          "gains": [
+            592,
+            3106,
+            28
+          ],
+          "initial": [
+            -2654,
+            525,
+            3179
+          ],
+          "n": 3726,
+          "prefixes": 11439,
+          "queries": {
+            "challenger": 2683,
+            "hybrid": 2677,
+            "original": 3122,
+            "width": 2953
+          },
+          "target": 508,
+          "threshold": 2655,
+          "uniform": 3128.410554570426,
+          "widths": [
+            2692,
+            1619,
+            2107
+          ],
+          "worst": 3247
+        },
+        "SQuAD/SearchQA": {
+          "best": 2323,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              1368,
+              2414
+            ],
+            "hybrid": [
+              1,
+              1371,
+              1709
+            ],
+            "original": [
+              1,
+              1376,
+              2199
+            ],
+            "width": [
+              1,
+              1372,
+              1641
+            ]
+          },
+          "fraction": "628358070397842791045768328041143852609229371948607280969461996429367119680901822193442459490603216143/243007964893633793709209201829845396320645379094499922034907305826727307324899253913578461139796126",
+          "gains": [
+            390,
+            3649,
+            43
+          ],
+          "initial": [
+            -2365,
+            1379,
+            3728
+          ],
+          "n": 4082,
+          "prefixes": 9794,
+          "queries": {
+            "challenger": 2377,
+            "hybrid": 2374,
+            "original": 2597,
+            "width": 2442
+          },
+          "target": 1370,
+          "threshold": 2366,
+          "uniform": 2585.750926612135,
+          "widths": [
+            2336,
+            2071,
+            2011
+          ],
+          "worst": 2756
+        },
+        "SQuAD/TriviaQA-web": {
+          "best": 2162,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              971,
+              1908
+            ],
+            "hybrid": [
+              1,
+              980,
+              1395
+            ],
+            "original": [
+              1,
+              975,
+              1624
+            ],
+            "width": [
+              1,
+              980,
+              1263
+            ]
+          },
+          "fraction": "13824447554289504097064652197503937805032594283778591823088071823770672771662666802282794214252446/5515787655920833898014594508249405504432264690145932116850383798146296050456000807429991728875",
+          "gains": [
+            478,
+            3088,
+            40
+          ],
+          "initial": [
+            -2201,
+            990,
+            3173
+          ],
+          "n": 3606,
+          "prefixes": 9286,
+          "queries": {
+            "challenger": 2221,
+            "hybrid": 2212,
+            "original": 2505,
+            "width": 2344
+          },
+          "target": 967,
+          "threshold": 2202,
+          "uniform": 2506.341508533214,
+          "widths": [
+            2812,
+            1838,
+            1768
+          ],
+          "worst": 2680
+        },
+        "SearchQA/TriviaQA-web": {
+          "best": 2693,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -1058,
+              -390,
+              -1
+            ],
+            "hybrid": [
+              -778,
+              -398,
+              -1
+            ],
+            "original": [
+              -745,
+              -404,
+              -1
+            ],
+            "width": [
+              -577,
+              -405,
+              -1
+            ]
+          },
+          "fraction": "254156841527957636257689760774398216704632905452940605039791749155858323874436156419019914557/83304414183611525158647889082274152625393274188607951661279246141320489009839367967140770",
+          "gains": [
+            405,
+            3056,
+            39
+          ],
+          "initial": [
+            -3122,
+            -389,
+            2731
+          ],
+          "n": 3500,
+          "prefixes": 11438,
+          "queries": {
+            "challenger": 2731,
+            "hybrid": 2723,
+            "original": 3056,
+            "width": 2924
+          },
+          "target": -403,
+          "threshold": 2732,
+          "uniform": 3050.9408657237504,
+          "widths": [
+            2918,
+            1147,
+            2353
+          ],
+          "worst": 3137
+        }
+      },
+      "empty": 0,
+      "multiple": 653,
+      "new": 598,
+      "requiresAll": [],
+      "systems": {
+        "DuoRC": {
+          "full": 2785,
+          "initial": 2714
+        },
+        "HotpotQA": {
+          "full": 3268,
+          "initial": 3191
+        },
+        "NaturalQuestionsShort": {
+          "full": 4512,
+          "initial": 4469
+        },
+        "NewsQA": {
+          "full": 3355,
+          "initial": 3294
+        },
+        "QAMR": {
+          "full": 3084,
+          "initial": 3001
+        },
+        "SQuAD": {
+          "full": 3543,
+          "initial": 3466
+        },
+        "SearchQA": {
+          "full": 2173,
+          "initial": 2087
+        },
+        "TriviaQA-web": {
+          "full": 2576,
+          "initial": 2476
+        }
+      },
+      "threshold": true,
+      "total": 6418,
+      "totals": {
+        "certified0": 0,
+        "challengerDelta": 0.003705443348468229,
+        "changes": 0,
+        "first_behind": 0,
+        "informative": 91463,
+        "mincost": 56254,
+        "n": 28,
+        "prefixes": 242808,
+        "steps": {
+          "challenger": 57483,
+          "hybrid": 57270,
+          "original": 65739,
+          "width": 62204
+        },
+        "ties": 0,
+        "uniform": 65667.78014838036,
+        "uniformDelta": 0.12788280842454353,
+        "versus_uniform": {
+          "challenger": [
+            28,
+            0,
+            0
+          ],
+          "hybrid": [
+            28,
+            0,
+            0
+          ],
+          "original": [
+            10,
+            0,
+            18
+          ],
+          "width": [
+            28,
+            0,
+            0
+          ]
+        },
+        "worst": 69148
+      },
+      "worst": "NaturalQuestionsShort/SearchQA"
+    },
+    "NewsQA": {
+      "details": {
+        "DuoRC/HotpotQA": {
+          "best": 805,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              8,
+              375
+            ],
+            "hybrid": [
+              1,
+              8,
+              371
+            ],
+            "original": [
+              1,
+              8,
+              18
+            ],
+            "width": [
+              1,
+              8,
+              19
+            ]
+          },
+          "fraction": "315560/271",
+          "gains": [
+            363,
+            812,
+            0
+          ],
+          "initial": [
+            -804,
+            8,
+            974
+          ],
+          "n": 1175,
+          "prefixes": 3933,
+          "queries": {
+            "challenger": 805,
+            "hybrid": 805,
+            "original": 1162,
+            "width": 1157
+          },
+          "target": 8,
+          "threshold": 805,
+          "uniform": 1164.4280442804427,
+          "widths": [
+            931,
+            572,
+            603
+          ],
+          "worst": 1168
+        },
+        "DuoRC/NaturalQuestionsShort": {
+          "best": 898,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -405,
+              -117,
+              -1
+            ],
+            "hybrid": [
+              -336,
+              -117,
+              -1
+            ],
+            "original": [
+              -212,
+              -117,
+              -1
+            ],
+            "width": [
+              -178,
+              -117,
+              -1
+            ]
+          },
+          "fraction": "1108132/1015",
+          "gains": [
+            219,
+            1014,
+            0
+          ],
+          "initial": [
+            -967,
+            -117,
+            897
+          ],
+          "n": 1233,
+          "prefixes": 3947,
+          "queries": {
+            "challenger": 898,
+            "hybrid": 898,
+            "original": 1091,
+            "width": 1056
+          },
+          "target": -117,
+          "threshold": 898,
+          "uniform": 1091.7556650246306,
+          "widths": [
+            873,
+            602,
+            631
+          ],
+          "worst": 1117
+        },
+        "DuoRC/NewsQA": {
+          "best": 590,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -751,
+              -451,
+              -1
+            ],
+            "hybrid": [
+              -538,
+              -451,
+              -1
+            ],
+            "original": [
+              -702,
+              -451,
+              -1
+            ],
+            "width": [
+              -522,
+              -451,
+              -1
+            ]
+          },
+          "fraction": "221840/347",
+          "gains": [
+            87,
+            1040,
+            0
+          ],
+          "initial": [
+            -1039,
+            -451,
+            589
+          ],
+          "n": 1127,
+          "prefixes": 2429,
+          "queries": {
+            "challenger": 590,
+            "hybrid": 590,
+            "original": 639,
+            "width": 606
+          },
+          "target": -451,
+          "threshold": 590,
+          "uniform": 639.3083573487032,
+          "widths": [
+            979,
+            626,
+            501
+          ],
+          "worst": 677
+        },
+        "DuoRC/QAMR": {
+          "best": 912,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -323,
+              -63,
+              -1
+            ],
+            "hybrid": [
+              -275,
+              -63,
+              -1
+            ],
+            "original": [
+              -118,
+              -63,
+              -1
+            ],
+            "width": [
+              -112,
+              -63,
+              -1
+            ]
+          },
+          "fraction": "360848/325",
+          "gains": [
+            212,
+            974,
+            0
+          ],
+          "initial": [
+            -974,
+            -63,
+            911
+          ],
+          "n": 1186,
+          "prefixes": 4020,
+          "queries": {
+            "challenger": 912,
+            "hybrid": 912,
+            "original": 1117,
+            "width": 1075
+          },
+          "target": -63,
+          "threshold": 912,
+          "uniform": 1110.3015384615385,
+          "widths": [
+            920,
+            487,
+            699
+          ],
+          "worst": 1124
+        },
+        "DuoRC/SQuAD": {
+          "best": 731,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -459,
+              -193,
+              -1
+            ],
+            "hybrid": [
+              -335,
+              -193,
+              -1
+            ],
+            "original": [
+              -346,
+              -193,
+              -1
+            ],
+            "width": [
+              -268,
+              -193,
+              -1
+            ]
+          },
+          "fraction": "389623/462",
+          "gains": [
+            142,
+            923,
+            0
+          ],
+          "initial": [
+            -921,
+            -193,
+            730
+          ],
+          "n": 1065,
+          "prefixes": 3108,
+          "queries": {
+            "challenger": 731,
+            "hybrid": 731,
+            "original": 844,
+            "width": 798
+          },
+          "target": -193,
+          "threshold": 731,
+          "uniform": 843.3398268398269,
+          "widths": [
+            1041,
+            479,
+            586
+          ],
+          "worst": 873
+        },
+        "DuoRC/SearchQA": {
+          "best": 1063,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              293,
+              636
+            ],
+            "hybrid": [
+              1,
+              293,
+              433
+            ],
+            "original": [
+              1,
+              293,
+              522
+            ],
+            "width": [
+              1,
+              293,
+              388
+            ]
+          },
+          "fraction": "397562/339",
+          "gains": [
+            140,
+            1355,
+            0
+          ],
+          "initial": [
+            -1062,
+            293,
+            1355
+          ],
+          "n": 1495,
+          "prefixes": 4415,
+          "queries": {
+            "challenger": 1063,
+            "hybrid": 1063,
+            "original": 1177,
+            "width": 1108
+          },
+          "target": 293,
+          "threshold": 1063,
+          "uniform": 1172.7492625368732,
+          "widths": [
+            611,
+            573,
+            922
+          ],
+          "worst": 1203
+        },
+        "DuoRC/TriviaQA-web": {
+          "best": 1027,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              115,
+              422
+            ],
+            "hybrid": [
+              1,
+              115,
+              337
+            ],
+            "original": [
+              1,
+              115,
+              225
+            ],
+            "width": [
+              1,
+              115,
+              196
+            ]
+          },
+          "fraction": "700414/571",
+          "gains": [
+            222,
+            1141,
+            0
+          ],
+          "initial": [
+            -1026,
+            115,
+            1141
+          ],
+          "n": 1363,
+          "prefixes": 4450,
+          "queries": {
+            "challenger": 1027,
+            "hybrid": 1027,
+            "original": 1224,
+            "width": 1168
+          },
+          "target": 115,
+          "threshold": 1027,
+          "uniform": 1226.644483362522,
+          "widths": [
+            743,
+            559,
+            804
+          ],
+          "worst": 1249
+        },
+        "HotpotQA/NaturalQuestionsShort": {
+          "best": 708,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -476,
+              -125,
+              -1
+            ],
+            "hybrid": [
+              -401,
+              -125,
+              -1
+            ],
+            "original": [
+              -235,
+              -125,
+              -1
+            ],
+            "width": [
+              -244,
+              -125,
+              -1
+            ]
+          },
+          "fraction": "785172/833",
+          "gains": [
+            276,
+            832,
+            0
+          ],
+          "initial": [
+            -947,
+            -125,
+            707
+          ],
+          "n": 1108,
+          "prefixes": 3234,
+          "queries": {
+            "challenger": 708,
+            "hybrid": 708,
+            "original": 949,
+            "width": 865
+          },
+          "target": -125,
+          "threshold": 708,
+          "uniform": 942.5834333733493,
+          "widths": [
+            998,
+            562,
+            546
+          ],
+          "worst": 984
+        },
+        "HotpotQA/NewsQA": {
+          "best": 464,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -853,
+              -459,
+              -1
+            ],
+            "hybrid": [
+              -643,
+              -459,
+              -1
+            ],
+            "original": [
+              -765,
+              -459,
+              -1
+            ],
+            "width": [
+              -630,
+              -459,
+              -1
+            ]
+          },
+          "fraction": "513648/923",
+          "gains": [
+            184,
+            922,
+            0
+          ],
+          "initial": [
+            -1083,
+            -459,
+            463
+          ],
+          "n": 1106,
+          "prefixes": 1961,
+          "queries": {
+            "challenger": 464,
+            "hybrid": 464,
+            "original": 552,
+            "width": 477
+          },
+          "target": -459,
+          "threshold": 464,
+          "uniform": 556.498374864572,
+          "widths": [
+            1000,
+            666,
+            440
+          ],
+          "worst": 648
+        },
+        "HotpotQA/QAMR": {
+          "best": 791,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -464,
+              -71,
+              -1
+            ],
+            "hybrid": [
+              -413,
+              -71,
+              -1
+            ],
+            "original": [
+              -142,
+              -71,
+              -1
+            ],
+            "width": [
+              -174,
+              -71,
+              -1
+            ]
+          },
+          "fraction": "476182/431",
+          "gains": [
+            342,
+            861,
+            0
+          ],
+          "initial": [
+            -1023,
+            -71,
+            790
+          ],
+          "n": 1203,
+          "prefixes": 3729,
+          "queries": {
+            "challenger": 791,
+            "hybrid": 791,
+            "original": 1113,
+            "width": 1030
+          },
+          "target": -71,
+          "threshold": 791,
+          "uniform": 1104.830626450116,
+          "widths": [
+            903,
+            593,
+            610
+          ],
+          "worst": 1133
+        },
+        "HotpotQA/SQuAD": {
+          "best": 572,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -556,
+              -201,
+              -1
+            ],
+            "hybrid": [
+              -440,
+              -201,
+              -1
+            ],
+            "original": [
+              -377,
+              -201,
+              -1
+            ],
+            "width": [
+              -367,
+              -201,
+              -1
+            ]
+          },
+          "fraction": "578864/773",
+          "gains": [
+            239,
+            772,
+            0
+          ],
+          "initial": [
+            -932,
+            -201,
+            571
+          ],
+          "n": 1011,
+          "prefixes": 2544,
+          "queries": {
+            "challenger": 572,
+            "hybrid": 572,
+            "original": 751,
+            "width": 645
+          },
+          "target": -201,
+          "threshold": 572,
+          "uniform": 748.8538163001293,
+          "widths": [
+            1095,
+            519,
+            492
+          ],
+          "worst": 811
+        },
+        "HotpotQA/SearchQA": {
+          "best": 1105,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              285,
+              584
+            ],
+            "hybrid": [
+              1,
+              285,
+              408
+            ],
+            "original": [
+              1,
+              285,
+              488
+            ],
+            "width": [
+              1,
+              285,
+              344
+            ]
+          },
+          "fraction": "334373/278",
+          "gains": [
+            123,
+            1389,
+            0
+          ],
+          "initial": [
+            -1104,
+            285,
+            1227
+          ],
+          "n": 1512,
+          "prefixes": 4584,
+          "queries": {
+            "challenger": 1105,
+            "hybrid": 1105,
+            "original": 1201,
+            "width": 1169
+          },
+          "target": 285,
+          "threshold": 1105,
+          "uniform": 1202.7805755395684,
+          "widths": [
+            594,
+            693,
+            819
+          ],
+          "worst": 1228
+        },
+        "HotpotQA/TriviaQA-web": {
+          "best": 1043,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              107,
+              345
+            ],
+            "hybrid": [
+              1,
+              107,
+              274
+            ],
+            "original": [
+              1,
+              107,
+              202
+            ],
+            "width": [
+              1,
+              107,
+              156
+            ]
+          },
+          "fraction": "1373631/1150",
+          "gains": [
+            167,
+            1149,
+            0
+          ],
+          "initial": [
+            -1042,
+            107,
+            987
+          ],
+          "n": 1316,
+          "prefixes": 4437,
+          "queries": {
+            "challenger": 1043,
+            "hybrid": 1043,
+            "original": 1186,
+            "width": 1161
+          },
+          "target": 107,
+          "threshold": 1043,
+          "uniform": 1194.4617391304348,
+          "widths": [
+            790,
+            603,
+            713
+          ],
+          "worst": 1210
+        },
+        "NaturalQuestionsShort/NewsQA": {
+          "best": 506,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -629,
+              -334,
+              -1
+            ],
+            "hybrid": [
+              -464,
+              -334,
+              -1
+            ],
+            "original": [
+              -551,
+              -334,
+              -1
+            ],
+            "width": [
+              -443,
+              -334,
+              -1
+            ]
+          },
+          "fraction": "24541/42",
+          "gains": [
+            130,
+            839,
+            0
+          ],
+          "initial": [
+            -885,
+            -334,
+            505
+          ],
+          "n": 969,
+          "prefixes": 2127,
+          "queries": {
+            "challenger": 506,
+            "hybrid": 506,
+            "original": 584,
+            "width": 527
+          },
+          "target": -334,
+          "threshold": 506,
+          "uniform": 584.3095238095239,
+          "widths": [
+            1137,
+            548,
+            421
+          ],
+          "worst": 636
+        },
+        "NaturalQuestionsShort/QAMR": {
+          "best": 940,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              54,
+              330
+            ],
+            "hybrid": [
+              1,
+              54,
+              295
+            ],
+            "original": [
+              1,
+              54,
+              101
+            ],
+            "width": [
+              1,
+              54,
+              88
+            ]
+          },
+          "fraction": "580450/497",
+          "gains": [
+            241,
+            993,
+            0
+          ],
+          "initial": [
+            -939,
+            54,
+            946
+          ],
+          "n": 1234,
+          "prefixes": 4200,
+          "queries": {
+            "challenger": 940,
+            "hybrid": 940,
+            "original": 1169,
+            "width": 1147
+          },
+          "target": 54,
+          "threshold": 940,
+          "uniform": 1167.907444668008,
+          "widths": [
+            872,
+            583,
+            651
+          ],
+          "worst": 1181
+        },
+        "NaturalQuestionsShort/SQuAD": {
+          "best": 666,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -338,
+              -76,
+              -1
+            ],
+            "hybrid": [
+              -287,
+              -76,
+              -1
+            ],
+            "original": [
+              -150,
+              -76,
+              -1
+            ],
+            "width": [
+              -139,
+              -76,
+              -1
+            ]
+          },
+          "fraction": "317349/371",
+          "gains": [
+            211,
+            741,
+            0
+          ],
+          "initial": [
+            -786,
+            -76,
+            665
+          ],
+          "n": 952,
+          "prefixes": 3004,
+          "queries": {
+            "challenger": 666,
+            "hybrid": 666,
+            "original": 854,
+            "width": 814
+          },
+          "target": -76,
+          "threshold": 666,
+          "uniform": 855.3881401617251,
+          "widths": [
+            1154,
+            453,
+            499
+          ],
+          "worst": 877
+        },
+        "NaturalQuestionsShort/SearchQA": {
+          "best": 985,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              410,
+              751
+            ],
+            "hybrid": [
+              1,
+              410,
+              506
+            ],
+            "original": [
+              1,
+              410,
+              679
+            ],
+            "width": [
+              1,
+              410,
+              478
+            ]
+          },
+          "fraction": "97909/93",
+          "gains": [
+            96,
+            1394,
+            0
+          ],
+          "initial": [
+            -984,
+            410,
+            1347
+          ],
+          "n": 1490,
+          "prefixes": 4044,
+          "queries": {
+            "challenger": 985,
+            "hybrid": 985,
+            "original": 1057,
+            "width": 1013
+          },
+          "target": 410,
+          "threshold": 985,
+          "uniform": 1052.784946236559,
+          "widths": [
+            616,
+            649,
+            841
+          ],
+          "worst": 1081
+        },
+        "NaturalQuestionsShort/TriviaQA-web": {
+          "best": 940,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              232,
+              530
+            ],
+            "hybrid": [
+              1,
+              232,
+              385
+            ],
+            "original": [
+              1,
+              232,
+              414
+            ],
+            "width": [
+              1,
+              232,
+              316
+            ]
+          },
+          "fraction": "311375/293",
+          "gains": [
+            153,
+            1171,
+            0
+          ],
+          "initial": [
+            -939,
+            232,
+            1124
+          ],
+          "n": 1324,
+          "prefixes": 3949,
+          "queries": {
+            "challenger": 940,
+            "hybrid": 940,
+            "original": 1056,
+            "width": 1009
+          },
+          "target": 232,
+          "threshold": 940,
+          "uniform": 1062.7133105802047,
+          "widths": [
+            782,
+            585,
+            739
+          ],
+          "worst": 1093
+        },
+        "NewsQA/QAMR": {
+          "best": 579,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              388,
+              681
+            ],
+            "hybrid": [
+              1,
+              388,
+              490
+            ],
+            "original": [
+              1,
+              388,
+              616
+            ],
+            "width": [
+              1,
+              388,
+              461
+            ]
+          },
+          "fraction": "618951/967",
+          "gains": [
+            102,
+            966,
+            0
+          ],
+          "initial": [
+            -578,
+            388,
+            965
+          ],
+          "n": 1068,
+          "prefixes": 2414,
+          "queries": {
+            "challenger": 579,
+            "hybrid": 579,
+            "original": 644,
+            "width": 608
+          },
+          "target": 388,
+          "threshold": 579,
+          "uniform": 640.0734229576009,
+          "widths": [
+            1038,
+            593,
+            475
+          ],
+          "worst": 681
+        },
+        "NewsQA/SQuAD": {
+          "best": 526,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              258,
+              504
+            ],
+            "hybrid": [
+              1,
+              258,
+              366
+            ],
+            "original": [
+              1,
+              258,
+              434
+            ],
+            "width": [
+              1,
+              258,
+              335
+            ]
+          },
+          "fraction": "58649/98",
+          "gains": [
+            108,
+            783,
+            0
+          ],
+          "initial": [
+            -525,
+            258,
+            784
+          ],
+          "n": 891,
+          "prefixes": 2209,
+          "queries": {
+            "challenger": 526,
+            "hybrid": 526,
+            "original": 596,
+            "width": 557
+          },
+          "target": 258,
+          "threshold": 526,
+          "uniform": 598.4591836734694,
+          "widths": [
+            1215,
+            473,
+            418
+          ],
+          "worst": 634
+        },
+        "NewsQA/SearchQA": {
+          "best": 729,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              744,
+              1126
+            ],
+            "hybrid": [
+              1,
+              744,
+              793
+            ],
+            "original": [
+              1,
+              744,
+              1103
+            ],
+            "width": [
+              1,
+              744,
+              789
+            ]
+          },
+          "fraction": "369846/491",
+          "gains": [
+            49,
+            1472,
+            0
+          ],
+          "initial": [
+            -728,
+            744,
+            1471
+          ],
+          "n": 1521,
+          "prefixes": 2947,
+          "queries": {
+            "challenger": 729,
+            "hybrid": 729,
+            "original": 752,
+            "width": 733
+          },
+          "target": 744,
+          "threshold": 729,
+          "uniform": 753.2505091649695,
+          "widths": [
+            585,
+            843,
+            678
+          ],
+          "worst": 778
+        },
+        "NewsQA/TriviaQA-web": {
+          "best": 700,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              566,
+              915
+            ],
+            "hybrid": [
+              1,
+              566,
+              655
+            ],
+            "original": [
+              1,
+              566,
+              869
+            ],
+            "width": [
+              1,
+              566,
+              643
+            ]
+          },
+          "fraction": "474250/633",
+          "gains": [
+            89,
+            1265,
+            0
+          ],
+          "initial": [
+            -699,
+            566,
+            1264
+          ],
+          "n": 1354,
+          "prefixes": 2862,
+          "queries": {
+            "challenger": 700,
+            "hybrid": 700,
+            "original": 746,
+            "width": 712
+          },
+          "target": 566,
+          "threshold": 700,
+          "uniform": 749.2101105845181,
+          "widths": [
+            752,
+            745,
+            609
+          ],
+          "worst": 789
+        },
+        "QAMR/SQuAD": {
+          "best": 761,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -386,
+              -130,
+              -1
+            ],
+            "hybrid": [
+              -296,
+              -130,
+              -1
+            ],
+            "original": [
+              -240,
+              -130,
+              -1
+            ],
+            "width": [
+              -192,
+              -130,
+              -1
+            ]
+          },
+          "fraction": "804377/891",
+          "gains": [
+            166,
+            890,
+            0
+          ],
+          "initial": [
+            -888,
+            -130,
+            760
+          ],
+          "n": 1056,
+          "prefixes": 3298,
+          "queries": {
+            "challenger": 761,
+            "hybrid": 761,
+            "original": 907,
+            "width": 865
+          },
+          "target": -130,
+          "threshold": 761,
+          "uniform": 902.7800224466891,
+          "widths": [
+            1050,
+            464,
+            592
+          ],
+          "worst": 927
+        },
+        "QAMR/SearchQA": {
+          "best": 1052,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              356,
+              720
+            ],
+            "hybrid": [
+              1,
+              356,
+              481
+            ],
+            "original": [
+              1,
+              356,
+              628
+            ],
+            "width": [
+              1,
+              356,
+              455
+            ]
+          },
+          "fraction": "403179/352",
+          "gains": [
+            125,
+            1407,
+            0
+          ],
+          "initial": [
+            -1051,
+            356,
+            1407
+          ],
+          "n": 1532,
+          "prefixes": 4330,
+          "queries": {
+            "challenger": 1052,
+            "hybrid": 1052,
+            "original": 1144,
+            "width": 1078
+          },
+          "target": 356,
+          "threshold": 1052,
+          "uniform": 1145.3948863636363,
+          "widths": [
+            574,
+            606,
+            926
+          ],
+          "worst": 1177
+        },
+        "QAMR/TriviaQA-web": {
+          "best": 988,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              178,
+              479
+            ],
+            "hybrid": [
+              1,
+              178,
+              353
+            ],
+            "original": [
+              1,
+              178,
+              336
+            ],
+            "width": [
+              1,
+              178,
+              279
+            ]
+          },
+          "fraction": "662454/583",
+          "gains": [
+            175,
+            1165,
+            0
+          ],
+          "initial": [
+            -987,
+            178,
+            1165
+          ],
+          "n": 1340,
+          "prefixes": 4173,
+          "queries": {
+            "challenger": 988,
+            "hybrid": 988,
+            "original": 1131,
+            "width": 1062
+          },
+          "target": 178,
+          "threshold": 988,
+          "uniform": 1136.2847341337908,
+          "widths": [
+            766,
+            528,
+            812
+          ],
+          "worst": 1163
+        },
+        "SQuAD/SearchQA": {
+          "best": 944,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              486,
+              867
+            ],
+            "hybrid": [
+              1,
+              486,
+              578
+            ],
+            "original": [
+              1,
+              486,
+              798
+            ],
+            "width": [
+              1,
+              486,
+              563
+            ]
+          },
+          "fraction": "718384/715",
+          "gains": [
+            92,
+            1429,
+            0
+          ],
+          "initial": [
+            -943,
+            486,
+            1427
+          ],
+          "n": 1521,
+          "prefixes": 3864,
+          "queries": {
+            "challenger": 944,
+            "hybrid": 944,
+            "original": 1013,
+            "width": 959
+          },
+          "target": 486,
+          "threshold": 944,
+          "uniform": 1004.7328671328671,
+          "widths": [
+            585,
+            672,
+            849
+          ],
+          "worst": 1036
+        },
+        "SQuAD/TriviaQA-web": {
+          "best": 847,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              308,
+              618
+            ],
+            "hybrid": [
+              1,
+              308,
+              429
+            ],
+            "original": [
+              1,
+              308,
+              528
+            ],
+            "width": [
+              1,
+              308,
+              395
+            ]
+          },
+          "fraction": "14036/15",
+          "gains": [
+            121,
+            1154,
+            0
+          ],
+          "initial": [
+            -846,
+            308,
+            1152
+          ],
+          "n": 1275,
+          "prefixes": 3516,
+          "queries": {
+            "challenger": 847,
+            "hybrid": 847,
+            "original": 937,
+            "width": 881
+          },
+          "target": 308,
+          "threshold": 847,
+          "uniform": 935.7333333333333,
+          "widths": [
+            831,
+            552,
+            723
+          ],
+          "worst": 968
+        },
+        "SearchQA/TriviaQA-web": {
+          "best": 1017,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -409,
+              -178,
+              -1
+            ],
+            "hybrid": [
+              -277,
+              -178,
+              -1
+            ],
+            "original": [
+              -325,
+              -178,
+              -1
+            ],
+            "width": [
+              -243,
+              -178,
+              -1
+            ]
+          },
+          "fraction": "1315998/1195",
+          "gains": [
+            99,
+            1194,
+            0
+          ],
+          "initial": [
+            -1194,
+            -178,
+            1016
+          ],
+          "n": 1293,
+          "prefixes": 4190,
+          "queries": {
+            "challenger": 1017,
+            "hybrid": 1017,
+            "original": 1101,
+            "width": 1051
+          },
+          "target": -178,
+          "threshold": 1017,
+          "uniform": 1101.2535564853556,
+          "widths": [
+            813,
+            376,
+            917
+          ],
+          "worst": 1116
+        }
+      },
+      "empty": 2,
+      "multiple": 0,
+      "new": 0,
+      "requiresAll": [],
+      "systems": {
+        "DuoRC": {
+          "full": 794,
+          "initial": 794
+        },
+        "HotpotQA": {
+          "full": 786,
+          "initial": 786
+        },
+        "NaturalQuestionsShort": {
+          "full": 911,
+          "initial": 911
+        },
+        "NewsQA": {
+          "full": 1245,
+          "initial": 1245
+        },
+        "QAMR": {
+          "full": 857,
+          "initial": 857
+        },
+        "SQuAD": {
+          "full": 987,
+          "initial": 987
+        },
+        "SearchQA": {
+          "full": 501,
+          "initial": 501
+        },
+        "TriviaQA-web": {
+          "full": 679,
+          "initial": 679
+        }
+      },
+      "threshold": true,
+      "total": 2106,
+      "totals": {
+        "certified0": 0,
+        "challengerDelta": 0.0,
+        "changes": 0,
+        "first_behind": 0,
+        "informative": 34720,
+        "mincost": 22889,
+        "n": 28,
+        "prefixes": 97918,
+        "steps": {
+          "challenger": 22889,
+          "hybrid": 22889,
+          "original": 26697,
+          "width": 25331
+        },
+        "ties": 0,
+        "uniform": 26688.81173524496,
+        "uniformDelta": 0.1423747064102883,
+        "versus_uniform": {
+          "challenger": [
+            28,
+            0,
+            0
+          ],
+          "hybrid": [
+            28,
+            0,
+            0
+          ],
+          "original": [
+            16,
+            0,
+            12
+          ],
+          "width": [
+            28,
+            0,
+            0
+          ]
+        },
+        "worst": 27562
+      },
+      "worst": "NewsQA/SearchQA"
+    },
+    "SearchQA": {
+      "details": {
+        "DuoRC/HotpotQA": {
+          "best": 4539,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -2017,
+              -493,
+              -1
+            ],
+            "hybrid": [
+              -1695,
+              -493,
+              -1
+            ],
+            "original": [
+              -926,
+              -493,
+              -1
+            ],
+            "width": [
+              -820,
+              -493,
+              -1
+            ]
+          },
+          "fraction": "832239/148",
+          "gains": [
+            1202,
+            5031,
+            0
+          ],
+          "initial": [
+            -4918,
+            -493,
+            4538
+          ],
+          "n": 6233,
+          "prefixes": 20126,
+          "queries": {
+            "challenger": 4539,
+            "hybrid": 4539,
+            "original": 5630,
+            "width": 5414
+          },
+          "target": -493,
+          "threshold": 4539,
+          "uniform": 5623.236486486487,
+          "widths": [
+            2257,
+            3010,
+            3223
+          ],
+          "worst": 5741
+        },
+        "DuoRC/NaturalQuestionsShort": {
+          "best": 4478,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -1526,
+              -441,
+              -1
+            ],
+            "hybrid": [
+              -1299,
+              -441,
+              -1
+            ],
+            "original": [
+              -739,
+              -441,
+              -1
+            ],
+            "width": [
+              -596,
+              -441,
+              -1
+            ]
+          },
+          "fraction": "25869406/4919",
+          "gains": [
+            858,
+            4918,
+            0
+          ],
+          "initial": [
+            -3942,
+            -441,
+            4477
+          ],
+          "n": 5776,
+          "prefixes": 19406,
+          "queries": {
+            "challenger": 4478,
+            "hybrid": 4478,
+            "original": 5265,
+            "width": 5181
+          },
+          "target": -441,
+          "threshold": 4478,
+          "uniform": 5259.078267940638,
+          "widths": [
+            2714,
+            3133,
+            2643
+          ],
+          "worst": 5336
+        },
+        "DuoRC/NewsQA": {
+          "best": 4721,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              82,
+              1508
+            ],
+            "hybrid": [
+              1,
+              82,
+              1449
+            ],
+            "original": [
+              1,
+              82,
+              167
+            ],
+            "width": [
+              1,
+              82,
+              173
+            ]
+          },
+          "fraction": "29128570/4803",
+          "gains": [
+            1367,
+            4802,
+            0
+          ],
+          "initial": [
+            -4720,
+            82,
+            5006
+          ],
+          "n": 6169,
+          "prefixes": 21505,
+          "queries": {
+            "challenger": 4721,
+            "hybrid": 4721,
+            "original": 6062,
+            "width": 5997
+          },
+          "target": 82,
+          "threshold": 4721,
+          "uniform": 6064.661669789714,
+          "widths": [
+            2321,
+            2612,
+            3557
+          ],
+          "worst": 6088
+        },
+        "DuoRC/QAMR": {
+          "best": 5210,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              2114,
+              3898
+            ],
+            "hybrid": [
+              1,
+              2114,
+              2483
+            ],
+            "original": [
+              1,
+              2114,
+              3644
+            ],
+            "width": [
+              1,
+              2114,
+              2430
+            ]
+          },
+          "fraction": "20040265/3662",
+          "gains": [
+            369,
+            7323,
+            0
+          ],
+          "initial": [
+            -5209,
+            2114,
+            7317
+          ],
+          "n": 7692,
+          "prefixes": 21151,
+          "queries": {
+            "challenger": 5210,
+            "hybrid": 5210,
+            "original": 5464,
+            "width": 5263
+          },
+          "target": 2114,
+          "threshold": 5210,
+          "uniform": 5472.491807755325,
+          "widths": [
+            798,
+            2858,
+            4834
+          ],
+          "worst": 5579
+        },
+        "DuoRC/SQuAD": {
+          "best": 3446,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              914,
+              3367
+            ],
+            "hybrid": [
+              1,
+              914,
+              2724
+            ],
+            "original": [
+              1,
+              914,
+              1984
+            ],
+            "width": [
+              1,
+              914,
+              2199
+            ]
+          },
+          "fraction": "1063091/218",
+          "gains": [
+            1810,
+            4359,
+            0
+          ],
+          "initial": [
+            -3445,
+            914,
+            5814
+          ],
+          "n": 6169,
+          "prefixes": 15696,
+          "queries": {
+            "challenger": 3446,
+            "hybrid": 3446,
+            "original": 4829,
+            "width": 3971
+          },
+          "target": 914,
+          "threshold": 3446,
+          "uniform": 4876.564220183486,
+          "widths": [
+            2321,
+            3079,
+            3090
+          ],
+          "worst": 5256
+        },
+        "DuoRC/SearchQA": {
+          "best": 2359,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -4493,
+              -2922,
+              -1
+            ],
+            "hybrid": [
+              -3470,
+              -2922,
+              -1
+            ],
+            "original": [
+              -4251,
+              -2922,
+              -1
+            ],
+            "width": [
+              -3399,
+              -2922,
+              -1
+            ]
+          },
+          "fraction": "13750611/5281",
+          "gains": [
+            548,
+            5280,
+            0
+          ],
+          "initial": [
+            -5286,
+            -2922,
+            2358
+          ],
+          "n": 5828,
+          "prefixes": 9753,
+          "queries": {
+            "challenger": 2359,
+            "hybrid": 2359,
+            "original": 2601,
+            "width": 2430
+          },
+          "target": -2922,
+          "threshold": 2359,
+          "uniform": 2603.789244461276,
+          "widths": [
+            2662,
+            4012,
+            1816
+          ],
+          "worst": 2907
+        },
+        "DuoRC/TriviaQA-web": {
+          "best": 3029,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -3721,
+              -2066,
+              -1
+            ],
+            "hybrid": [
+              -2759,
+              -2066,
+              -1
+            ],
+            "original": [
+              -3298,
+              -2066,
+              -1
+            ],
+            "width": [
+              -2604,
+              -2066,
+              -1
+            ]
+          },
+          "fraction": "17531852/5095",
+          "gains": [
+            693,
+            5094,
+            0
+          ],
+          "initial": [
+            -5098,
+            -2066,
+            3028
+          ],
+          "n": 5787,
+          "prefixes": 12698,
+          "queries": {
+            "challenger": 3029,
+            "hybrid": 3029,
+            "original": 3452,
+            "width": 3184
+          },
+          "target": -2066,
+          "threshold": 3029,
+          "uniform": 3440.9915603532877,
+          "widths": [
+            2703,
+            3448,
+            2339
+          ],
+          "worst": 3722
+        },
+        "HotpotQA/NaturalQuestionsShort": {
+          "best": 3334,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              52,
+              1877
+            ],
+            "hybrid": [
+              1,
+              52,
+              1841
+            ],
+            "original": [
+              1,
+              52,
+              118
+            ],
+            "width": [
+              1,
+              52,
+              164
+            ]
+          },
+          "fraction": "8626725/1693",
+          "gains": [
+            1789,
+            3385,
+            0
+          ],
+          "initial": [
+            -3333,
+            52,
+            4248
+          ],
+          "n": 5174,
+          "prefixes": 16776,
+          "queries": {
+            "challenger": 3334,
+            "hybrid": 3334,
+            "original": 5093,
+            "width": 5011
+          },
+          "target": 52,
+          "threshold": 3334,
+          "uniform": 5095.525694034259,
+          "widths": [
+            3316,
+            2767,
+            2407
+          ],
+          "worst": 5123
+        },
+        "HotpotQA/NewsQA": {
+          "best": 4344,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              575,
+              2151
+            ],
+            "hybrid": [
+              1,
+              575,
+              1769
+            ],
+            "original": [
+              1,
+              575,
+              1096
+            ],
+            "width": [
+              1,
+              575,
+              1002
+            ]
+          },
+          "fraction": "26554872/4919",
+          "gains": [
+            1194,
+            4918,
+            0
+          ],
+          "initial": [
+            -4343,
+            575,
+            5009
+          ],
+          "n": 6112,
+          "prefixes": 19202,
+          "queries": {
+            "challenger": 4344,
+            "hybrid": 4344,
+            "original": 5399,
+            "width": 5111
+          },
+          "target": 575,
+          "threshold": 4344,
+          "uniform": 5398.428948973368,
+          "widths": [
+            2378,
+            2872,
+            3240
+          ],
+          "worst": 5538
+        },
+        "HotpotQA/QAMR": {
+          "best": 4704,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              2607,
+              4443
+            ],
+            "hybrid": [
+              1,
+              2607,
+              2894
+            ],
+            "original": [
+              1,
+              2607,
+              4265
+            ],
+            "width": [
+              1,
+              2607,
+              2856
+            ]
+          },
+          "fraction": "11913664/2437",
+          "gains": [
+            287,
+            7310,
+            0
+          ],
+          "initial": [
+            -4703,
+            2607,
+            7191
+          ],
+          "n": 7597,
+          "prefixes": 19036,
+          "queries": {
+            "challenger": 4704,
+            "hybrid": 4704,
+            "original": 4882,
+            "width": 4742
+          },
+          "target": 2607,
+          "threshold": 4704,
+          "uniform": 4888.659827656956,
+          "widths": [
+            893,
+            3300,
+            4297
+          ],
+          "worst": 4991
+        },
+        "HotpotQA/SQuAD": {
+          "best": 3009,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              1407,
+              3845
+            ],
+            "hybrid": [
+              1,
+              1407,
+              2938
+            ],
+            "original": [
+              1,
+              1407,
+              2859
+            ],
+            "width": [
+              1,
+              1407,
+              2758
+            ]
+          },
+          "fraction": "5964841/1472",
+          "gains": [
+            1531,
+            4415,
+            0
+          ],
+          "initial": [
+            -3008,
+            1407,
+            5757
+          ],
+          "n": 5946,
+          "prefixes": 13206,
+          "queries": {
+            "challenger": 3009,
+            "hybrid": 3009,
+            "original": 3995,
+            "width": 3189
+          },
+          "target": 1407,
+          "threshold": 3009,
+          "uniform": 4052.201766304348,
+          "widths": [
+            2544,
+            3127,
+            2819
+          ],
+          "worst": 4540
+        },
+        "HotpotQA/SearchQA": {
+          "best": 2081,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -3892,
+              -2429,
+              -1
+            ],
+            "hybrid": [
+              -2975,
+              -2429,
+              -1
+            ],
+            "original": [
+              -3629,
+              -2429,
+              -1
+            ],
+            "width": [
+              -2908,
+              -2429,
+              -1
+            ]
+          },
+          "fraction": "5260768/2255",
+          "gains": [
+            546,
+            4509,
+            0
+          ],
+          "initial": [
+            -4628,
+            -2429,
+            2080
+          ],
+          "n": 5055,
+          "prefixes": 8658,
+          "queries": {
+            "challenger": 2081,
+            "hybrid": 2081,
+            "original": 2344,
+            "width": 2148
+          },
+          "target": -2429,
+          "threshold": 2081,
+          "uniform": 2332.9348115299335,
+          "widths": [
+            3435,
+            3402,
+            1653
+          ],
+          "worst": 2627
+        },
+        "HotpotQA/TriviaQA-web": {
+          "best": 2759,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -3110,
+              -1573,
+              -1
+            ],
+            "hybrid": [
+              -2330,
+              -1573,
+              -1
+            ],
+            "original": [
+              -2620,
+              -1573,
+              -1
+            ],
+            "width": [
+              -2107,
+              -1573,
+              -1
+            ]
+          },
+          "fraction": "14040551/4332",
+          "gains": [
+            757,
+            4331,
+            0
+          ],
+          "initial": [
+            -4448,
+            -1573,
+            2758
+          ],
+          "n": 5088,
+          "prefixes": 11753,
+          "queries": {
+            "challenger": 2759,
+            "hybrid": 2759,
+            "original": 3249,
+            "width": 2982
+          },
+          "target": -1573,
+          "threshold": 2759,
+          "uniform": 3241.1244228993537,
+          "widths": [
+            3402,
+            2970,
+            2118
+          ],
+          "worst": 3516
+        },
+        "NaturalQuestionsShort/NewsQA": {
+          "best": 4305,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              523,
+              1665
+            ],
+            "hybrid": [
+              1,
+              523,
+              1395
+            ],
+            "original": [
+              1,
+              523,
+              883
+            ],
+            "width": [
+              1,
+              523,
+              733
+            ]
+          },
+          "fraction": "6134625/1207",
+          "gains": [
+            872,
+            4827,
+            0
+          ],
+          "initial": [
+            -4304,
+            523,
+            4055
+          ],
+          "n": 5699,
+          "prefixes": 18668,
+          "queries": {
+            "challenger": 4305,
+            "hybrid": 4305,
+            "original": 5087,
+            "width": 4967
+          },
+          "target": 523,
+          "threshold": 4305,
+          "uniform": 5082.539353769677,
+          "widths": [
+            2791,
+            3039,
+            2660
+          ],
+          "worst": 5177
+        },
+        "NaturalQuestionsShort/QAMR": {
+          "best": 4825,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              2555,
+              4020
+            ],
+            "hybrid": [
+              1,
+              2555,
+              2760
+            ],
+            "original": [
+              1,
+              2555,
+              3891
+            ],
+            "width": [
+              1,
+              2555,
+              2698
+            ]
+          },
+          "fraction": "178525/36",
+          "gains": [
+            205,
+            7379,
+            0
+          ],
+          "initial": [
+            -4824,
+            2555,
+            6397
+          ],
+          "n": 7584,
+          "prefixes": 19495,
+          "queries": {
+            "challenger": 4825,
+            "hybrid": 4825,
+            "original": 4954,
+            "width": 4887
+          },
+          "target": 2555,
+          "threshold": 4825,
+          "uniform": 4959.027777777777,
+          "widths": [
+            906,
+            3947,
+            3637
+          ],
+          "worst": 5030
+        },
+        "NaturalQuestionsShort/SQuAD": {
+          "best": 2937,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              1355,
+              3169
+            ],
+            "hybrid": [
+              1,
+              1355,
+              2429
+            ],
+            "original": [
+              1,
+              1355,
+              2473
+            ],
+            "width": [
+              1,
+              1355,
+              2092
+            ]
+          },
+          "fraction": "7879971/2146",
+          "gains": [
+            1074,
+            4291,
+            0
+          ],
+          "initial": [
+            -2936,
+            1355,
+            4770
+          ],
+          "n": 5365,
+          "prefixes": 12785,
+          "queries": {
+            "challenger": 2937,
+            "hybrid": 2937,
+            "original": 3633,
+            "width": 3274
+          },
+          "target": 1355,
+          "threshold": 2937,
+          "uniform": 3671.9342963653307,
+          "widths": [
+            3125,
+            3024,
+            2341
+          ],
+          "worst": 4011
+        },
+        "NaturalQuestionsShort/SearchQA": {
+          "best": 1323,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -4326,
+              -2481,
+              -1
+            ],
+            "hybrid": [
+              -3462,
+              -2481,
+              -1
+            ],
+            "original": [
+              -4025,
+              -2481,
+              -1
+            ],
+            "width": [
+              -3462,
+              -2481,
+              -1
+            ]
+          },
+          "fraction": "2090781/1268",
+          "gains": [
+            937,
+            3803,
+            0
+          ],
+          "initial": [
+            -4785,
+            -2481,
+            1322
+          ],
+          "n": 4740,
+          "prefixes": 5597,
+          "queries": {
+            "challenger": 1323,
+            "hybrid": 1323,
+            "original": 1624,
+            "width": 1323
+          },
+          "target": -2481,
+          "threshold": 1323,
+          "uniform": 1648.8809148264984,
+          "widths": [
+            3750,
+            3373,
+            1367
+          ],
+          "worst": 2260
+        },
+        "NaturalQuestionsShort/TriviaQA-web": {
+          "best": 1995,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -3628,
+              -1625,
+              -1
+            ],
+            "hybrid": [
+              -2788,
+              -1625,
+              -1
+            ],
+            "original": [
+              -2986,
+              -1625,
+              -1
+            ],
+            "width": [
+              -2690,
+              -1625,
+              -1
+            ]
+          },
+          "fraction": "1908417/724",
+          "gains": [
+            1163,
+            3619,
+            0
+          ],
+          "initial": [
+            -4599,
+            -1625,
+            1994
+          ],
+          "n": 4782,
+          "prefixes": 8724,
+          "queries": {
+            "challenger": 1995,
+            "hybrid": 1995,
+            "original": 2637,
+            "width": 2093
+          },
+          "target": -1625,
+          "threshold": 1995,
+          "uniform": 2635.935082872928,
+          "widths": [
+            3708,
+            2971,
+            1811
+          ],
+          "worst": 3158
+        },
+        "NewsQA/QAMR": {
+          "best": 5364,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              2032,
+              3688
+            ],
+            "hybrid": [
+              1,
+              2032,
+              2338
+            ],
+            "original": [
+              1,
+              2032,
+              3466
+            ],
+            "width": [
+              1,
+              2032,
+              2274
+            ]
+          },
+          "fraction": "10328382/1849",
+          "gains": [
+            306,
+            7395,
+            0
+          ],
+          "initial": [
+            -5363,
+            2032,
+            7185
+          ],
+          "n": 7701,
+          "prefixes": 21746,
+          "queries": {
+            "challenger": 5364,
+            "hybrid": 5364,
+            "original": 5586,
+            "width": 5428
+          },
+          "target": 2032,
+          "threshold": 5364,
+          "uniform": 5585.928610059492,
+          "widths": [
+            789,
+            2854,
+            4847
+          ],
+          "worst": 5670
+        },
+        "NewsQA/SQuAD": {
+          "best": 3703,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              832,
+              3190
+            ],
+            "hybrid": [
+              1,
+              832,
+              2609
+            ],
+            "original": [
+              1,
+              832,
+              1768
+            ],
+            "width": [
+              1,
+              832,
+              1922
+            ]
+          },
+          "fraction": "23373336/4535",
+          "gains": [
+            1777,
+            4534,
+            0
+          ],
+          "initial": [
+            -3702,
+            832,
+            5785
+          ],
+          "n": 6311,
+          "prefixes": 16925,
+          "queries": {
+            "challenger": 3703,
+            "hybrid": 3703,
+            "original": 5125,
+            "width": 4390
+          },
+          "target": 832,
+          "threshold": 3703,
+          "uniform": 5153.98809261301,
+          "widths": [
+            2179,
+            3135,
+            3176
+          ],
+          "worst": 5480
+        },
+        "NewsQA/SearchQA": {
+          "best": 2218,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -4683,
+              -3004,
+              -1
+            ],
+            "hybrid": [
+              -3578,
+              -3004,
+              -1
+            ],
+            "original": [
+              -4437,
+              -3004,
+              -1
+            ],
+            "width": [
+              -3524,
+              -3004,
+              -1
+            ]
+          },
+          "fraction": "918252/373",
+          "gains": [
+            574,
+            5221,
+            0
+          ],
+          "initial": [
+            -5431,
+            -3004,
+            2217
+          ],
+          "n": 5795,
+          "prefixes": 9176,
+          "queries": {
+            "challenger": 2218,
+            "hybrid": 2218,
+            "original": 2464,
+            "width": 2272
+          },
+          "target": -3004,
+          "threshold": 2218,
+          "uniform": 2461.8016085790887,
+          "widths": [
+            2695,
+            3942,
+            1853
+          ],
+          "worst": 2792
+        },
+        "NewsQA/TriviaQA-web": {
+          "best": 2848,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -3880,
+              -2148,
+              -1
+            ],
+            "hybrid": [
+              -2836,
+              -2148,
+              -1
+            ],
+            "original": [
+              -3486,
+              -2148,
+              -1
+            ],
+            "width": [
+              -2725,
+              -2148,
+              -1
+            ]
+          },
+          "fraction": "4047008/1249",
+          "gains": [
+            688,
+            4995,
+            0
+          ],
+          "initial": [
+            -5203,
+            -2148,
+            2847
+          ],
+          "n": 5683,
+          "prefixes": 11901,
+          "queries": {
+            "challenger": 2848,
+            "hybrid": 2848,
+            "original": 3242,
+            "width": 2959
+          },
+          "target": -2148,
+          "threshold": 2848,
+          "uniform": 3240.1985588470775,
+          "widths": [
+            2807,
+            3316,
+            2367
+          ],
+          "worst": 3536
+        },
+        "QAMR/SQuAD": {
+          "best": 5962,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -2168,
+              -1200,
+              -1
+            ],
+            "hybrid": [
+              -1477,
+              -1200,
+              -1
+            ],
+            "original": [
+              -1934,
+              -1200,
+              -1
+            ],
+            "width": [
+              -1302,
+              -1200,
+              -1
+            ]
+          },
+          "fraction": "22175659/3581",
+          "gains": [
+            277,
+            7161,
+            0
+          ],
+          "initial": [
+            -5700,
+            -1200,
+            5961
+          ],
+          "n": 7438,
+          "prefixes": 24261,
+          "queries": {
+            "challenger": 5962,
+            "hybrid": 5962,
+            "original": 6196,
+            "width": 6137
+          },
+          "target": -1200,
+          "threshold": 5962,
+          "uniform": 6192.588383133203,
+          "widths": [
+            1052,
+            3215,
+            4223
+          ],
+          "worst": 6239
+        },
+        "QAMR/SearchQA": {
+          "best": 2571,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -6832,
+              -5036,
+              -1
+            ],
+            "hybrid": [
+              -5181,
+              -5036,
+              -1
+            ],
+            "original": [
+              -6786,
+              -5036,
+              -1
+            ],
+            "width": [
+              -5179,
+              -5036,
+              -1
+            ]
+          },
+          "fraction": "19930392/7607",
+          "gains": [
+            145,
+            7606,
+            0
+          ],
+          "initial": [
+            -7606,
+            -5036,
+            2570
+          ],
+          "n": 7751,
+          "prefixes": 10336,
+          "queries": {
+            "challenger": 2571,
+            "hybrid": 2571,
+            "original": 2617,
+            "width": 2573
+          },
+          "target": -5036,
+          "threshold": 2571,
+          "uniform": 2620.006835809123,
+          "widths": [
+            739,
+            5326,
+            2425
+          ],
+          "worst": 2716
+        },
+        "QAMR/TriviaQA-web": {
+          "best": 3335,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -6141,
+              -4180,
+              -1
+            ],
+            "hybrid": [
+              -4360,
+              -4180,
+              -1
+            ],
+            "original": [
+              -6067,
+              -4180,
+              -1
+            ],
+            "width": [
+              -4355,
+              -4180,
+              -1
+            ]
+          },
+          "fraction": "570285/167",
+          "gains": [
+            180,
+            7514,
+            0
+          ],
+          "initial": [
+            -7512,
+            -4180,
+            3334
+          ],
+          "n": 7694,
+          "prefixes": 13423,
+          "queries": {
+            "challenger": 3335,
+            "hybrid": 3335,
+            "original": 3409,
+            "width": 3340
+          },
+          "target": -4180,
+          "threshold": 3335,
+          "uniform": 3414.880239520958,
+          "widths": [
+            796,
+            4542,
+            3152
+          ],
+          "worst": 3515
+        },
+        "SQuAD/SearchQA": {
+          "best": 965,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -5958,
+              -3836,
+              -1
+            ],
+            "hybrid": [
+              -5296,
+              -3836,
+              -1
+            ],
+            "original": [
+              -5808,
+              -3836,
+              -1
+            ],
+            "width": [
+              -5296,
+              -3836,
+              -1
+            ]
+          },
+          "fraction": "5423300/4801",
+          "gains": [
+            819,
+            4800,
+            0
+          ],
+          "initial": [
+            -6261,
+            -3836,
+            964
+          ],
+          "n": 5619,
+          "prefixes": 4014,
+          "queries": {
+            "challenger": 965,
+            "hybrid": 965,
+            "original": 1115,
+            "width": 965
+          },
+          "target": -3836,
+          "threshold": 965,
+          "uniform": 1129.6188294105395,
+          "widths": [
+            2871,
+            4013,
+            1606
+          ],
+          "worst": 1784
+        },
+        "SQuAD/TriviaQA-web": {
+          "best": 1684,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -5379,
+              -2980,
+              -1
+            ],
+            "hybrid": [
+              -4438,
+              -2980,
+              -1
+            ],
+            "original": [
+              -5007,
+              -2980,
+              -1
+            ],
+            "width": [
+              -4438,
+              -2980,
+              -1
+            ]
+          },
+          "fraction": "217657/106",
+          "gains": [
+            1023,
+            4663,
+            0
+          ],
+          "initial": [
+            -6122,
+            -2980,
+            1683
+          ],
+          "n": 5686,
+          "prefixes": 7112,
+          "queries": {
+            "challenger": 1684,
+            "hybrid": 1684,
+            "original": 2056,
+            "width": 1684
+          },
+          "target": -2980,
+          "threshold": 1684,
+          "uniform": 2053.367924528302,
+          "widths": [
+            2804,
+            3567,
+            2119
+          ],
+          "worst": 2707
+        },
+        "SearchQA/TriviaQA-web": {
+          "best": 2079,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              856,
+              2125
+            ],
+            "hybrid": [
+              1,
+              856,
+              1800
+            ],
+            "original": [
+              1,
+              856,
+              1475
+            ],
+            "width": [
+              1,
+              856,
+              1314
+            ]
+          },
+          "fraction": "8064441/2935",
+          "gains": [
+            944,
+            2934,
+            0
+          ],
+          "initial": [
+            -2078,
+            856,
+            2936
+          ],
+          "n": 3878,
+          "prefixes": 9456,
+          "queries": {
+            "challenger": 2079,
+            "hybrid": 2079,
+            "original": 2729,
+            "width": 2565
+          },
+          "target": 856,
+          "threshold": 2079,
+          "uniform": 2747.6800681431005,
+          "widths": [
+            4612,
+            2742,
+            1136
+          ],
+          "worst": 3023
+        }
+      },
+      "empty": 0,
+      "multiple": 0,
+      "new": 0,
+      "requiresAll": [],
+      "systems": {
+        "DuoRC": {
+          "full": 2899,
+          "initial": 2899
+        },
+        "HotpotQA": {
+          "full": 3392,
+          "initial": 3392
+        },
+        "NaturalQuestionsShort": {
+          "full": 3340,
+          "initial": 3340
+        },
+        "NewsQA": {
+          "full": 2817,
+          "initial": 2817
+        },
+        "QAMR": {
+          "full": 785,
+          "initial": 785
+        },
+        "SQuAD": {
+          "full": 1985,
+          "initial": 1985
+        },
+        "SearchQA": {
+          "full": 5821,
+          "initial": 5821
+        },
+        "TriviaQA-web": {
+          "full": 4965,
+          "initial": 4965
+        }
+      },
+      "threshold": true,
+      "total": 8490,
+      "totals": {
+        "certified0": 0,
+        "challengerDelta": 0.0,
+        "changes": 0,
+        "first_behind": 0,
+        "informative": 170352,
+        "mincost": 94127,
+        "n": 28,
+        "prefixes": 402585,
+        "steps": {
+          "challenger": 94127,
+          "hybrid": 94127,
+          "original": 110739,
+          "width": 103480
+        },
+        "ties": 0,
+        "uniform": 110948.06530462454,
+        "uniformDelta": 0.1516120651445321,
+        "versus_uniform": {
+          "challenger": [
+            28,
+            0,
+            0
+          ],
+          "hybrid": [
+            28,
+            0,
+            0
+          ],
+          "original": [
+            15,
+            0,
+            13
+          ],
+          "width": [
+            28,
+            0,
+            0
+          ]
+        },
+        "worst": 118062
+      },
+      "worst": "QAMR/SearchQA"
+    },
+    "TriviaQA-web": {
+      "details": {
+        "DuoRC/HotpotQA": {
+          "best": 1353,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -503,
+              -24,
+              -1
+            ],
+            "hybrid": [
+              -484,
+              -24,
+              -1
+            ],
+            "original": [
+              -106,
+              -54,
+              -1
+            ],
+            "width": [
+              -98,
+              -52,
+              -1
+            ]
+          },
+          "fraction": "1870932185412887826046131096779985515530389765426651289624695849001366029289674162654348570277/1004041223997645666731798851431321159454691671354596962792479909607251033946668384235776900",
+          "gains": [
+            525,
+            1311,
+            91
+          ],
+          "initial": [
+            -1461,
+            -24,
+            1443
+          ],
+          "n": 1927,
+          "prefixes": 6585,
+          "queries": {
+            "challenger": 1444,
+            "hybrid": 1444,
+            "original": 1863,
+            "width": 1830
+          },
+          "target": -50,
+          "threshold": 1444,
+          "uniform": 1863.4017614970708,
+          "widths": [
+            1966,
+            950,
+            977
+          ],
+          "worst": 1903
+        },
+        "DuoRC/NaturalQuestionsShort": {
+          "best": 1141,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -666,
+              -230,
+              -1
+            ],
+            "hybrid": [
+              -531,
+              -234,
+              -1
+            ],
+            "original": [
+              -472,
+              -255,
+              -1
+            ],
+            "width": [
+              -383,
+              -251,
+              -1
+            ]
+          },
+          "fraction": "3142339840489604532413809799859332913013769316870516561684746805515518690026043997328294115637648286474362446336355841227176621198/2203180489724826152359464901301996386782494977625624806430679587996572428800938877808711271744266785096505571978725015716495025",
+          "gains": [
+            329,
+            1318,
+            76
+          ],
+          "initial": [
+            -1358,
+            -210,
+            1216
+          ],
+          "n": 1723,
+          "prefixes": 5143,
+          "queries": {
+            "challenger": 1197,
+            "hybrid": 1193,
+            "original": 1408,
+            "width": 1341
+          },
+          "target": -254,
+          "threshold": 1217,
+          "uniform": 1426.2743588847222,
+          "widths": [
+            2170,
+            872,
+            851
+          ],
+          "worst": 1546
+        },
+        "DuoRC/NewsQA": {
+          "best": 1327,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -506,
+              -63,
+              -1
+            ],
+            "hybrid": [
+              -464,
+              -61,
+              -1
+            ],
+            "original": [
+              -166,
+              -87,
+              -1
+            ],
+            "width": [
+              -148,
+              -83,
+              -1
+            ]
+          },
+          "fraction": "23344384578549328269940412991099461769156966798450231527313294288937132581364093155987798185719027277229911202087653/13096350731864502476771902859209558388409320234813612307821562378221898743479225821556744089886926498075194950500",
+          "gains": [
+            479,
+            1346,
+            63
+          ],
+          "initial": [
+            -1483,
+            -96,
+            1389
+          ],
+          "n": 1888,
+          "prefixes": 6371,
+          "queries": {
+            "challenger": 1423,
+            "hybrid": 1425,
+            "original": 1778,
+            "width": 1741
+          },
+          "target": -83,
+          "threshold": 1390,
+          "uniform": 1782.510644110234,
+          "widths": [
+            2005,
+            904,
+            984
+          ],
+          "worst": 1847
+        },
+        "DuoRC/QAMR": {
+          "best": 1426,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              32,
+              489
+            ],
+            "hybrid": [
+              1,
+              33,
+              469
+            ],
+            "original": [
+              1,
+              56,
+              105
+            ],
+            "width": [
+              1,
+              56,
+              104
+            ]
+          },
+          "fraction": "5384737311574201333753156345258108969543987048137617855480357451241380801575822730061607953389225494201/2813896555649083199846929186652789870932207765133912666718927229748495260974287136920069307432843330",
+          "gains": [
+            504,
+            1411,
+            73
+          ],
+          "initial": [
+            -1498,
+            54,
+            1552
+          ],
+          "n": 1988,
+          "prefixes": 6849,
+          "queries": {
+            "challenger": 1521,
+            "hybrid": 1520,
+            "original": 1919,
+            "width": 1885
+          },
+          "target": 59,
+          "threshold": 1499,
+          "uniform": 1913.6230508417182,
+          "widths": [
+            1905,
+            926,
+            1062
+          ],
+          "worst": 1959
+        },
+        "DuoRC/SQuAD": {
+          "best": 1167,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -638,
+              -204,
+              -1
+            ],
+            "hybrid": [
+              -509,
+              -201,
+              -1
+            ],
+            "original": [
+              -419,
+              -227,
+              -1
+            ],
+            "width": [
+              -338,
+              -219,
+              -1
+            ]
+          },
+          "fraction": "115755477500340926981457192401639497292107126843554321985333055784357550010435133944563699461428327093004187195593928256078861/78261159630539876690536412602190279587344250844877385868607129295060770866178248640908847231080761458087716668827481815900",
+          "gains": [
+            355,
+            1315,
+            70
+          ],
+          "initial": [
+            -1406,
+            -196,
+            1236
+          ],
+          "n": 1740,
+          "prefixes": 5330,
+          "queries": {
+            "challenger": 1229,
+            "hybrid": 1232,
+            "original": 1462,
+            "width": 1403
+          },
+          "target": -219,
+          "threshold": 1237,
+          "uniform": 1479.0922859667112,
+          "widths": [
+            2153,
+            838,
+            902
+          ],
+          "worst": 1592
+        },
+        "DuoRC/SearchQA": {
+          "best": 1195,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -967,
+              -358,
+              -1
+            ],
+            "hybrid": [
+              -788,
+              -381,
+              -1
+            ],
+            "original": [
+              -703,
+              -383,
+              -1
+            ],
+            "width": [
+              -622,
+              -392,
+              -1
+            ]
+          },
+          "fraction": "57934032192629236799082671284812239025680002748621286881295699349558017714235547529015251024345010835182494909840724979987095321085375842160909335106964225030030909136740108109175857161947904/36717718473143469373420575165011143317674736556060625746014892556062985484270065428753296628891651163157947604022210292158955467449120102300562156635164469166474517693893909065953502528375",
+          "gains": [
+            460,
+            1463,
+            124
+          ],
+          "initial": [
+            -1640,
+            -322,
+            1318
+          ],
+          "n": 2047,
+          "prefixes": 5533,
+          "queries": {
+            "challenger": 1283,
+            "hybrid": 1260,
+            "original": 1560,
+            "width": 1426
+          },
+          "target": -393,
+          "threshold": 1319,
+          "uniform": 1577.82222321368,
+          "widths": [
+            1846,
+            1136,
+            911
+          ],
+          "worst": 1779
+        },
+        "DuoRC/TriviaQA-web": {
+          "best": 805,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -1340,
+              -794,
+              -1
+            ],
+            "hybrid": [
+              -1069,
+              -869,
+              -1
+            ],
+            "original": [
+              -1257,
+              -816,
+              -1
+            ],
+            "width": [
+              -1048,
+              -871,
+              -1
+            ]
+          },
+          "fraction": "139169991889185490625744626733790948677042697016016629049397977896036306337368928555750197579237043779563826306051390028591227849687106158908834404105447951836917378563263813885632847200870545/139113941317170235951328910048328467972066120951607635166910336245142681300887365223223923825728150522211476404651933852392107858881360179717008766228083092918009013188971072405699113956539",
+          "gains": [
+            259,
+            1519,
+            125
+          ],
+          "initial": [
+            -1703,
+            -774,
+            929
+          ],
+          "n": 1903,
+          "prefixes": 3606,
+          "queries": {
+            "challenger": 910,
+            "hybrid": 835,
+            "original": 1001,
+            "width": 856
+          },
+          "target": -840,
+          "threshold": 930,
+          "uniform": 1000.4029112501921,
+          "widths": [
+            1990,
+            1174,
+            729
+          ],
+          "worst": 1189
+        },
+        "HotpotQA/NaturalQuestionsShort": {
+          "best": 1069,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -588,
+              -187,
+              -1
+            ],
+            "hybrid": [
+              -484,
+              -200,
+              -1
+            ],
+            "original": [
+              -378,
+              -199,
+              -1
+            ],
+            "width": [
+              -327,
+              -209,
+              -1
+            ]
+          },
+          "fraction": "94568607395587955337165975304718210511773528097299600117792432372450557616479939857349597461269583203413273372764702785498001510627922003/68682159295255947774426782946276688476433818885599131004029208161524637486187149992391296647645588183664328317687032551037499902702700",
+          "gains": [
+            348,
+            1190,
+            82
+          ],
+          "initial": [
+            -1274,
+            -186,
+            1150
+          ],
+          "n": 1620,
+          "prefixes": 4954,
+          "queries": {
+            "challenger": 1150,
+            "hybrid": 1137,
+            "original": 1369,
+            "width": 1294
+          },
+          "target": -204,
+          "threshold": 1151,
+          "uniform": 1376.902071308641,
+          "widths": [
+            2273,
+            816,
+            804
+          ],
+          "worst": 1499
+        },
+        "HotpotQA/NewsQA": {
+          "best": 1385,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -489,
+              -11,
+              -1
+            ],
+            "hybrid": [
+              -483,
+              -11,
+              -1
+            ],
+            "original": [
+              -64,
+              -34,
+              -1
+            ],
+            "width": [
+              -62,
+              -33,
+              -1
+            ]
+          },
+          "fraction": "13428019169810402073684277206632245539832076446923919037688305993/6862863665578963231755794618683142988212618100343594250097590",
+          "gains": [
+            583,
+            1345,
+            72
+          ],
+          "initial": [
+            -1532,
+            -72,
+            1456
+          ],
+          "n": 2000,
+          "prefixes": 6933,
+          "queries": {
+            "challenger": 1518,
+            "hybrid": 1518,
+            "original": 1954,
+            "width": 1939
+          },
+          "target": -33,
+          "threshold": 1457,
+          "uniform": 1956.6204173863027,
+          "widths": [
+            1893,
+            1012,
+            988
+          ],
+          "worst": 1984
+        },
+        "HotpotQA/QAMR": {
+          "best": 1449,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              70,
+              593
+            ],
+            "hybrid": [
+              1,
+              68,
+              545
+            ],
+            "original": [
+              1,
+              105,
+              198
+            ],
+            "width": [
+              1,
+              106,
+              189
+            ]
+          },
+          "fraction": "3181557708774900206143369682598614776003474875947207440616761532669590126800547282262960318934938339725917578664589999549930017504144943480561943462647/1626182338481241687836712608121068553281563620424304197365112752933345563842470198955125193524153908751562663196359865237663805123417073155184955540",
+          "gains": [
+            537,
+            1466,
+            91
+          ],
+          "initial": [
+            -1539,
+            78,
+            1611
+          ],
+          "n": 2094,
+          "prefixes": 6971,
+          "queries": {
+            "challenger": 1548,
+            "hybrid": 1550,
+            "original": 1963,
+            "width": 1906
+          },
+          "target": 109,
+          "threshold": 1540,
+          "uniform": 1956.458161848128,
+          "widths": [
+            1799,
+            1038,
+            1056
+          ],
+          "worst": 2040
+        },
+        "HotpotQA/SQuAD": {
+          "best": 1140,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -577,
+              -153,
+              -1
+            ],
+            "hybrid": [
+              -483,
+              -155,
+              -1
+            ],
+            "original": [
+              -313,
+              -170,
+              -1
+            ],
+            "width": [
+              -273,
+              -172,
+              -1
+            ]
+          },
+          "fraction": "7848389436664647318014106586269764368832831558183881136234120309919862634877267446438141389541606523071711301202/5248905192552667709206360035394917060810392460291877460896995074019557318403135710927209096442903921619753825",
+          "gains": [
+            396,
+            1243,
+            65
+          ],
+          "initial": [
+            -1356,
+            -172,
+            1204
+          ],
+          "n": 1704,
+          "prefixes": 5382,
+          "queries": {
+            "challenger": 1224,
+            "hybrid": 1222,
+            "original": 1500,
+            "width": 1432
+          },
+          "target": -169,
+          "threshold": 1205,
+          "uniform": 1495.243131424858,
+          "widths": [
+            2189,
+            848,
+            856
+          ],
+          "worst": 1601
+        },
+        "HotpotQA/SearchQA": {
+          "best": 1169,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -856,
+              -301,
+              -1
+            ],
+            "hybrid": [
+              -708,
+              -331,
+              -1
+            ],
+            "original": [
+              -609,
+              -329,
+              -1
+            ],
+            "width": [
+              -562,
+              -347,
+              -1
+            ]
+          },
+          "fraction": "6640697844671967961991385992440636080137204833738469316649808798347066466387761368278160021160486435327197656629626360113722671132742269681799255834454882097697814327434009/4307139390291127721798687116229959469879262578164804099897992501705487995535813603880077191727880353973102438554424646271097875738279586231141113896974984987665949410923",
+          "gains": [
+            443,
+            1400,
+            111
+          ],
+          "initial": [
+            -1583,
+            -298,
+            1279
+          ],
+          "n": 1954,
+          "prefixes": 5464,
+          "queries": {
+            "challenger": 1277,
+            "hybrid": 1247,
+            "original": 1543,
+            "width": 1393
+          },
+          "target": -343,
+          "threshold": 1280,
+          "uniform": 1541.788468615851,
+          "widths": [
+            1939,
+            1046,
+            908
+          ],
+          "worst": 1723
+        },
+        "HotpotQA/TriviaQA-web": {
+          "best": 772,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -1286,
+              -758,
+              -1
+            ],
+            "hybrid": [
+              -1037,
+              -829,
+              -1
+            ],
+            "original": [
+              -1192,
+              -772,
+              -1
+            ],
+            "width": [
+              -1015,
+              -830,
+              -1
+            ]
+          },
+          "fraction": "59675273602191705128601212916772619892453427773246583801790865443354307623807221448710299806272691087380471075220599449675926280501864646903850665724132633012445969307759744283205701/61020880350953971162165119659265611210279767253540455474133445494235334848477909204461907923142222744072496107887380068325340034258742462103385685440993167917143311115438442572750",
+          "gains": [
+            285,
+            1444,
+            117
+          ],
+          "initial": [
+            -1644,
+            -750,
+            888
+          ],
+          "n": 1846,
+          "prefixes": 3506,
+          "queries": {
+            "challenger": 881,
+            "hybrid": 810,
+            "original": 979,
+            "width": 832
+          },
+          "target": -790,
+          "threshold": 889,
+          "uniform": 977.9484212449382,
+          "widths": [
+            2047,
+            1160,
+            686
+          ],
+          "worst": 1174
+        },
+        "NaturalQuestionsShort/NewsQA": {
+          "best": 1137,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              134,
+              544
+            ],
+            "hybrid": [
+              1,
+              140,
+              462
+            ],
+            "original": [
+              1,
+              165,
+              326
+            ],
+            "width": [
+              1,
+              164,
+              268
+            ]
+          },
+          "fraction": "34880936281411084795100060009441122116904022956616020422154424757239702751802495710206037731910558843359816172899902855693701705485299329/23999678186351424575693420317568359029994002696289524177848994262891361951030124855525167898089966262528009622612014327405187312376200",
+          "gains": [
+            349,
+            1223,
+            84
+          ],
+          "initial": [
+            -1220,
+            114,
+            1268
+          ],
+          "n": 1656,
+          "prefixes": 5229,
+          "queries": {
+            "challenger": 1201,
+            "hybrid": 1195,
+            "original": 1440,
+            "width": 1389
+          },
+          "target": 171,
+          "threshold": 1221,
+          "uniform": 1453.3918334474924,
+          "widths": [
+            2237,
+            824,
+            832
+          ],
+          "worst": 1570
+        },
+        "NaturalQuestionsShort/QAMR": {
+          "best": 1258,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              269,
+              761
+            ],
+            "hybrid": [
+              1,
+              290,
+              625
+            ],
+            "original": [
+              1,
+              299,
+              544
+            ],
+            "width": [
+              1,
+              311,
+              468
+            ]
+          },
+          "fraction": "1034703954466898063926778110013448620459850718534817188189933675750004690058421533389209201683153871683014593198528632218758612904571298169649215348/655705012513960646182789768921422025212110724187468039608301678153730479934174991688488998837951146404957713405879311183293269399762070489378795",
+          "gains": [
+            374,
+            1482,
+            88
+          ],
+          "initial": [
+            -1345,
+            264,
+            1541
+          ],
+          "n": 1944,
+          "prefixes": 5716,
+          "queries": {
+            "challenger": 1341,
+            "hybrid": 1320,
+            "original": 1574,
+            "width": 1477
+          },
+          "target": 313,
+          "threshold": 1346,
+          "uniform": 1578.0022033076468,
+          "widths": [
+            1949,
+            1002,
+            942
+          ],
+          "worst": 1720
+        },
+        "NaturalQuestionsShort/SQuAD": {
+          "best": 975,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              21,
+              341
+            ],
+            "hybrid": [
+              1,
+              22,
+              327
+            ],
+            "original": [
+              1,
+              35,
+              67
+            ],
+            "width": [
+              1,
+              35,
+              78
+            ]
+          },
+          "fraction": "25265364147393844116024764924583104775341241293885928335127957/19306637843139323783961080750154942835407142147187509876400",
+          "gains": [
+            343,
+            950,
+            59
+          ],
+          "initial": [
+            -1033,
+            14,
+            1005
+          ],
+          "n": 1352,
+          "prefixes": 4641,
+          "queries": {
+            "challenger": 1027,
+            "hybrid": 1026,
+            "original": 1309,
+            "width": 1275
+          },
+          "target": 35,
+          "threshold": 1034,
+          "uniform": 1308.6361464211116,
+          "widths": [
+            2541,
+            666,
+            686
+          ],
+          "worst": 1335
+        },
+        "NaturalQuestionsShort/SearchQA": {
+          "best": 1138,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -673,
+              -107,
+              -1
+            ],
+            "hybrid": [
+              -621,
+              -112,
+              -1
+            ],
+            "original": [
+              -280,
+              -142,
+              -1
+            ],
+            "width": [
+              -277,
+              -141,
+              -1
+            ]
+          },
+          "fraction": "46122989308686430817088935503420605863231946175565498654131412927786698927060051718042265640887563703095122967535241341335091774674446346117054/27752281924202977447641714336186380327434360049389968551114513361928893854109558027579855008772380410733274860514176488244926472153604426081",
+          "gains": [
+            573,
+            1185,
+            91
+          ],
+          "initial": [
+            -1408,
+            -112,
+            1228
+          ],
+          "n": 1849,
+          "prefixes": 5689,
+          "queries": {
+            "challenger": 1234,
+            "hybrid": 1229,
+            "original": 1649,
+            "width": 1573
+          },
+          "target": -139,
+          "threshold": 1229,
+          "uniform": 1661.9530399214566,
+          "widths": [
+            2044,
+            1062,
+            787
+          ],
+          "worst": 1780
+        },
+        "NaturalQuestionsShort/TriviaQA-web": {
+          "best": 713,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -1067,
+              -553,
+              -1
+            ],
+            "hybrid": [
+              -866,
+              -614,
+              -1
+            ],
+            "original": [
+              -941,
+              -577,
+              -1
+            ],
+            "width": [
+              -827,
+              -622,
+              -1
+            ]
+          },
+          "fraction": "175163508255769685209484076699859656285542637193123891707019111232785431869804806030622979294640823430731177310978938542517226264037962402187660487/186510239027632856278842167109643840937452350729673530785187497762739740158030268382128067245632862430317460271875579995865156026353633016664855",
+          "gains": [
+            323,
+            1205,
+            93
+          ],
+          "initial": [
+            -1437,
+            -564,
+            805
+          ],
+          "n": 1621,
+          "prefixes": 3324,
+          "queries": {
+            "challenger": 817,
+            "hybrid": 756,
+            "original": 952,
+            "width": 795
+          },
+          "target": -586,
+          "threshold": 806,
+          "uniform": 939.1629605376139,
+          "widths": [
+            2272,
+            1000,
+            621
+          ],
+          "worst": 1129
+        },
+        "NewsQA/QAMR": {
+          "best": 1389,
+          "changed": false,
+          "end": {
+            "challenger": [
+              1,
+              116,
+              586
+            ],
+            "hybrid": [
+              1,
+              124,
+              518
+            ],
+            "original": [
+              2,
+              137,
+              254
+            ],
+            "width": [
+              1,
+              141,
+              246
+            ]
+          },
+          "fraction": "33300802730863462073786830795840002441594173010546524694340612880828040316933834842905578398073216756467161263058809980010329770291/18193107321249304738631789009178851649432490432035661949422564324003940667548508030025675543735160857614006305125041140454220770",
+          "gains": [
+            477,
+            1455,
+            75
+          ],
+          "initial": [
+            -1463,
+            150,
+            1611
+          ],
+          "n": 2007,
+          "prefixes": 6598,
+          "queries": {
+            "challenger": 1498,
+            "hybrid": 1490,
+            "original": 1844,
+            "width": 1762
+          },
+          "target": 142,
+          "threshold": 1464,
+          "uniform": 1830.4076452057518,
+          "widths": [
+            1886,
+            940,
+            1067
+          ],
+          "worst": 1937
+        },
+        "NewsQA/SQuAD": {
+          "best": 1160,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -507,
+              -106,
+              -1
+            ],
+            "hybrid": [
+              -443,
+              -107,
+              -1
+            ],
+            "original": [
+              -262,
+              -137,
+              -1
+            ],
+            "width": [
+              -219,
+              -133,
+              -1
+            ]
+          },
+          "fraction": "1762447900103075496615650613175848821702834865536356441132386812027318640269643372655560488236928640251084554058128882003653609643/1169329763612332277325203328772477278688368214793004385007580411040187699821164902816549943880416002445800444066801893112185500",
+          "gains": [
+            377,
+            1218,
+            77
+          ],
+          "initial": [
+            -1312,
+            -100,
+            1236
+          ],
+          "n": 1672,
+          "prefixes": 5415,
+          "queries": {
+            "challenger": 1231,
+            "hybrid": 1230,
+            "original": 1496,
+            "width": 1454
+          },
+          "target": -136,
+          "threshold": 1237,
+          "uniform": 1507.2291452314214,
+          "widths": [
+            2221,
+            796,
+            876
+          ],
+          "worst": 1605
+        },
+        "NewsQA/SearchQA": {
+          "best": 1228,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -832,
+              -261,
+              -1
+            ],
+            "hybrid": [
+              -702,
+              -280,
+              -1
+            ],
+            "original": [
+              -558,
+              -292,
+              -1
+            ],
+            "width": [
+              -514,
+              -306,
+              -1
+            ]
+          },
+          "fraction": "824792755719603699996518956712553528525772780490932748673793673273939309186079450526902364203450597896388732390156173971636681001536451961227427778957676985247799257479991216572560733289532627/506004289938920524370226828417174029749014395860824206887741077510202822284280598896272740264562731823308799457252252729952616435286765213355955728405995768609653556338165477209016543031068",
+          "gains": [
+            465,
+            1410,
+            127
+          ],
+          "initial": [
+            -1582,
+            -226,
+            1354
+          ],
+          "n": 2002,
+          "prefixes": 5728,
+          "queries": {
+            "challenger": 1320,
+            "hybrid": 1301,
+            "original": 1614,
+            "width": 1489
+          },
+          "target": -310,
+          "threshold": 1355,
+          "uniform": 1630.0113894670021,
+          "widths": [
+            1891,
+            1068,
+            934
+          ],
+          "worst": 1820
+        },
+        "NewsQA/TriviaQA-web": {
+          "best": 777,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -1227,
+              -706,
+              -1
+            ],
+            "hybrid": [
+              -987,
+              -784,
+              -1
+            ],
+            "original": [
+              -1136,
+              -719,
+              -1
+            ],
+            "width": [
+              -969,
+              -785,
+              -1
+            ]
+          },
+          "fraction": "567292835917703964324115099232116358172374875338480584564015423802577980676435492040147974498867823311929936782866494892123639848651806587622255023937739137711614374648671155104906443092028183764391/578407849517195713021184085591739798294616073765301452708808194403395445462106074287118233413043208757499252824657060097646344741321536569787985619827809690789372992371223596249211147279246328205",
+          "gains": [
+            260,
+            1397,
+            136
+          ],
+          "initial": [
+            -1592,
+            -678,
+            912
+          ],
+          "n": 1793,
+          "prefixes": 3503,
+          "queries": {
+            "challenger": 885,
+            "hybrid": 807,
+            "original": 982,
+            "width": 825
+          },
+          "target": -757,
+          "threshold": 913,
+          "uniform": 980.7834322982138,
+          "widths": [
+            2100,
+            1082,
+            711
+          ],
+          "worst": 1173
+        },
+        "QAMR/SQuAD": {
+          "best": 1217,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -729,
+              -244,
+              -1
+            ],
+            "hybrid": [
+              -591,
+              -258,
+              -1
+            ],
+            "original": [
+              -497,
+              -270,
+              -1
+            ],
+            "width": [
+              -417,
+              -278,
+              -1
+            ]
+          },
+          "fraction": "220353021124936040622833242847674794479338975305285141275398732305640063530263917467131902608134599406012246637805582368113776217216/142716554327421975322230013062654894667743327856624071007362560058329169224535483042383104580786202677319929220013634215938764067",
+          "gains": [
+            381,
+            1418,
+            76
+          ],
+          "initial": [
+            -1516,
+            -250,
+            1292
+          ],
+          "n": 1875,
+          "prefixes": 5595,
+          "queries": {
+            "challenger": 1299,
+            "hybrid": 1285,
+            "original": 1548,
+            "width": 1459
+          },
+          "target": -278,
+          "threshold": 1293,
+          "uniform": 1543.9906194722132,
+          "widths": [
+            2018,
+            942,
+            933
+          ],
+          "worst": 1674
+        },
+        "QAMR/SearchQA": {
+          "best": 1256,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -1024,
+              -402,
+              -1
+            ],
+            "hybrid": [
+              -823,
+              -436,
+              -1
+            ],
+            "original": [
+              -780,
+              -427,
+              -1
+            ],
+            "width": [
+              -675,
+              -450,
+              -1
+            ]
+          },
+          "fraction": "54801936895643277349911534477668246998302944760910565831059787265072877503721450684346237499135652524216615581538491110941786322761796610780615477309747828271600716636635247475376639774286980792830041/33840144884355529414625951890158818867177549657037875403999682268716866189136215686741112396105471406138027785597066824796267472037661362925884866172253663809786075803435625772825663603772556728635",
+          "gains": [
+            440,
+            1578,
+            129
+          ],
+          "initial": [
+            -1760,
+            -376,
+            1384
+          ],
+          "n": 2147,
+          "prefixes": 5778,
+          "queries": {
+            "challenger": 1359,
+            "hybrid": 1325,
+            "original": 1617,
+            "width": 1473
+          },
+          "target": -452,
+          "threshold": 1385,
+          "uniform": 1619.4356461215534,
+          "widths": [
+            1746,
+            1150,
+            997
+          ],
+          "worst": 1825
+        },
+        "QAMR/TriviaQA-web": {
+          "best": 843,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -1409,
+              -841,
+              -1
+            ],
+            "hybrid": [
+              -1136,
+              -925,
+              -1
+            ],
+            "original": [
+              -1319,
+              -860,
+              -1
+            ],
+            "width": [
+              -1116,
+              -927,
+              -1
+            ]
+          },
+          "fraction": "6974694071409935862102584903473272430141072806813426045634039609503274447886497355383629480777066973553859372410960800021517775736675423072001289654133163144368638051999930767210641729438819777618393255003/6656285507796867245153492288613733658581958384881553139920092292618555109674640361486159121765759443746693304213236060415723785911660203282917568303315854118025390767516372259151826728443840959243717635",
+          "gains": [
+            272,
+            1609,
+            132
+          ],
+          "initial": [
+            -1802,
+            -828,
+            974
+          ],
+          "n": 2013,
+          "prefixes": 3801,
+          "queries": {
+            "challenger": 962,
+            "hybrid": 878,
+            "original": 1059,
+            "width": 898
+          },
+          "target": -899,
+          "threshold": 975,
+          "uniform": 1047.8357731560793,
+          "widths": [
+            1880,
+            1250,
+            763
+          ],
+          "worst": 1247
+        },
+        "SQuAD/SearchQA": {
+          "best": 1220,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -722,
+              -138,
+              -1
+            ],
+            "hybrid": [
+              -651,
+              -145,
+              -1
+            ],
+            "original": [
+              -339,
+              -169,
+              -1
+            ],
+            "width": [
+              -339,
+              -173,
+              -1
+            ]
+          },
+          "fraction": "2602129394953932941477154981950583929146179103463061164376242647894044470887745186419574603420916689915747408677091622538067888661237146963898760319705109261656473657215115723/1495380145388112305704306826716150039831941859477837998653094338632867848617048834560838416240488761371662247866903401464208365217715772711128396568563920615366410405661440",
+          "gains": [
+            573,
+            1278,
+            115
+          ],
+          "initial": [
+            -1486,
+            -126,
+            1334
+          ],
+          "n": 1966,
+          "prefixes": 5990,
+          "queries": {
+            "challenger": 1323,
+            "hybrid": 1316,
+            "original": 1719,
+            "width": 1628
+          },
+          "target": -174,
+          "threshold": 1335,
+          "uniform": 1740.1123072144132,
+          "widths": [
+            1927,
+            1112,
+            854
+          ],
+          "worst": 1880
+        },
+        "SQuAD/TriviaQA-web": {
+          "best": 755,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -1074,
+              -579,
+              -1
+            ],
+            "hybrid": [
+              -884,
+              -655,
+              -1
+            ],
+            "original": [
+              -973,
+              -597,
+              -1
+            ],
+            "width": [
+              -841,
+              -662,
+              -1
+            ]
+          },
+          "fraction": "501156409501319885763138265936204936015797651003050714176317064008046727105374034189976168933526210669008727957928617138565039268980364216341271283674114885498152234250777651147/511060703586071678905041085868007274538269571630877310972418531679874112616460714840108972640484196449338877715785477050966270813032453310336498621730685121081122302375096500",
+          "gains": [
+            303,
+            1258,
+            117
+          ],
+          "initial": [
+            -1475,
+            -578,
+            871
+          ],
+          "n": 1678,
+          "prefixes": 3485,
+          "queries": {
+            "challenger": 871,
+            "hybrid": 795,
+            "original": 977,
+            "width": 838
+          },
+          "target": -621,
+          "threshold": 872,
+          "uniform": 980.6201220026229,
+          "widths": [
+            2215,
+            1010,
+            668
+          ],
+          "worst": 1175
+        },
+        "SearchQA/TriviaQA-web": {
+          "best": 753,
+          "changed": false,
+          "end": {
+            "challenger": [
+              -881,
+              -426,
+              -2
+            ],
+            "hybrid": [
+              -717,
+              -460,
+              -1
+            ],
+            "original": [
+              -738,
+              -445,
+              -1
+            ],
+            "width": [
+              -643,
+              -475,
+              -1
+            ]
+          },
+          "fraction": "2135789284296921793783297968941761128089342844870510009960137456465997620795269695193815907486658787080785651445035991453/2144407784873594351069726725990500129128284888235357961006453946998993282560866755753046093604896193483429748108461160",
+          "gains": [
+            335,
+            1126,
+            73
+          ],
+          "initial": [
+            -1277,
+            -452,
+            825
+          ],
+          "n": 1534,
+          "prefixes": 3573,
+          "queries": {
+            "challenger": 853,
+            "hybrid": 818,
+            "original": 1006,
+            "width": 892
+          },
+          "target": -447,
+          "threshold": 826,
+          "uniform": 995.9809413874234,
+          "widths": [
+            2359,
+            966,
+            568
+          ],
+          "worst": 1161
+        }
+      },
+      "empty": 0,
+      "multiple": 909,
+      "new": 2772,
+      "requiresAll": [],
+      "systems": {
+        "DuoRC": {
+          "full": 2056,
+          "initial": 1736
+        },
+        "HotpotQA": {
+          "full": 2106,
+          "initial": 1760
+        },
+        "NaturalQuestionsShort": {
+          "full": 2310,
+          "initial": 1946
+        },
+        "NewsQA": {
+          "full": 2139,
+          "initial": 1832
+        },
+        "QAMR": {
+          "full": 1997,
+          "initial": 1682
+        },
+        "SQuAD": {
+          "full": 2275,
+          "initial": 1932
+        },
+        "SearchQA": {
+          "full": 2449,
+          "initial": 2058
+        },
+        "TriviaQA-web": {
+          "full": 2896,
+          "initial": 2510
+        }
+      },
+      "threshold": true,
+      "total": 3893,
+      "totals": {
+        "certified0": 0,
+        "challengerDelta": 0.019570744397800488,
+        "changes": 0,
+        "first_behind": 0,
+        "informative": 51543,
+        "mincost": 31217,
+        "n": 28,
+        "prefixes": 146692,
+        "steps": {
+          "challenger": 33826,
+          "hybrid": 33164,
+          "original": 41085,
+          "width": 38505
+        },
+        "ties": 0,
+        "uniform": 41165.641112785066,
+        "uniformDelta": 0.19437669125235474,
+        "versus_uniform": {
+          "challenger": [
+            28,
+            0,
+            0
+          ],
+          "hybrid": [
+            28,
+            0,
+            0
+          ],
+          "original": [
+            15,
+            0,
+            13
+          ],
+          "width": [
+            28,
+            0,
+            0
+          ]
+        },
+        "worst": 44867
+      },
+      "worst": "DuoRC/TriviaQA-web"
+    }
+  }
+}

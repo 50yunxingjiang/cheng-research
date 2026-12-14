@@ -1,0 +1,272 @@
+{
+  "HotpotQA/DuoRC.json": {
+    "archive": "qa_agents",
+    "bytes": 168130,
+    "member": "qa_agents/spanbert-large-cased_DuoRC/test/extractive/HotpotQA/predict_predictions.json",
+    "sha256": "6b3c9c6cef8000de42d33691d9999885c161b518f6d6540c02d2c031f13dccf5"
+  },
+  "HotpotQA/HotpotQA.json": {
+    "archive": "qa_agents",
+    "bytes": 178660,
+    "member": "qa_agents/spanbert-large-cased_HotpotQA/test/extractive/HotpotQA/predict_predictions.json",
+    "sha256": "e781bf51fbc144ecc2804d27376ecf810c68e5d681fb5e0b35768aa2330f977d"
+  },
+  "HotpotQA/NaturalQuestionsShort.json": {
+    "archive": "qa_agents",
+    "bytes": 182779,
+    "member": "qa_agents/spanbert-large-cased_NaturalQuestionsShort/test/extractive/HotpotQA/predict_predictions.json",
+    "sha256": "0a400a117afd73fc49dfa756181ae83755835f0d6d232dc820c09654cfdf90b5"
+  },
+  "HotpotQA/NewsQA.json": {
+    "archive": "qa_agents",
+    "bytes": 182025,
+    "member": "qa_agents/spanbert-large-cased_NewsQA/test/extractive/HotpotQA/predict_predictions.json",
+    "sha256": "49bf87df7fea74496c39be7750d7d127acd3244785a32edac22d3ee3aea219ed"
+  },
+  "HotpotQA/QAMR.json": {
+    "archive": "qa_agents",
+    "bytes": 176171,
+    "member": "qa_agents/spanbert-large-cased_QAMR/test/extractive/HotpotQA/predict_predictions.json",
+    "sha256": "37a4f6150372d92a3b35b8ee89fd4e2fe993355bcf2dc41b3b87fdcfa3628184"
+  },
+  "HotpotQA/SQuAD.json": {
+    "archive": "qa_agents",
+    "bytes": 182976,
+    "member": "qa_agents/spanbert-large-cased_SQuAD/test/extractive/HotpotQA/predict_predictions.json",
+    "sha256": "a7e20dd2bbe3782ef59d67a6fee7b0eeeb17b3d7aac75e4cf335d28066015af6"
+  },
+  "HotpotQA/SearchQA.json": {
+    "archive": "qa_agents",
+    "bytes": 173302,
+    "member": "qa_agents/spanbert-large-cased_SearchQA/test/extractive/HotpotQA/predict_predictions.json",
+    "sha256": "55bfe27424b5d6beb3afc3bee0c519ebac3097a619e9898068b22f1a381a0782"
+  },
+  "HotpotQA/TriviaQA-web.json": {
+    "archive": "qa_agents",
+    "bytes": 151095,
+    "member": "qa_agents/spanbert-large-cased_TriviaQA-web/test/extractive/HotpotQA/predict_predictions.json",
+    "sha256": "339a7a1b068dcf67326f6a241a2de1d9fd718544e108381ae4bc5334a9d320c2"
+  },
+  "HotpotQA/test.json": {
+    "archive": "data",
+    "bytes": 4226425,
+    "member": "data/test/extractive/mrqa/HotpotQA.json",
+    "sha256": "5f06b87eab2b53bbfccf564df7498d3b7f25969dd8c67807741bd02a7bd5599c"
+  },
+  "NaturalQuestionsShort/DuoRC.json": {
+    "archive": "qa_agents",
+    "bytes": 379278,
+    "member": "qa_agents/spanbert-large-cased_DuoRC/test/extractive/NaturalQuestionsShort/predict_predictions.json",
+    "sha256": "d784c3d6b6f7d6a2cca7c102cddc2f0daba853feb1493c76985075b314162343"
+  },
+  "NaturalQuestionsShort/HotpotQA.json": {
+    "archive": "qa_agents",
+    "bytes": 393197,
+    "member": "qa_agents/spanbert-large-cased_HotpotQA/test/extractive/NaturalQuestionsShort/predict_predictions.json",
+    "sha256": "c3fbce563bddd4c515faaf0edd79df880633651fc97c534cd6182a78ad7f7b47"
+  },
+  "NaturalQuestionsShort/NaturalQuestionsShort.json": {
+    "archive": "qa_agents",
+    "bytes": 414977,
+    "member": "qa_agents/spanbert-large-cased_NaturalQuestionsShort/test/extractive/NaturalQuestionsShort/predict_predictions.json",
+    "sha256": "5d6e42a427f4497989bc86fd70d9d24bcbec1b56f38906638510d6cba59214ad"
+  },
+  "NaturalQuestionsShort/NewsQA.json": {
+    "archive": "qa_agents",
+    "bytes": 417370,
+    "member": "qa_agents/spanbert-large-cased_NewsQA/test/extractive/NaturalQuestionsShort/predict_predictions.json",
+    "sha256": "6c6be2d80f48d692c474598f255982d33df94f2ca256fd0264237271079f253e"
+  },
+  "NaturalQuestionsShort/QAMR.json": {
+    "archive": "qa_agents",
+    "bytes": 393625,
+    "member": "qa_agents/spanbert-large-cased_QAMR/test/extractive/NaturalQuestionsShort/predict_predictions.json",
+    "sha256": "71685676f605a76a5869efd2ac6da48fabf04f175a1e701533a2018c42fd6955"
+  },
+  "NaturalQuestionsShort/SQuAD.json": {
+    "archive": "qa_agents",
+    "bytes": 411131,
+    "member": "qa_agents/spanbert-large-cased_SQuAD/test/extractive/NaturalQuestionsShort/predict_predictions.json",
+    "sha256": "865724ba388936fe0801f4fc3f35b988009c7dd47b25eef8a57365c14ace35fb"
+  },
+  "NaturalQuestionsShort/SearchQA.json": {
+    "archive": "qa_agents",
+    "bytes": 360690,
+    "member": "qa_agents/spanbert-large-cased_SearchQA/test/extractive/NaturalQuestionsShort/predict_predictions.json",
+    "sha256": "871f47a028d688a0f5de98d415442a7d3b67b1651d35ef2f907e3a34bc3feaef"
+  },
+  "NaturalQuestionsShort/TriviaQA-web.json": {
+    "archive": "qa_agents",
+    "bytes": 355535,
+    "member": "qa_agents/spanbert-large-cased_TriviaQA-web/test/extractive/NaturalQuestionsShort/predict_predictions.json",
+    "sha256": "740fde8eb0f9cc9679692e9447219df14386104fb348ded5c9d99d33888c7b43"
+  },
+  "NaturalQuestionsShort/test.json": {
+    "archive": "data",
+    "bytes": 6793154,
+    "member": "data/test/extractive/mrqa/NaturalQuestionsShort.json",
+    "sha256": "91a30492068f0385cb5253826dc880d105d489bff96625b15053f571a969b074"
+  },
+  "NewsQA/DuoRC.json": {
+    "archive": "qa_agents",
+    "bytes": 130323,
+    "member": "qa_agents/spanbert-large-cased_DuoRC/test/extractive/NewsQA/predict_predictions.json",
+    "sha256": "a7ce0f6987a3d99cf0de27655edddfbc4356d3ad9749aab08f7d0caf60e533bb"
+  },
+  "NewsQA/HotpotQA.json": {
+    "archive": "qa_agents",
+    "bytes": 128570,
+    "member": "qa_agents/spanbert-large-cased_HotpotQA/test/extractive/NewsQA/predict_predictions.json",
+    "sha256": "9fc09115bb06aa9b7ba0a8d780e26220ba460ab9a4b56154a2aab2aaea535d67"
+  },
+  "NewsQA/NaturalQuestionsShort.json": {
+    "archive": "qa_agents",
+    "bytes": 145633,
+    "member": "qa_agents/spanbert-large-cased_NaturalQuestionsShort/test/extractive/NewsQA/predict_predictions.json",
+    "sha256": "51e69069fd6d9eabee8b9eff7cea647f21aff5dd4ac99317e3e505bdac894062"
+  },
+  "NewsQA/NewsQA.json": {
+    "archive": "qa_agents",
+    "bytes": 143667,
+    "member": "qa_agents/spanbert-large-cased_NewsQA/test/extractive/NewsQA/predict_predictions.json",
+    "sha256": "7a2d863402894e68e04845aba9bf14c40212036af4296d263eeaf4c44a10ce2b"
+  },
+  "NewsQA/QAMR.json": {
+    "archive": "qa_agents",
+    "bytes": 127023,
+    "member": "qa_agents/spanbert-large-cased_QAMR/test/extractive/NewsQA/predict_predictions.json",
+    "sha256": "503c4514c118b23419128bb15004da70d05f1b484e6e8047fe75ea1bbd544abd"
+  },
+  "NewsQA/SQuAD.json": {
+    "archive": "qa_agents",
+    "bytes": 142344,
+    "member": "qa_agents/spanbert-large-cased_SQuAD/test/extractive/NewsQA/predict_predictions.json",
+    "sha256": "de2528732c61e8eb4c0d863f66b64fac1621bcde1b86c900b3bc0444e4de16d9"
+  },
+  "NewsQA/SearchQA.json": {
+    "archive": "qa_agents",
+    "bytes": 119103,
+    "member": "qa_agents/spanbert-large-cased_SearchQA/test/extractive/NewsQA/predict_predictions.json",
+    "sha256": "d4e5cb765f06f818ba517deecd70099143ce71d985a880155cb6de2483ff1b58"
+  },
+  "NewsQA/TriviaQA-web.json": {
+    "archive": "qa_agents",
+    "bytes": 119273,
+    "member": "qa_agents/spanbert-large-cased_TriviaQA-web/test/extractive/NewsQA/predict_predictions.json",
+    "sha256": "a60f5d2f4247d3358cf93fe9b50cb15717db875937ba28431c1f8eab18f81ebe"
+  },
+  "NewsQA/test.json": {
+    "archive": "data",
+    "bytes": 6864362,
+    "member": "data/test/extractive/mrqa/NewsQA.json",
+    "sha256": "8db6396b56ecd08d6eac5548d6ea5772be3c940aa23e822f64891fcb80cf5921"
+  },
+  "SearchQA/DuoRC.json": {
+    "archive": "qa_agents",
+    "bytes": 481638,
+    "member": "qa_agents/spanbert-large-cased_DuoRC/test/extractive/SearchQA/predict_predictions.json",
+    "sha256": "6e6a5dc84dc5bb7e306c4d4c9198d44e9de77bd6d14708ea96fa9fa3d9a28c48"
+  },
+  "SearchQA/HotpotQA.json": {
+    "archive": "qa_agents",
+    "bytes": 508272,
+    "member": "qa_agents/spanbert-large-cased_HotpotQA/test/extractive/SearchQA/predict_predictions.json",
+    "sha256": "ea17d0d09730ad1a1bc9aa0692ebe337221b4bfb236843a6e8acf5c9c725631a"
+  },
+  "SearchQA/NaturalQuestionsShort.json": {
+    "archive": "qa_agents",
+    "bytes": 497752,
+    "member": "qa_agents/spanbert-large-cased_NaturalQuestionsShort/test/extractive/SearchQA/predict_predictions.json",
+    "sha256": "2fdc77036e7379c4ae79e6ea6323e1de23b13430639a078f42569f76054a5297"
+  },
+  "SearchQA/NewsQA.json": {
+    "archive": "qa_agents",
+    "bytes": 536691,
+    "member": "qa_agents/spanbert-large-cased_NewsQA/test/extractive/SearchQA/predict_predictions.json",
+    "sha256": "0f708477216a2da9e881ad7f434656c6d525b80440d9d7c331c00f644f679d1d"
+  },
+  "SearchQA/QAMR.json": {
+    "archive": "qa_agents",
+    "bytes": 542129,
+    "member": "qa_agents/spanbert-large-cased_QAMR/test/extractive/SearchQA/predict_predictions.json",
+    "sha256": "e481d59b3611a3bbad0e20e03dc9d42e4d93c07a7fce6cba9ce9675e2e52357a"
+  },
+  "SearchQA/SQuAD.json": {
+    "archive": "qa_agents",
+    "bytes": 543338,
+    "member": "qa_agents/spanbert-large-cased_SQuAD/test/extractive/SearchQA/predict_predictions.json",
+    "sha256": "3fac598f461f2ad30d408f1703a88cb5b682bdb1cabc64513f127729c09fed87"
+  },
+  "SearchQA/SearchQA.json": {
+    "archive": "qa_agents",
+    "bytes": 480822,
+    "member": "qa_agents/spanbert-large-cased_SearchQA/test/extractive/SearchQA/predict_predictions.json",
+    "sha256": "452961f3189b2ee953b42caab3ebb3efa82326aecc2ef4060e9b7ddce6dc71cb"
+  },
+  "SearchQA/TriviaQA-web.json": {
+    "archive": "qa_agents",
+    "bytes": 469328,
+    "member": "qa_agents/spanbert-large-cased_TriviaQA-web/test/extractive/SearchQA/predict_predictions.json",
+    "sha256": "9091f0671746b22a9de9f3344e659454eac673128771a20443ffbc8ae2eff3da"
+  },
+  "SearchQA/test.json": {
+    "archive": "data",
+    "bytes": 34369070,
+    "member": "data/test/extractive/mrqa/SearchQA.json",
+    "sha256": "c6c91e3193470b092503db02f02f3138bc6c174c188c5c09f1cd19dc919220f2"
+  },
+  "TriviaQA-web/DuoRC.json": {
+    "archive": "qa_agents",
+    "bytes": 218749,
+    "member": "qa_agents/spanbert-large-cased_DuoRC/test/extractive/TriviaQA-web/predict_predictions.json",
+    "sha256": "8aff7412a4e090f418d13205e2ba89faa3ec19aefc9d0c36b206075696e87688"
+  },
+  "TriviaQA-web/HotpotQA.json": {
+    "archive": "qa_agents",
+    "bytes": 228533,
+    "member": "qa_agents/spanbert-large-cased_HotpotQA/test/extractive/TriviaQA-web/predict_predictions.json",
+    "sha256": "94ed7609a0b653c95f09b3bb7aa0564c38fafcceb68ba610b508f7aeab952018"
+  },
+  "TriviaQA-web/NaturalQuestionsShort.json": {
+    "archive": "qa_agents",
+    "bytes": 225382,
+    "member": "qa_agents/spanbert-large-cased_NaturalQuestionsShort/test/extractive/TriviaQA-web/predict_predictions.json",
+    "sha256": "d550c75b7655d353c42a3e2f8870ab94867809ddbdaf9065f75cd4ae74488e51"
+  },
+  "TriviaQA-web/NewsQA.json": {
+    "archive": "qa_agents",
+    "bytes": 228999,
+    "member": "qa_agents/spanbert-large-cased_NewsQA/test/extractive/TriviaQA-web/predict_predictions.json",
+    "sha256": "73676acdd0530d4b3a3e71dd72368554998d8f951b913b85fdc03213dda9bb36"
+  },
+  "TriviaQA-web/QAMR.json": {
+    "archive": "qa_agents",
+    "bytes": 215911,
+    "member": "qa_agents/spanbert-large-cased_QAMR/test/extractive/TriviaQA-web/predict_predictions.json",
+    "sha256": "2adbd359131cad03511fa0c138dad932afe56aca160df3c53ad8ef5886d36788"
+  },
+  "TriviaQA-web/SQuAD.json": {
+    "archive": "qa_agents",
+    "bytes": 223563,
+    "member": "qa_agents/spanbert-large-cased_SQuAD/test/extractive/TriviaQA-web/predict_predictions.json",
+    "sha256": "84a6439cbc101e4364c33aa4e5f3513801ab4e57d5ef80c2f99a2e764c7e1886"
+  },
+  "TriviaQA-web/SearchQA.json": {
+    "archive": "qa_agents",
+    "bytes": 219256,
+    "member": "qa_agents/spanbert-large-cased_SearchQA/test/extractive/TriviaQA-web/predict_predictions.json",
+    "sha256": "3f3c8d37c736ea3260441ccad06b254aa4c84ed01b8a5d0338fb8fd139f9cdde"
+  },
+  "TriviaQA-web/TriviaQA-web.json": {
+    "archive": "qa_agents",
+    "bytes": 214964,
+    "member": "qa_agents/spanbert-large-cased_TriviaQA-web/test/extractive/TriviaQA-web/predict_predictions.json",
+    "sha256": "707a9df3aac7a5f8b605e500ba642180329c9536e767e50e1ca5037144fd2fbc"
+  },
+  "TriviaQA-web/test.json": {
+    "archive": "data",
+    "bytes": 16968168,
+    "member": "data/test/extractive/mrqa/TriviaQA-web.json",
+    "sha256": "8d15131489b21e2081e3fe53a1c87726d594970d55146cab04aee14cffbee79e"
+  }
+}

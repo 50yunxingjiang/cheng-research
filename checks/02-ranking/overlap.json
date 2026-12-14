@@ -1,0 +1,1227 @@
+{
+  "focal": {
+    "cost": 622,
+    "last": [
+      1,
+      760
+    ],
+    "score": 346
+  },
+  "groups": {
+    "HotpotQA": {
+      "compared": {
+        "challenger": {
+          "loss": 12,
+          "tie": 16,
+          "total": 1446,
+          "win": 0
+        },
+        "hybrid": {
+          "loss": 12,
+          "tie": 16,
+          "total": 1446,
+          "win": 0
+        }
+      },
+      "cost": 32121,
+      "details": {
+        "DuoRC/HotpotQA": {
+          "cost": 800,
+          "last": [
+            -1037,
+            -1
+          ],
+          "score": -744
+        },
+        "DuoRC/NaturalQuestionsShort": {
+          "cost": 1269,
+          "last": [
+            1,
+            456
+          ],
+          "score": 60
+        },
+        "DuoRC/NewsQA": {
+          "cost": 1124,
+          "last": [
+            -624,
+            -1
+          ],
+          "score": -251
+        },
+        "DuoRC/QAMR": {
+          "cost": 1053,
+          "last": [
+            -718,
+            -1
+          ],
+          "score": -345
+        },
+        "DuoRC/SQuAD": {
+          "cost": 996,
+          "last": [
+            -756,
+            -1
+          ],
+          "score": -379
+        },
+        "DuoRC/SearchQA": {
+          "cost": 1443,
+          "last": [
+            1,
+            634
+          ],
+          "score": 259
+        },
+        "DuoRC/TriviaQA-web": {
+          "cost": 1291,
+          "last": [
+            1,
+            1015
+          ],
+          "score": 559
+        },
+        "HotpotQA/NaturalQuestionsShort": {
+          "cost": 618,
+          "last": [
+            1,
+            1150
+          ],
+          "score": 804
+        },
+        "HotpotQA/NewsQA": {
+          "cost": 830,
+          "last": [
+            1,
+            724
+          ],
+          "score": 493
+        },
+        "HotpotQA/QAMR": {
+          "cost": 782,
+          "last": [
+            1,
+            634
+          ],
+          "score": 399
+        },
+        "HotpotQA/SQuAD": {
+          "cost": 763,
+          "last": [
+            1,
+            490
+          ],
+          "score": 365
+        },
+        "HotpotQA/SearchQA": {
+          "cost": 856,
+          "last": [
+            1,
+            1311
+          ],
+          "score": 1003
+        },
+        "HotpotQA/TriviaQA-web": {
+          "cost": 993,
+          "last": [
+            1,
+            1542
+          ],
+          "score": 1303
+        },
+        "NaturalQuestionsShort/NewsQA": {
+          "cost": 1274,
+          "last": [
+            -567,
+            -1
+          ],
+          "score": -311
+        },
+        "NaturalQuestionsShort/QAMR": {
+          "cost": 1098,
+          "last": [
+            -768,
+            -1
+          ],
+          "score": -405
+        },
+        "NaturalQuestionsShort/SQuAD": {
+          "cost": 770,
+          "last": [
+            -863,
+            -1
+          ],
+          "score": -439
+        },
+        "NaturalQuestionsShort/SearchQA": {
+          "cost": 1595,
+          "last": [
+            1,
+            542
+          ],
+          "score": 199
+        },
+        "NaturalQuestionsShort/TriviaQA-web": {
+          "cost": 1549,
+          "last": [
+            1,
+            851
+          ],
+          "score": 499
+        },
+        "NewsQA/QAMR": {
+          "cost": 1133,
+          "last": [
+            -256,
+            -1
+          ],
+          "score": -94
+        },
+        "NewsQA/SQuAD": {
+          "cost": 1157,
+          "last": [
+            -230,
+            -1
+          ],
+          "score": -128
+        },
+        "NewsQA/SearchQA": {
+          "cost": 1256,
+          "last": [
+            1,
+            989
+          ],
+          "score": 510
+        },
+        "NewsQA/TriviaQA-web": {
+          "cost": 1468,
+          "last": [
+            1,
+            1228
+          ],
+          "score": 810
+        },
+        "QAMR/SQuAD": {
+          "cost": 1103,
+          "last": [
+            -145,
+            -1
+          ],
+          "score": -34
+        },
+        "QAMR/SearchQA": {
+          "cost": 1153,
+          "last": [
+            1,
+            1061
+          ],
+          "score": 604
+        },
+        "QAMR/TriviaQA-web": {
+          "cost": 1348,
+          "last": [
+            1,
+            1303
+          ],
+          "score": 904
+        },
+        "SQuAD/SearchQA": {
+          "cost": 1090,
+          "last": [
+            1,
+            1100
+          ],
+          "score": 638
+        },
+        "SQuAD/TriviaQA-web": {
+          "cost": 1310,
+          "last": [
+            1,
+            1288
+          ],
+          "score": 938
+        },
+        "SearchQA/TriviaQA-web": {
+          "cost": 1999,
+          "last": [
+            1,
+            836
+          ],
+          "score": 300
+        }
+      }
+    },
+    "NaturalQuestionsShort": {
+      "compared": {
+        "challenger": {
+          "loss": 27,
+          "tie": 0,
+          "total": 2329,
+          "win": 1
+        },
+        "hybrid": {
+          "loss": 28,
+          "tie": 0,
+          "total": 2542,
+          "win": 0
+        }
+      },
+      "cost": 59812,
+      "details": {
+        "DuoRC/HotpotQA": {
+          "cost": 2184,
+          "last": [
+            -882,
+            -1
+          ],
+          "score": -483
+        },
+        "DuoRC/NaturalQuestionsShort": {
+          "cost": 1346,
+          "last": [
+            -2268,
+            -1
+          ],
+          "score": -1727
+        },
+        "DuoRC/NewsQA": {
+          "cost": 2155,
+          "last": [
+            -1029,
+            -1
+          ],
+          "score": -570
+        },
+        "DuoRC/QAMR": {
+          "cost": 2478,
+          "last": [
+            -708,
+            -1
+          ],
+          "score": -299
+        },
+        "DuoRC/SQuAD": {
+          "cost": 1912,
+          "last": [
+            -1309,
+            -1
+          ],
+          "score": -758
+        },
+        "DuoRC/SearchQA": {
+          "cost": 2931,
+          "last": [
+            1,
+            1325
+          ],
+          "score": 612
+        },
+        "DuoRC/TriviaQA-web": {
+          "cost": 2899,
+          "last": [
+            1,
+            706
+          ],
+          "score": 209
+        },
+        "HotpotQA/NaturalQuestionsShort": {
+          "cost": 1235,
+          "last": [
+            -1771,
+            -1
+          ],
+          "score": -1244
+        },
+        "HotpotQA/NewsQA": {
+          "cost": 2430,
+          "last": [
+            -316,
+            -1
+          ],
+          "score": -87
+        },
+        "HotpotQA/QAMR": {
+          "cost": 2292,
+          "last": [
+            1,
+            464
+          ],
+          "score": 184
+        },
+        "HotpotQA/SQuAD": {
+          "cost": 1865,
+          "last": [
+            -625,
+            -1
+          ],
+          "score": -275
+        },
+        "HotpotQA/SearchQA": {
+          "cost": 2586,
+          "last": [
+            1,
+            1870
+          ],
+          "score": 1095
+        },
+        "HotpotQA/TriviaQA-web": {
+          "cost": 2588,
+          "last": [
+            1,
+            1099
+          ],
+          "score": 692
+        },
+        "NaturalQuestionsShort/NewsQA": {
+          "cost": 1171,
+          "last": [
+            1,
+            1668
+          ],
+          "score": 1157
+        },
+        "NaturalQuestionsShort/QAMR": {
+          "cost": 1321,
+          "last": [
+            1,
+            1986
+          ],
+          "score": 1428
+        },
+        "NaturalQuestionsShort/SQuAD": {
+          "cost": 1097,
+          "last": [
+            1,
+            1490
+          ],
+          "score": 969
+        },
+        "NaturalQuestionsShort/SearchQA": {
+          "cost": 1585,
+          "last": [
+            1,
+            2941
+          ],
+          "score": 2339
+        },
+        "NaturalQuestionsShort/TriviaQA-web": {
+          "cost": 1512,
+          "last": [
+            1,
+            2489
+          ],
+          "score": 1936
+        },
+        "NewsQA/QAMR": {
+          "cost": 2243,
+          "last": [
+            1,
+            589
+          ],
+          "score": 271
+        },
+        "NewsQA/SQuAD": {
+          "cost": 1980,
+          "last": [
+            -484,
+            -1
+          ],
+          "score": -188
+        },
+        "NewsQA/SearchQA": {
+          "cost": 2578,
+          "last": [
+            1,
+            1998
+          ],
+          "score": 1182
+        },
+        "NewsQA/TriviaQA-web": {
+          "cost": 2649,
+          "last": [
+            1,
+            1243
+          ],
+          "score": 779
+        },
+        "QAMR/SQuAD": {
+          "cost": 1820,
+          "last": [
+            -843,
+            -1
+          ],
+          "score": -459
+        },
+        "QAMR/SearchQA": {
+          "cost": 2760,
+          "last": [
+            1,
+            1727
+          ],
+          "score": 911
+        },
+        "QAMR/TriviaQA-web": {
+          "cost": 2797,
+          "last": [
+            1,
+            1068
+          ],
+          "score": 508
+        },
+        "SQuAD/SearchQA": {
+          "cost": 2387,
+          "last": [
+            1,
+            2148
+          ],
+          "score": 1370
+        },
+        "SQuAD/TriviaQA-web": {
+          "cost": 2240,
+          "last": [
+            1,
+            1543
+          ],
+          "score": 967
+        },
+        "SearchQA/TriviaQA-web": {
+          "cost": 2771,
+          "last": [
+            -949,
+            -1
+          ],
+          "score": -403
+        }
+      }
+    },
+    "NewsQA": {
+      "compared": {
+        "challenger": {
+          "loss": 17,
+          "tie": 11,
+          "total": 1368,
+          "win": 0
+        },
+        "hybrid": {
+          "loss": 17,
+          "tie": 11,
+          "total": 1368,
+          "win": 0
+        }
+      },
+      "cost": 24257,
+      "details": {
+        "DuoRC/HotpotQA": {
+          "cost": 962,
+          "last": [
+            1,
+            217
+          ],
+          "score": 8
+        },
+        "DuoRC/NaturalQuestionsShort": {
+          "cost": 1029,
+          "last": [
+            -229,
+            -1
+          ],
+          "score": -117
+        },
+        "DuoRC/NewsQA": {
+          "cost": 590,
+          "last": [
+            -671,
+            -1
+          ],
+          "score": -451
+        },
+        "DuoRC/QAMR": {
+          "cost": 1015,
+          "last": [
+            -206,
+            -1
+          ],
+          "score": -63
+        },
+        "DuoRC/SQuAD": {
+          "cost": 782,
+          "last": [
+            -345,
+            -1
+          ],
+          "score": -193
+        },
+        "DuoRC/SearchQA": {
+          "cost": 1063,
+          "last": [
+            1,
+            569
+          ],
+          "score": 293
+        },
+        "DuoRC/TriviaQA-web": {
+          "cost": 1123,
+          "last": [
+            1,
+            281
+          ],
+          "score": 115
+        },
+        "HotpotQA/NaturalQuestionsShort": {
+          "cost": 832,
+          "last": [
+            -308,
+            -1
+          ],
+          "score": -125
+        },
+        "HotpotQA/NewsQA": {
+          "cost": 464,
+          "last": [
+            -771,
+            -1
+          ],
+          "score": -459
+        },
+        "HotpotQA/QAMR": {
+          "cost": 923,
+          "last": [
+            -307,
+            -1
+          ],
+          "score": -71
+        },
+        "HotpotQA/SQuAD": {
+          "cost": 605,
+          "last": [
+            -464,
+            -1
+          ],
+          "score": -201
+        },
+        "HotpotQA/SearchQA": {
+          "cost": 1105,
+          "last": [
+            1,
+            519
+          ],
+          "score": 285
+        },
+        "HotpotQA/TriviaQA-web": {
+          "cost": 1134,
+          "last": [
+            1,
+            224
+          ],
+          "score": 107
+        },
+        "NaturalQuestionsShort/NewsQA": {
+          "cost": 513,
+          "last": [
+            -544,
+            -1
+          ],
+          "score": -334
+        },
+        "NaturalQuestionsShort/QAMR": {
+          "cost": 1069,
+          "last": [
+            1,
+            178
+          ],
+          "score": 54
+        },
+        "NaturalQuestionsShort/SQuAD": {
+          "cost": 762,
+          "last": [
+            -223,
+            -1
+          ],
+          "score": -76
+        },
+        "NaturalQuestionsShort/SearchQA": {
+          "cost": 985,
+          "last": [
+            1,
+            653
+          ],
+          "score": 410
+        },
+        "NaturalQuestionsShort/TriviaQA-web": {
+          "cost": 999,
+          "last": [
+            1,
+            383
+          ],
+          "score": 232
+        },
+        "NewsQA/QAMR": {
+          "cost": 579,
+          "last": [
+            1,
+            602
+          ],
+          "score": 388
+        },
+        "NewsQA/SQuAD": {
+          "cost": 539,
+          "last": [
+            1,
+            431
+          ],
+          "score": 258
+        },
+        "NewsQA/SearchQA": {
+          "cost": 729,
+          "last": [
+            1,
+            974
+          ],
+          "score": 744
+        },
+        "NewsQA/TriviaQA-web": {
+          "cost": 700,
+          "last": [
+            1,
+            804
+          ],
+          "score": 566
+        },
+        "QAMR/SQuAD": {
+          "cost": 840,
+          "last": [
+            -265,
+            -1
+          ],
+          "score": -130
+        },
+        "QAMR/SearchQA": {
+          "cost": 1052,
+          "last": [
+            1,
+            672
+          ],
+          "score": 356
+        },
+        "QAMR/TriviaQA-web": {
+          "cost": 1043,
+          "last": [
+            1,
+            383
+          ],
+          "score": 178
+        },
+        "SQuAD/SearchQA": {
+          "cost": 944,
+          "last": [
+            1,
+            765
+          ],
+          "score": 486
+        },
+        "SQuAD/TriviaQA-web": {
+          "cost": 859,
+          "last": [
+            1,
+            514
+          ],
+          "score": 308
+        },
+        "SearchQA/TriviaQA-web": {
+          "cost": 1017,
+          "last": [
+            -390,
+            -1
+          ],
+          "score": -178
+        }
+      }
+    },
+    "SearchQA": {
+      "compared": {
+        "challenger": {
+          "loss": 7,
+          "tie": 21,
+          "total": 2153,
+          "win": 0
+        },
+        "hybrid": {
+          "loss": 7,
+          "tie": 21,
+          "total": 2153,
+          "win": 0
+        }
+      },
+      "cost": 96280,
+      "details": {
+        "DuoRC/HotpotQA": {
+          "cost": 4871,
+          "last": [
+            -1593,
+            -1
+          ],
+          "score": -493
+        },
+        "DuoRC/NaturalQuestionsShort": {
+          "cost": 4756,
+          "last": [
+            -1148,
+            -1
+          ],
+          "score": -441
+        },
+        "DuoRC/NewsQA": {
+          "cost": 5018,
+          "last": [
+            1,
+            1187
+          ],
+          "score": 82
+        },
+        "DuoRC/QAMR": {
+          "cost": 5210,
+          "last": [
+            1,
+            3745
+          ],
+          "score": 2114
+        },
+        "DuoRC/SQuAD": {
+          "cost": 3446,
+          "last": [
+            1,
+            3291
+          ],
+          "score": 914
+        },
+        "DuoRC/SearchQA": {
+          "cost": 2359,
+          "last": [
+            -4058,
+            -1
+          ],
+          "score": -2922
+        },
+        "DuoRC/TriviaQA-web": {
+          "cost": 3029,
+          "last": [
+            -3518,
+            -1
+          ],
+          "score": -2066
+        },
+        "HotpotQA/NaturalQuestionsShort": {
+          "cost": 3984,
+          "last": [
+            1,
+            1208
+          ],
+          "score": 52
+        },
+        "HotpotQA/NewsQA": {
+          "cost": 4683,
+          "last": [
+            1,
+            1648
+          ],
+          "score": 575
+        },
+        "HotpotQA/QAMR": {
+          "cost": 4704,
+          "last": [
+            1,
+            4147
+          ],
+          "score": 2607
+        },
+        "HotpotQA/SQuAD": {
+          "cost": 3009,
+          "last": [
+            1,
+            3720
+          ],
+          "score": 1407
+        },
+        "HotpotQA/SearchQA": {
+          "cost": 2081,
+          "last": [
+            -3548,
+            -1
+          ],
+          "score": -2429
+        },
+        "HotpotQA/TriviaQA-web": {
+          "cost": 2759,
+          "last": [
+            -2861,
+            -1
+          ],
+          "score": -1573
+        },
+        "NaturalQuestionsShort/NewsQA": {
+          "cost": 4556,
+          "last": [
+            1,
+            1275
+          ],
+          "score": 523
+        },
+        "NaturalQuestionsShort/QAMR": {
+          "cost": 4825,
+          "last": [
+            1,
+            3739
+          ],
+          "score": 2555
+        },
+        "NaturalQuestionsShort/SQuAD": {
+          "cost": 2937,
+          "last": [
+            1,
+            3046
+          ],
+          "score": 1355
+        },
+        "NaturalQuestionsShort/SearchQA": {
+          "cost": 1323,
+          "last": [
+            -3999,
+            -1
+          ],
+          "score": -2481
+        },
+        "NaturalQuestionsShort/TriviaQA-web": {
+          "cost": 1995,
+          "last": [
+            -3430,
+            -1
+          ],
+          "score": -1625
+        },
+        "NewsQA/QAMR": {
+          "cost": 5364,
+          "last": [
+            1,
+            3501
+          ],
+          "score": 2032
+        },
+        "NewsQA/SQuAD": {
+          "cost": 3709,
+          "last": [
+            1,
+            3070
+          ],
+          "score": 832
+        },
+        "NewsQA/SearchQA": {
+          "cost": 2218,
+          "last": [
+            -4197,
+            -1
+          ],
+          "score": -3004
+        },
+        "NewsQA/TriviaQA-web": {
+          "cost": 2848,
+          "last": [
+            -3614,
+            -1
+          ],
+          "score": -2148
+        },
+        "QAMR/SQuAD": {
+          "cost": 5962,
+          "last": [
+            -2071,
+            -1
+          ],
+          "score": -1200
+        },
+        "QAMR/SearchQA": {
+          "cost": 2571,
+          "last": [
+            -6006,
+            -1
+          ],
+          "score": -5036
+        },
+        "QAMR/TriviaQA-web": {
+          "cost": 3335,
+          "last": [
+            -5724,
+            -1
+          ],
+          "score": -4180
+        },
+        "SQuAD/SearchQA": {
+          "cost": 965,
+          "last": [
+            -5392,
+            -1
+          ],
+          "score": -3836
+        },
+        "SQuAD/TriviaQA-web": {
+          "cost": 1684,
+          "last": [
+            -5116,
+            -1
+          ],
+          "score": -2980
+        },
+        "SearchQA/TriviaQA-web": {
+          "cost": 2079,
+          "last": [
+            1,
+            1981
+          ],
+          "score": 856
+        }
+      }
+    },
+    "TriviaQA-web": {
+      "compared": {
+        "challenger": {
+          "loss": 18,
+          "tie": 0,
+          "total": 2038,
+          "win": 10
+        },
+        "hybrid": {
+          "loss": 25,
+          "tie": 0,
+          "total": 2700,
+          "win": 3
+        }
+      },
+      "cost": 35864,
+      "details": {
+        "DuoRC/HotpotQA": {
+          "cost": 1660,
+          "last": [
+            -285,
+            -1
+          ],
+          "score": -50
+        },
+        "DuoRC/NaturalQuestionsShort": {
+          "cost": 1216,
+          "last": [
+            -587,
+            -1
+          ],
+          "score": -254
+        },
+        "DuoRC/NewsQA": {
+          "cost": 1617,
+          "last": [
+            -297,
+            -1
+          ],
+          "score": -83
+        },
+        "DuoRC/QAMR": {
+          "cost": 1675,
+          "last": [
+            1,
+            333
+          ],
+          "score": 59
+        },
+        "DuoRC/SQuAD": {
+          "cost": 1289,
+          "last": [
+            -536,
+            -1
+          ],
+          "score": -219
+        },
+        "DuoRC/SearchQA": {
+          "cost": 1325,
+          "last": [
+            -836,
+            -1
+          ],
+          "score": -393
+        },
+        "DuoRC/TriviaQA-web": {
+          "cost": 874,
+          "last": [
+            -1306,
+            -1
+          ],
+          "score": -840
+        },
+        "HotpotQA/NaturalQuestionsShort": {
+          "cost": 1238,
+          "last": [
+            -438,
+            -1
+          ],
+          "score": -204
+        },
+        "HotpotQA/NewsQA": {
+          "cost": 1780,
+          "last": [
+            -225,
+            -1
+          ],
+          "score": -33
+        },
+        "HotpotQA/QAMR": {
+          "cost": 1760,
+          "last": [
+            1,
+            356
+          ],
+          "score": 109
+        },
+        "HotpotQA/SQuAD": {
+          "cost": 1307,
+          "last": [
+            -451,
+            -1
+          ],
+          "score": -169
+        },
+        "HotpotQA/SearchQA": {
+          "cost": 1340,
+          "last": [
+            -708,
+            -1
+          ],
+          "score": -343
+        },
+        "HotpotQA/TriviaQA-web": {
+          "cost": 840,
+          "last": [
+            -1206,
+            -1
+          ],
+          "score": -790
+        },
+        "NaturalQuestionsShort/NewsQA": {
+          "cost": 1357,
+          "last": [
+            1,
+            335
+          ],
+          "score": 171
+        },
+        "NaturalQuestionsShort/QAMR": {
+          "cost": 1295,
+          "last": [
+            1,
+            774
+          ],
+          "score": 313
+        },
+        "NaturalQuestionsShort/SQuAD": {
+          "cost": 1165,
+          "last": [
+            1,
+            201
+          ],
+          "score": 35
+        },
+        "NaturalQuestionsShort/SearchQA": {
+          "cost": 1438,
+          "last": [
+            -441,
+            -1
+          ],
+          "score": -139
+        },
+        "NaturalQuestionsShort/TriviaQA-web": {
+          "cost": 771,
+          "last": [
+            -1003,
+            -1
+          ],
+          "score": -586
+        },
+        "NewsQA/QAMR": {
+          "cost": 1630,
+          "last": [
+            1,
+            426
+          ],
+          "score": 142
+        },
+        "NewsQA/SQuAD": {
+          "cost": 1349,
+          "last": [
+            -359,
+            -1
+          ],
+          "score": -136
+        },
+        "NewsQA/SearchQA": {
+          "cost": 1457,
+          "last": [
+            -617,
+            -1
+          ],
+          "score": -310
+        },
+        "NewsQA/TriviaQA-web": {
+          "cost": 847,
+          "last": [
+            -1160,
+            -1
+          ],
+          "score": -757
+        },
+        "QAMR/SQuAD": {
+          "cost": 1266,
+          "last": [
+            -718,
+            -1
+          ],
+          "score": -278
+        },
+        "QAMR/SearchQA": {
+          "cost": 1306,
+          "last": [
+            -1015,
+            -1
+          ],
+          "score": -452
+        },
+        "QAMR/TriviaQA-web": {
+          "cost": 916,
+          "last": [
+            -1392,
+            -1
+          ],
+          "score": -899
+        },
+        "SQuAD/SearchQA": {
+          "cost": 1511,
+          "last": [
+            -505,
+            -1
+          ],
+          "score": -174
+        },
+        "SQuAD/TriviaQA-web": {
+          "cost": 816,
+          "last": [
+            -1053,
+            -1
+          ],
+          "score": -621
+        },
+        "SearchQA/TriviaQA-web": {
+          "cost": 819,
+          "last": [
+            -796,
+            -1
+          ],
+          "score": -447
+        }
+      }
+    }
+  }
+}

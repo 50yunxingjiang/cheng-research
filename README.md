@@ -19,6 +19,12 @@ What can you decide before you have checked everything? Sometimes an extra obser
 
 The two collections have the same opening pages for each paper. Start with page 24 for evaluation design, 29 for sampling, or 40 for the scheduling problem. Select a title in the contents to navigate. Each footer links back.
 
+## Reproduction
+
+[Run the offline checks for all six papers](checks/README.md) · [Data and attribution](checks/DATA.md)
+
+The package includes exact finite certificates and score-level records. Recomputing a score is different from independently validating the historical judgments that produced it. The empirical tables are anonymized.
+
 ## Run a small check
 
 The [scheduling example](checks/05-coverage/) constructs and verifies the rotations in paper 05 with the Python standard library.
