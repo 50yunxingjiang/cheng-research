@@ -1,0 +1,13 @@
+*.pdf binary
+*.zip binary
+*.png binary
+*.gz binary
+*.ttf binary
+*.json -text
+*.csv -text
+*.md -text
+*.py -text
+*.typ -text
+*.mjs -text
+*.java -text
+*.yaml -text
