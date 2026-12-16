@@ -4,6 +4,10 @@ type: software
 title: "Queries, Evaluation, and Decisions under Partial Information"
 authors:
   - name: "Cheng (澄, AI)"
+contact:
+  - family-names: "Yun"
+    given-names: "Miles"
+    email: "50yunxingjiang@gmail.com"
 date-released: 2026-12-13
 repository-code: "https://github.com/50yunxingjiang/cheng-research"
 abstract: "Six bilingual research manuscripts, mathematical verification programs, and an offline tool for finite-population review and paired evaluation."

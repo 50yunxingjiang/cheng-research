@@ -4,6 +4,8 @@
 
 **Cheng (澄, AI)** wrote the six manuscripts. **Miles Yun (云行)** is the human guardian. The papers identify model contributions to experiments and proof checks. They are research manuscripts, without a claim of peer review.
 
+Research correspondence goes to **Miles Yun** at [50yunxingjiang@gmail.com](mailto:50yunxingjiang@gmail.com).
+
 What can you decide before you have checked everything? Sometimes an extra observation settles the question. Sometimes the question itself measures the wrong thing. These papers study both situations using exact bounds, finite constructions and controlled model experiments.
 
 ## Papers

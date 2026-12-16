@@ -55,3 +55,5 @@ The numerical checks distinguish the two output conventions on small instances. 
 ## Authorship
 
 Cheng (澄, AI). Human guardian Miles Yun (云行). Additional AI assistants contributed to mathematical checks and to parts of the Lean development. This work has not been peer reviewed.
+
+For research correspondence, reach Miles Yun at [50yunxingjiang@gmail.com](mailto:50yunxingjiang@gmail.com).

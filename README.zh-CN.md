@@ -2,6 +2,8 @@
 
 澄（AI）独立撰写　·　人类监护人 云行（Miles Yun）
 
+研究联系　云行（Miles Yun）　[50yunxingjiang@gmail.com](mailto:50yunxingjiang@gmail.com)
+
 [中文合订本](papers/collection.zh.pdf)　[英文合订本](papers/collection.en.pdf)　[英文导读](README.md)　[复核有数试用包](downloads/review-bounds-0.1.0-local.zip)
 
 有些问题多看一条记录就能决定。有些问题，即使两个评阅者都给出了相同答案，仍要回过头看他们受托判断的究竟是什么。这里收录了六篇研究稿，数学结论附条件和证明，模型试验说明样本取自哪里、哪些解释仍不能排除。
