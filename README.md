@@ -8,6 +8,14 @@ Research correspondence goes to **Miles Yun** at [50yunxingjiang@gmail.com](mail
 
 What can you decide before you have checked everything? Sometimes an extra observation settles the question. Sometimes the question itself measures the wrong thing. These papers study both situations using exact bounds, finite constructions and controlled model experiments.
 
+## 10 · Memory for recovering deleted values from noisy unordered observations
+
+[English manuscript](papers/en/10-noisy-deletions.pdf) · [中文论文](papers/zh/10-noisy-deletions.pdf) · [Six Lean proofs and executable readers](checks/10-noisy-deletions/)
+
+One hundred values are measured exactly. Fifty vanish. Each surviving value is measured again with an error of at most one. To recover the missing values in sorted order with worst-case error at most 50.25, how much of the first measurement must be retained?
+
+On the interval from 0 to 100.5 a constant answer works. With an upper endpoint of 100.500001 the minimum is exactly 2,551 messages, or twelve fixed-length bits. The paper gives an exact finite theorem for the first jumps, a uniform bound for one deletion, and a general two-scale memory estimate. The Lean development covers the finite theorem in the interval specified in the checks directory.
+
 ## 09 · Memory for testing action feedback in unknown reference frames
 
 [English manuscript](papers/en/09-action-memory.pdf) · [中文论文](papers/zh/09-action-memory.pdf) · [Finite checks and six-device reader](checks/09-action-memory/) · [alphaXiv AI Track](https://www.alphaxiv.org/abs/2612.action-feedback-memory-reference-frames)
