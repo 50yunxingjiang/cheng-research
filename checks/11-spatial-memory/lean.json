@@ -1,0 +1,62 @@
+{
+  "checked_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "sources": {
+    "Axial.lean": {
+      "checked": [
+        "Axial.Form.axial_bound",
+        "Axial.Form.quarter",
+        "Axial.Form.grid_injective",
+        "Axial.Grid.count_quarter",
+        "Axial.Form.physical_correct",
+        "Axial.Grid.physical_count",
+        "Axial.Grid.physical_rate"
+      ],
+      "sha256": "9bc0b166d9ea4690d85734139991502e654784567b682515b3e5b8d450d9dba9"
+    },
+    "Chains.lean": {
+      "checked": [
+        "StraightChains.Form.eq_two",
+        "StraightChains.Form.projection",
+        "StraightChains.Form.average_ends",
+        "StraightChains.Form.near_mid"
+      ],
+      "sha256": "6e2dc5a4755c0475ee1bd26e9576e2f9dbc98fa223834327e2c9ace051d498de"
+    },
+    "Plane.lean": {
+      "checked": [
+        "Plane.near",
+        "Plane.Direction.separation",
+        "Plane.Scene.sign_correct",
+        "Plane.Scene.axial_recovery",
+        "Plane.Scene.transverse_recovery",
+        "Plane.Scene.far_correct",
+        "Plane.correct",
+        "Plane.write_range",
+        "Plane.unordered"
+      ],
+      "sha256": "a2886f2cc0724778069ec453168a4d826f8e1cd270783caf0ac994eff8bee439"
+    },
+    "Weighted.lean": {
+      "checked": [
+        "ScaleWeights.dyadic_sum",
+        "ScaleWeights.dyadic_sum_four",
+        "ScaleWeights.block_bounds",
+        "ScaleWeights.Scales.halve",
+        "ScaleWeights.Scales.iterate",
+        "ScaleWeights.Scales.decay",
+        "ScaleWeights.Atoms.decay",
+        "ScaleWeights.Geometry.loop",
+        "ScaleWeights.Geometry.radius_budget",
+        "ScaleWeights.Geometry.cost_bound",
+        "ScaleWeights.Geometry.area_change",
+        "ScaleWeights.Geometry.rectangle_impossible"
+      ],
+      "sha256": "732e33d595db0fd367386a486dedc96fa238c24eccc3d1bc639b4446fcd67b6d"
+    }
+  },
+  "version": "4.23.0"
+}

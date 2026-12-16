@@ -1,0 +1,54 @@
+{
+ "construction": [
+  {
+   "bound": "9",
+   "checksum": "16d1ae65924016fa1fb63cdcf4c345c169864664fbd25f7bb14bd1ac128e9087",
+   "dimension": 1.261859507142915,
+   "distortion": "11441/6724",
+   "gap": "1/3",
+   "layers": 5,
+   "pairs": 523776,
+   "samples": 1024
+  },
+  {
+   "bound": "64",
+   "checksum": "cdf0799dd46153a85327f62f2a46286c5df07195cd9f7139bacce57c93d110fa",
+   "dimension": 1.676944832112575,
+   "distortion": "8319956831/1079911044",
+   "gap": "1/8",
+   "layers": 5,
+   "pairs": 523776,
+   "samples": 1024
+  },
+  {
+   "bound": "1024",
+   "checksum": "97fab10879b762c5e3194b2d7381cc55c62491823028d01b4589eb8e4988d4ac",
+   "dimension": 1.9124048039454347,
+   "distortion": "559399174730111/14203114764804",
+   "gap": "1/32",
+   "layers": 5,
+   "pairs": 523776,
+   "samples": 1024
+  },
+  {
+   "bound": "1000000",
+   "checksum": "67179b1ad97a4dc39d7949c4dcc4e7ec18f6a8e47129b66303d749c5ced28bd2",
+   "dimension": 1.9971173271592702,
+   "distortion": "510947356819434243932011999/4210572722263024271952004",
+   "gap": "1/1000",
+   "layers": 5,
+   "pairs": 523776,
+   "samples": 1024
+  }
+ ],
+ "rectangle": {
+  "allowed": "1/4",
+  "margin": "83/2048",
+  "upper": "429/2048"
+ },
+ "scale": {
+  "exact": "18202598249755861/6075351499276288",
+  "maximum": 2.996139112596893,
+  "tests": 255
+ }
+}

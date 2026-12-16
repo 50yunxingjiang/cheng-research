@@ -1,0 +1,208 @@
+{
+ "conflicts": [
+  {
+   "d": 2,
+   "n": 63,
+   "pairs": 1953
+  },
+  {
+   "d": 3,
+   "n": 441,
+   "pairs": 97020
+  }
+ ],
+ "sizes": [
+  {
+   "d": 2,
+   "grid_sum": 24,
+   "lens": 21,
+   "plane": 25,
+   "q": 8,
+   "record": 25
+  },
+  {
+   "d": 2,
+   "grid_sum": 40,
+   "lens": 33,
+   "plane": 36,
+   "q": 16,
+   "record": 37
+  },
+  {
+   "d": 2,
+   "grid_sum": 72,
+   "lens": 57,
+   "plane": 60,
+   "q": 32,
+   "record": 61
+  },
+  {
+   "d": 2,
+   "grid_sum": 136,
+   "lens": 105,
+   "plane": 108,
+   "q": 64,
+   "record": 109
+  },
+  {
+   "d": 2,
+   "grid_sum": 264,
+   "lens": 201,
+   "plane": 204,
+   "q": 128,
+   "record": 205
+  },
+  {
+   "d": 2,
+   "grid_sum": 520,
+   "lens": 393,
+   "plane": 396,
+   "q": 256,
+   "record": 397
+  },
+  {
+   "d": 3,
+   "grid_sum": 36,
+   "lens": 31,
+   "plane": 35,
+   "q": 8,
+   "record": 35
+  },
+  {
+   "d": 3,
+   "grid_sum": 60,
+   "lens": 47,
+   "plane": 51,
+   "q": 16,
+   "record": 51
+  },
+  {
+   "d": 3,
+   "grid_sum": 108,
+   "lens": 79,
+   "plane": 83,
+   "q": 32,
+   "record": 83
+  },
+  {
+   "d": 3,
+   "grid_sum": 204,
+   "lens": 143,
+   "plane": 147,
+   "q": 64,
+   "record": 147
+  },
+  {
+   "d": 3,
+   "grid_sum": 396,
+   "lens": 271,
+   "plane": 275,
+   "q": 128,
+   "record": 275
+  },
+  {
+   "d": 3,
+   "grid_sum": 780,
+   "lens": 527,
+   "plane": 531,
+   "q": 256,
+   "record": 531
+  },
+  {
+   "d": 4,
+   "grid_sum": 48,
+   "lens": 41,
+   "plane": 46,
+   "q": 8,
+   "record": 46
+  },
+  {
+   "d": 4,
+   "grid_sum": 80,
+   "lens": 61,
+   "plane": 66,
+   "q": 16,
+   "record": 66
+  },
+  {
+   "d": 4,
+   "grid_sum": 144,
+   "lens": 101,
+   "plane": 106,
+   "q": 32,
+   "record": 106
+  },
+  {
+   "d": 4,
+   "grid_sum": 272,
+   "lens": 181,
+   "plane": 186,
+   "q": 64,
+   "record": 186
+  },
+  {
+   "d": 4,
+   "grid_sum": 528,
+   "lens": 341,
+   "plane": 346,
+   "q": 128,
+   "record": 346
+  },
+  {
+   "d": 4,
+   "grid_sum": 1040,
+   "lens": 661,
+   "plane": 666,
+   "q": 256,
+   "record": 666
+  },
+  {
+   "d": 5,
+   "grid_sum": 61,
+   "lens": 52,
+   "plane": 58,
+   "q": 8,
+   "record": 58
+  },
+  {
+   "d": 5,
+   "grid_sum": 101,
+   "lens": 76,
+   "plane": 82,
+   "q": 16,
+   "record": 82
+  },
+  {
+   "d": 5,
+   "grid_sum": 181,
+   "lens": 124,
+   "plane": 130,
+   "q": 32,
+   "record": 130
+  },
+  {
+   "d": 5,
+   "grid_sum": 341,
+   "lens": 220,
+   "plane": 226,
+   "q": 64,
+   "record": 226
+  },
+  {
+   "d": 5,
+   "grid_sum": 661,
+   "lens": 412,
+   "plane": 418,
+   "q": 128,
+   "record": 418
+  },
+  {
+   "d": 5,
+   "grid_sum": 1301,
+   "lens": 796,
+   "plane": 802,
+   "q": 256,
+   "record": 802
+  }
+ ]
+}

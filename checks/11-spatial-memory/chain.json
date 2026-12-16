@@ -1,0 +1,160 @@
+{
+ "budget": {
+  "d2_n2": {
+   "16": [
+    128,
+    {
+     "components": 128,
+     "lens": 35,
+     "plane": 60,
+     "single": 43
+    }
+   ],
+   "32": [
+    128,
+    {
+     "components": 128,
+     "lens": 59,
+     "plane": 84,
+     "single": 43
+    }
+   ],
+   "128": [
+    228,
+    {
+     "components": 128,
+     "lens": 203,
+     "plane": 228,
+     "single": 43
+    }
+   ],
+   "512": [
+    804,
+    {
+     "components": 128,
+     "lens": 779,
+     "plane": 804,
+     "single": 43
+    }
+   ],
+   "1024": [
+    1572,
+    {
+     "components": 128,
+     "lens": 1547,
+     "plane": 1572,
+     "single": 43
+    }
+   ]
+  },
+  "d3_n5": {
+   "16": [
+    489,
+    {
+     "components": 489,
+     "lens": 54,
+     "plane": 101,
+     "single": 82
+    }
+   ],
+   "32": [
+    489,
+    {
+     "components": 489,
+     "lens": 86,
+     "plane": 133,
+     "single": 82
+    }
+   ],
+   "128": [
+    489,
+    {
+     "components": 489,
+     "lens": 278,
+     "plane": 325,
+     "single": 82
+    }
+   ],
+   "512": [
+    1093,
+    {
+     "components": 489,
+     "lens": 1046,
+     "plane": 1093,
+     "single": 82
+    }
+   ],
+   "1024": [
+    2117,
+    {
+     "components": 489,
+     "lens": 2070,
+     "plane": 2117,
+     "single": 82
+    }
+   ]
+  },
+  "d4_n3": {
+   "16": [
+    395,
+    {
+     "components": 395,
+     "lens": 67,
+     "plane": 123,
+     "single": 99
+    }
+   ],
+   "32": [
+    395,
+    {
+     "components": 395,
+     "lens": 107,
+     "plane": 163,
+     "single": 99
+    }
+   ],
+   "128": [
+    403,
+    {
+     "components": 395,
+     "lens": 347,
+     "plane": 403,
+     "single": 99
+    }
+   ],
+   "512": [
+    1363,
+    {
+     "components": 395,
+     "lens": 1307,
+     "plane": 1363,
+     "single": 99
+    }
+   ],
+   "1024": [
+    2643,
+    {
+     "components": 395,
+     "lens": 2587,
+     "plane": 2643,
+     "single": 99
+    }
+   ]
+  }
+ },
+ "histories": {
+  "constant": 1,
+  "jitter": 2187,
+  "lattice": 37775,
+  "long": 1824
+ },
+ "max_squared_ratio": "34547655374801636576022097187023287771951811763404329025243278729674132736675931/34547655374801636576022101852083675424207709350600291780405334431441593569300144",
+ "routes": {
+  "ball": 1,
+  "components": 451,
+  "lens": 92,
+  "plane": 72,
+  "single": 117
+ },
+ "sha256": "73af9217e8b785764d5f065af6d4163f7cb0918bbce90feb37b820c285d5552f"
+}

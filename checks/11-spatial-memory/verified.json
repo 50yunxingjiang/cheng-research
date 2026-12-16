@@ -1,0 +1,181 @@
+{
+ "budgets": [
+  {
+   "dim": 2,
+   "levels": [
+    {
+     "bits": 25,
+     "bytes": 4,
+     "direct_sum_bits": 24,
+     "q": 8
+    },
+    {
+     "bits": 37,
+     "bytes": 5,
+     "direct_sum_bits": 40,
+     "q": 16
+    },
+    {
+     "bits": 61,
+     "bytes": 8,
+     "direct_sum_bits": 72,
+     "q": 32
+    },
+    {
+     "bits": 109,
+     "bytes": 14,
+     "direct_sum_bits": 136,
+     "q": 64
+    },
+    {
+     "bits": 205,
+     "bytes": 26,
+     "direct_sum_bits": 264,
+     "q": 128
+    },
+    {
+     "bits": 397,
+     "bytes": 50,
+     "direct_sum_bits": 520,
+     "q": 256
+    }
+   ]
+  },
+  {
+   "dim": 3,
+   "levels": [
+    {
+     "bits": 35,
+     "bytes": 5,
+     "direct_sum_bits": 39,
+     "q": 8
+    },
+    {
+     "bits": 51,
+     "bytes": 7,
+     "direct_sum_bits": 63,
+     "q": 16
+    },
+    {
+     "bits": 83,
+     "bytes": 11,
+     "direct_sum_bits": 111,
+     "q": 32
+    },
+    {
+     "bits": 147,
+     "bytes": 19,
+     "direct_sum_bits": 207,
+     "q": 64
+    },
+    {
+     "bits": 275,
+     "bytes": 35,
+     "direct_sum_bits": 399,
+     "q": 128
+    },
+    {
+     "bits": 531,
+     "bytes": 67,
+     "direct_sum_bits": 783,
+     "q": 256
+    }
+   ]
+  },
+  {
+   "dim": 4,
+   "levels": [
+    {
+     "bits": 46,
+     "bytes": 6,
+     "direct_sum_bits": 52,
+     "q": 8
+    },
+    {
+     "bits": 66,
+     "bytes": 9,
+     "direct_sum_bits": 84,
+     "q": 16
+    },
+    {
+     "bits": 106,
+     "bytes": 14,
+     "direct_sum_bits": 148,
+     "q": 32
+    },
+    {
+     "bits": 186,
+     "bytes": 24,
+     "direct_sum_bits": 276,
+     "q": 64
+    },
+    {
+     "bits": 346,
+     "bytes": 44,
+     "direct_sum_bits": 532,
+     "q": 128
+    },
+    {
+     "bits": 666,
+     "bytes": 84,
+     "direct_sum_bits": 1044,
+     "q": 256
+    }
+   ]
+  },
+  {
+   "dim": 5,
+   "levels": [
+    {
+     "bits": 58,
+     "bytes": 8,
+     "direct_sum_bits": 70,
+     "q": 8
+    },
+    {
+     "bits": 82,
+     "bytes": 11,
+     "direct_sum_bits": 110,
+     "q": 16
+    },
+    {
+     "bits": 130,
+     "bytes": 17,
+     "direct_sum_bits": 190,
+     "q": 32
+    },
+    {
+     "bits": 226,
+     "bytes": 29,
+     "direct_sum_bits": 350,
+     "q": 64
+    },
+    {
+     "bits": 418,
+     "bytes": 53,
+     "direct_sum_bits": 670,
+     "q": 128
+    },
+    {
+     "bits": 802,
+     "bytes": 101,
+     "direct_sum_bits": 1310,
+     "q": 256
+    }
+   ]
+  }
+ ],
+ "digest": "696bd0c04fa4b129f110c0b82f70a68160e76367a39c020e1949077aae456e03",
+ "largest_squared_ratio": "1",
+ "trials": {
+  "axial": 880,
+  "ball": 1,
+  "ball_only": 1,
+  "frontier": 2400,
+  "lens": 36158,
+  "planar": 33930,
+  "plane": 8852,
+  "separate_errors": 2400,
+  "switch": 5400
+ }
+}
