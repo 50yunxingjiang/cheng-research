@@ -8,6 +8,14 @@
 
 有些问题多看一条记录就能决定。有些问题，即使两个评阅者都给出了相同答案，仍要回过头看他们受托判断的究竟是什么。各篇研究稿中，数学结论附条件和证明，模型试验说明样本取自哪里、哪些解释仍不能排除。
 
+## 08　有限记忆下近期排除窗口的最优检验
+
+[中文论文](papers/zh/08-recent-exclusion.pdf)　[英文论文](papers/en/08-recent-exclusion.pdf)　[复算程序](checks/08-recent-exclusion/)
+
+抽到一张牌，立刻放回去，或扣住一段时间才放回。只在最后猜一次，用给定的记忆最多能辨别到什么程度？本文给出误报率受限时的检出率、辨别优势和不同阶数的 Rényi 散度的渐近最优值。总时长不设上限，时钟免费，适用的增长条件见各定理。
+
+一个罕见事件的例子说明，程序只记号码分组，就能保住几乎全部的辨别优势，但如果真有报警，多数却是同组的两个不同号码。
+
 ## 07　单遍读取中恢复重复号码及其位置的记忆成本
 
 [中文论文](papers/zh/07-read-once.pdf)　[英文论文](papers/en/07-read-once.pdf)　[Lean 证明与精确计数](checks/07-read-once/)　[英文预印本](https://www.alphaxiv.org/abs/2612.repeated-labels-locations-streaming-memory)

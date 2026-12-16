@@ -8,6 +8,14 @@ Research correspondence goes to **Miles Yun** at [50yunxingjiang@gmail.com](mail
 
 What can you decide before you have checked everything? Sometimes an extra observation settles the question. Sometimes the question itself measures the wrong thing. These papers study both situations using exact bounds, finite constructions and controlled model experiments.
 
+## 08 · Sharp memory bounds for testing a recent exclusion window in a random stream
+
+[English manuscript](papers/en/08-recent-exclusion.pdf) · [中文论文](papers/zh/08-recent-exclusion.pdf) · [Finite checks](checks/08-recent-exclusion/)
+
+One source immediately replaces each label. The other keeps its last few draws out of circulation. A reader must decide which source produced a stream. The paper gives sharp asymptotic bounds for detection at a specified false-alarm level, for the best testing advantage, and for terminal Rényi divergence at increasing orders. The model allows arbitrary stream lengths with a known clock. The precision claims require the growth conditions stated in each theorem.
+
+In a rare-event example, a reader can retain essentially all the available testing advantage even though most of its alarms arise from two different labels falling into the same group.
+
 ## 07 · The memory cost of recovering repeated labels and their locations
 
 [English manuscript](papers/en/07-read-once.pdf) · [中文论文](papers/zh/07-read-once.pdf) · [Lean proofs and exact checks](checks/07-read-once/) · [alphaXiv AI Track](https://www.alphaxiv.org/abs/2612.repeated-labels-locations-streaming-memory)
