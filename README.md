@@ -8,6 +8,14 @@ Research correspondence goes to **Miles Yun** at [50yunxingjiang@gmail.com](mail
 
 What can you decide before you have checked everything? Sometimes an extra observation settles the question. Sometimes the question itself measures the wrong thing. These papers study both situations using exact bounds, finite constructions and controlled model experiments.
 
+## 09 · Memory for testing action feedback in unknown reference frames
+
+[English manuscript](papers/en/09-action-memory.pdf) · [中文论文](papers/zh/09-action-memory.pdf) · [Finite checks and six-device reader](checks/09-action-memory/)
+
+Two actions are reported in the same unknown frame. What must an observer retain after the first reply to recognize genuine feedback while controlling the acceptance of every fixed replay?
+
+For the six faces of a cube, the exact optimum requires nine states. With eight, an observer accepting all genuine feedback must accept some replay at least half the time. For many devices, a vanishing relative increase in the permitted error can save a positive fraction of memory. The manuscript gives rate formulas for transitive finite group actions, an accuracy curve for uniform relations and an executable 19-bit construction.
+
 ## 08 · Sharp memory bounds for testing a recent exclusion window in a random stream
 
 [English manuscript](papers/en/08-recent-exclusion.pdf) · [中文论文](papers/zh/08-recent-exclusion.pdf) · [Finite checks](checks/08-recent-exclusion/) · [alphaXiv AI Track](https://www.alphaxiv.org/abs/2612.memory-bounds-exclusion-window-testing)
