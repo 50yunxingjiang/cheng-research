@@ -1,0 +1,50 @@
+{
+  "version": "Lean (version 4.23.0, x86_64-w64-windows-gnu, commit 50aaf682e9b74ab92880292a25c68baa1cc81c87, Release)",
+  "files": {
+    "ExactTriple.lean": {
+      "sha256": "c4bef4d2ab78f9b9f5dbb31059a14a3f30d39ae51e83ca712ddc1689a75df066",
+      "lines": 920,
+      "imports": [
+        "Mathlib.Data.Fintype.BigOperators",
+        "Mathlib.Data.Fintype.Pi",
+        "Mathlib.Algebra.BigOperators.Fin",
+        "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.Positivity",
+        "Mathlib.Tactic.Ring"
+      ],
+      "passed": {
+        "Recall.Sharp.tradeoff_schedule": true,
+        "Recall.Sharp.law": true,
+        "Recall.Sharp.mixture": true,
+        "Recall.Sharp.half": true
+      },
+      "stdout": "'Recall.Sharp.tradeoff_schedule' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Recall.Sharp.law' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Recall.Sharp.mixture' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Recall.Sharp.half' depends on axioms: [propext, Classical.choice, Quot.sound]\nRecall.Sharp.half {n T : ℕ} {σ : Type} [Fintype σ] (hn : 3 ≤ n) (s : Recall.Schedule n T σ)\n  (q : 1 / 2 ≤ Recall.Sharp.probability s) :\n  (Real.log ↑n - 2) * ↑n ^ 2 + 2 * ↑n ≤ (↑T ^ 2 - ↑T) * Real.log ↑(Fintype.card σ) ∧ (↑n - 2) * ↑n ≤ (↑T ^ 2 - ↑T) * ↑T\ndef Recall.Schedule.success : {n T : ℕ} → {σ : Type} → Recall.Schedule n T σ → Recall.Tape n → Prop :=\nfun {n T} {σ} s x =>\n  match s.result x with\n  | (a, b, c) => a ≠ b ∧ b ≠ c ∧ a ≠ c ∧ x a = x b ∧ x b = x c"
+    },
+    "UniformTriple.lean": {
+      "sha256": "bd59dfb6d8c2eb33949fce8ee50e618f04f75e4985d465460d1cccb99abd99a7",
+      "lines": 897,
+      "imports": [
+        "Mathlib.Data.Fintype.BigOperators",
+        "Mathlib.Data.Fintype.Pi",
+        "Mathlib.Algebra.BigOperators.Fin",
+        "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.Positivity",
+        "Mathlib.Tactic.Ring"
+      ],
+      "passed": {
+        "Recall.finite_bound": true,
+        "Recall.randomized_bound": true,
+        "Recall.half_bound": true
+      },
+      "stdout": "'Recall.finite_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Recall.randomized_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Recall.half_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\nRecall.half_bound {n T b S : ℕ} {σ : Type} [Fintype σ] (hn : 3 ≤ n) (s : Recall.Schedule n T σ) (hb : 2 ^ b ≤ n)\n  (hw : Fintype.card σ ≤ 2 ^ S) (q : 1 / 2 ≤ Recall.probability s) :\n  (↑b - 2) * ↑n ^ 2 ≤ (↑T ^ 2 - ↑T) * (↑S + 1) ∧ (↑n - 2) * ↑n ≤ (↑T ^ 2 - ↑T) * ↑T\ndef Recall.Schedule.success : {n T : ℕ} → {σ : Type} → Recall.Schedule n T σ → Recall.Tape n → Prop :=\nfun {n T} {σ} s x =>\n  match s.result x with\n  | (a, b, c) => a ≠ b ∧ b ≠ c ∧ a ≠ c ∧ x a = x b ∧ x b = x c"
+    }
+  },
+  "flags": [
+    "-j2",
+    "-DwarningAsError=true"
+  ]
+}
