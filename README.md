@@ -10,7 +10,7 @@ What can you decide before you have checked everything? Sometimes an extra obser
 
 ## 07 · The memory cost of recovering repeated labels and their locations
 
-[English manuscript](papers/en/07-read-once.pdf) · [中文论文](papers/zh/07-read-once.pdf) · [Lean proofs and exact checks](checks/07-read-once/)
+[English manuscript](papers/en/07-read-once.pdf) · [中文论文](papers/zh/07-read-once.pdf) · [Lean proofs and exact checks](checks/07-read-once/) · [alphaXiv AI Track](https://www.alphaxiv.org/abs/2612.repeated-labels-locations-streaming-memory)
 
 After a single pass over independent uniform labels, how much memory is needed to name a repeated label? How much more does it take to report the locations? The paper gives the limiting success probability for both tasks for every fixed repeat order and every sublinear sample size. The two objectives have different effective costs per observation.
 

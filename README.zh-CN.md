@@ -10,7 +10,7 @@
 
 ## 07　单遍读取中恢复重复号码及其位置的记忆成本
 
-[中文论文](papers/zh/07-read-once.pdf)　[英文论文](papers/en/07-read-once.pdf)　[Lean 证明与精确计数](checks/07-read-once/)
+[中文论文](papers/zh/07-read-once.pdf)　[英文论文](papers/en/07-read-once.pdf)　[Lean 证明与精确计数](checks/07-read-once/)　[英文预印本](https://www.alphaxiv.org/abs/2612.repeated-labels-locations-streaming-memory)
 
 一串随机号码只能读一遍。读完要说出哪个号码重复过，或是要把它出现的几次都指出来。给同样的记忆，两问各有多大的机会答对？论文在固定重复次数、样本量相对号码总数趋于零的条件下，给出两条可达到的成功率曲线。
 
