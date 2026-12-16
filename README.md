@@ -10,7 +10,7 @@ What can you decide before you have checked everything? Sometimes an extra obser
 
 ## 11 · A square-root law for the precision cost of recovering a missing point
 
-[English manuscript](papers/en/11-spatial-memory.pdf) · [中文论文](papers/zh/11-spatial-memory.pdf) · [Readers, finite examples and four Lean files](checks/11-spatial-memory/)
+[English manuscript](papers/en/11-spatial-memory.pdf) · [中文论文](papers/zh/11-spatial-memory.pdf) · [Readers, finite examples and four Lean files](checks/11-spatial-memory/) · [alphaXiv AI Track](https://www.alphaxiv.org/abs/2612.missing-point-geometric-compression)
 
 One of several unlabelled points disappears. Each of the n surviving locations is reported again with error at most one. Even retaining the full first view leaves a worst-case uncertainty of n in a ball of radius greater than n. How many bits of the first view suffice to add at most a small amount to that error?
 

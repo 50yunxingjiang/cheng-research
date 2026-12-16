@@ -10,7 +10,7 @@
 
 ## 11　欧氏空间中单点缺失恢复的平方根律
 
-[中文论文](papers/zh/11-spatial-memory.pdf)　[英文论文](papers/en/11-spatial-memory.pdf)　[读写程序、有限算例与四份 Lean 文件](checks/11-spatial-memory/)
+[中文论文](papers/zh/11-spatial-memory.pdf)　[英文论文](papers/en/11-spatial-memory.pdf)　[读写程序、有限算例与四份 Lean 文件](checks/11-spatial-memory/)　[英文预印本](https://www.alphaxiv.org/abs/2612.missing-point-geometric-compression)
 
 一群没有编号的点里少了一个。再看一眼，剩下 n 个，每个位置最多看偏 1。在半径大于 n 的球内，就算记住了第一眼的全部细节，找回消失的点也只能保证误差不超过 n。允许再多错一点，第一眼能省下多少记忆？
 
