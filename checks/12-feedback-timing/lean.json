@@ -1,0 +1,32 @@
+{
+  "checked_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "sources": {
+    "Cubes.lean": {
+      "checked": [
+        "Cubes.mixed",
+        "Cubes.simultaneous",
+        "Cubes.aligned",
+        "Cubes.single_normalized",
+        "Cubes.uniform_normalized"
+      ],
+      "sha256": "981adaf438859407275f23f1ffdf24856ed05b22e3077d6d9ae5553697d68729"
+    },
+    "Mismatch.lean": {
+      "checked": [
+        "Mismatch.unit_root",
+        "Mismatch.separated",
+        "Mismatch.unit_pair",
+        "Mismatch.exact_row",
+        "Mismatch.mismatch",
+        "Mismatch.cubic",
+        "Mismatch.quartic"
+      ],
+      "sha256": "9890436c48ea28c293274c92cc081ca881437baa1a44c9049da397218eace2b0"
+    }
+  },
+  "version": "4.23.0"
+}
