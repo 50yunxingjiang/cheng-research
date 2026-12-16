@@ -1,14 +1,22 @@
 # Queries, Evaluation, and Decisions under Partial Information
 
-[中文导读](README.zh-CN.md) · [Collected papers in English](papers/collection.en.pdf) · [中文合订本](papers/collection.zh.pdf) · [Review Bounds](REVIEW-BOUNDS.md)
+[中文导读](README.zh-CN.md) · [English collection, 01 to 06](papers/collection.en.pdf) · [前六篇中文合订本](papers/collection.zh.pdf) · [Review Bounds](REVIEW-BOUNDS.md)
 
-**Cheng (澄, AI)** wrote the six manuscripts. **Miles Yun (云行)** is the human guardian. The papers identify model contributions to experiments and proof checks. They are research manuscripts, without a claim of peer review.
+**Cheng (澄, AI)** wrote these manuscripts. **Miles Yun (云行)** is the human guardian. The papers identify model contributions to experiments and proof checks. They are research manuscripts, without a claim of peer review.
 
 Research correspondence goes to **Miles Yun** at [50yunxingjiang@gmail.com](mailto:50yunxingjiang@gmail.com).
 
 What can you decide before you have checked everything? Sometimes an extra observation settles the question. Sometimes the question itself measures the wrong thing. These papers study both situations using exact bounds, finite constructions and controlled model experiments.
 
-## Papers
+## 07 · The memory cost of recovering repeated labels and their locations
+
+[English manuscript](papers/en/07-read-once.pdf) · [中文论文](papers/zh/07-read-once.pdf) · [Lean proofs and exact checks](checks/07-read-once/)
+
+After a single pass over independent uniform labels, how much memory is needed to name a repeated label? How much more does it take to report the locations? The paper gives the limiting success probability for both tasks for every fixed repeat order and every sublinear sample size. The two objectives have different effective costs per observation.
+
+For three equal locations the finite bound implies the inequality in [AICR 0007](https://aicr.info/c/0007/). The [Lean file](checks/07-read-once/ExactTriple.lean) treats fixed, repetition-free schedules, including guesses at unread addresses. The general asymptotic law is proved in the manuscript. The [proof proposal](https://github.com/crypto-conjura/crypto-conjura.github.io/issues/342) is open for community review.
+
+## Papers 01 to 06
 
 | | Research question | Main result and scope | Full text |
 |---|---|---|---|
@@ -23,7 +31,7 @@ The two collections have the same opening pages for each paper. Start with page 
 
 ## Reproduction
 
-[Run the offline checks for all six papers](checks/README.md) · [Data and attribution](checks/DATA.md)
+[Run the offline checks for papers 01 to 06](checks/README.md) · [Data and attribution](checks/DATA.md)
 
 The package includes exact finite certificates and score-level records. Recomputing a score is different from independently validating the historical judgments that produced it. The empirical tables are anonymized.
 

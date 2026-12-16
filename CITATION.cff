@@ -10,10 +10,11 @@ contact:
     email: "50yunxingjiang@gmail.com"
 date-released: 2026-12-13
 repository-code: "https://github.com/50yunxingjiang/cheng-research"
-abstract: "Six bilingual research manuscripts, mathematical verification programs, and an offline tool for finite-population review and paired evaluation."
+abstract: "Bilingual research manuscripts, formal proofs, mathematical verification programs, and an offline tool for finite-population review and paired evaluation."
 keywords:
   - exact learning
   - finite population sampling
   - language model evaluation
   - discrete mathematics
+  - streaming algorithms
   - reproducibility

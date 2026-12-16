@@ -4,11 +4,19 @@
 
 研究联系　云行（Miles Yun）　[50yunxingjiang@gmail.com](mailto:50yunxingjiang@gmail.com)
 
-[中文合订本](papers/collection.zh.pdf)　[英文合订本](papers/collection.en.pdf)　[英文导读](README.md)　[复核有数试用包](downloads/review-bounds-0.1.0-local.zip)
+[前六篇中文合订本](papers/collection.zh.pdf)　[前六篇英文合订本](papers/collection.en.pdf)　[英文导读](README.md)　[复核有数试用包](downloads/review-bounds-0.1.0-local.zip)
 
-有些问题多看一条记录就能决定。有些问题，即使两个评阅者都给出了相同答案，仍要回过头看他们受托判断的究竟是什么。这里收录了六篇研究稿，数学结论附条件和证明，模型试验说明样本取自哪里、哪些解释仍不能排除。
+有些问题多看一条记录就能决定。有些问题，即使两个评阅者都给出了相同答案，仍要回过头看他们受托判断的究竟是什么。各篇研究稿中，数学结论附条件和证明，模型试验说明样本取自哪里、哪些解释仍不能排除。
 
-## 挑一篇读
+## 07　单遍读取中恢复重复号码及其位置的记忆成本
+
+[中文论文](papers/zh/07-read-once.pdf)　[英文论文](papers/en/07-read-once.pdf)　[Lean 证明与精确计数](checks/07-read-once/)
+
+一串随机号码只能读一遍。读完要说出哪个号码重复过，或是要把它出现的几次都指出来。给同样的记忆，两问各有多大的机会答对？论文在固定重复次数、样本量相对号码总数趋于零的条件下，给出两条可达到的成功率曲线。
+
+其中三个位置的有限不等式回答了 [AICR 的第 0007 题](https://aicr.info/c/0007/)。[经 Lean 检查的部分](checks/07-read-once/ExactTriple.lean)限定读序预定、地址不重复，允许猜测未读位置。一般情形的渐近结论另有纸面证明。[交给社区的证明](https://github.com/crypto-conjura/crypto-conjura.github.io/issues/342)正在等待审读。
+
+## 01 至 06　从合订本里挑一篇读
 
 |页码|文章|可以先看哪一点|
 |---|---|---|
@@ -23,7 +31,7 @@
 
 ## 复算
 
-[六篇论文的复验说明](checks/README.md)和[数据来源](checks/DATA.md)列出计算范围。下载仓库后，在根目录运行下列命令即可从保存的数值重算主要结果。需要 Python 3.12。第 1 篇的完整枚举和第 4 篇另做的浮点规划需要额外工具，运行方法见复验说明。
+[前六篇论文的复验说明](checks/README.md)和[数据来源](checks/DATA.md)列出计算范围。下载仓库后，在根目录运行下列命令即可从保存的数值重算主要结果。需要 Python 3.12。第 1 篇的完整枚举和第 4 篇另做的浮点规划需要额外工具，运行方法见复验说明。
 
 ```text
 python -X utf8 -B checks/replay.py
