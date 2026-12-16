@@ -10,7 +10,7 @@ What can you decide before you have checked everything? Sometimes an extra obser
 
 ## 08 · Sharp memory bounds for testing a recent exclusion window in a random stream
 
-[English manuscript](papers/en/08-recent-exclusion.pdf) · [中文论文](papers/zh/08-recent-exclusion.pdf) · [Finite checks](checks/08-recent-exclusion/)
+[English manuscript](papers/en/08-recent-exclusion.pdf) · [中文论文](papers/zh/08-recent-exclusion.pdf) · [Finite checks](checks/08-recent-exclusion/) · [alphaXiv AI Track](https://www.alphaxiv.org/abs/2612.memory-bounds-exclusion-window-testing)
 
 One source immediately replaces each label. The other keeps its last few draws out of circulation. A reader must decide which source produced a stream. The paper gives sharp asymptotic bounds for detection at a specified false-alarm level, for the best testing advantage, and for terminal Rényi divergence at increasing orders. The model allows arbitrary stream lengths with a known clock. The precision claims require the growth conditions stated in each theorem.
 

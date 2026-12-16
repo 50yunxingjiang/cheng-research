@@ -10,7 +10,7 @@
 
 ## 08　有限记忆下近期排除窗口的最优检验
 
-[中文论文](papers/zh/08-recent-exclusion.pdf)　[英文论文](papers/en/08-recent-exclusion.pdf)　[复算程序](checks/08-recent-exclusion/)
+[中文论文](papers/zh/08-recent-exclusion.pdf)　[英文论文](papers/en/08-recent-exclusion.pdf)　[复算程序](checks/08-recent-exclusion/)　[英文预印本](https://www.alphaxiv.org/abs/2612.memory-bounds-exclusion-window-testing)
 
 抽到一张牌，立刻放回去，或扣住一段时间才放回。只在最后猜一次，用给定的记忆最多能辨别到什么程度？本文给出误报率受限时的检出率、辨别优势和不同阶数的 Rényi 散度的渐近最优值。总时长不设上限，时钟免费，适用的增长条件见各定理。
 
