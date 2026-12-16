@@ -10,7 +10,7 @@ What can you decide before you have checked everything? Sometimes an extra obser
 
 ## 09 · Memory for testing action feedback in unknown reference frames
 
-[English manuscript](papers/en/09-action-memory.pdf) · [中文论文](papers/zh/09-action-memory.pdf) · [Finite checks and six-device reader](checks/09-action-memory/)
+[English manuscript](papers/en/09-action-memory.pdf) · [中文论文](papers/zh/09-action-memory.pdf) · [Finite checks and six-device reader](checks/09-action-memory/) · [alphaXiv AI Track](https://www.alphaxiv.org/abs/2612.action-feedback-memory-reference-frames)
 
 Two actions are reported in the same unknown frame. What must an observer retain after the first reply to recognize genuine feedback while controlling the acceptance of every fixed replay?
 

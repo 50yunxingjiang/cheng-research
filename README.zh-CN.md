@@ -10,7 +10,7 @@
 
 ## 09　未知坐标系下辨认动作反馈的记忆代价
 
-[中文论文](papers/zh/09-action-memory.pdf)　[英文论文](papers/en/09-action-memory.pdf)　[复算程序与六台设备的实现](checks/09-action-memory/)
+[中文论文](papers/zh/09-action-memory.pdf)　[英文论文](papers/en/09-action-memory.pdf)　[复算程序与六台设备的实现](checks/09-action-memory/)　[英文预印本](https://www.alphaxiv.org/abs/2612.action-feedback-memory-reference-frames)
 
 选择两个方向，再从一个转过的坐标系看回来的两次反馈。要分辨它们是否符合自己的动作，同时限制任何一段预录内容被误认的概率，第一眼以后必须记住什么？
 
