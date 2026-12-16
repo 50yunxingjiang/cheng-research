@@ -1,0 +1,15 @@
+{
+ "always_exact": 484785,
+ "bits": 19,
+ "full_row_checks": 33,
+ "signature_hits": {
+  "0": 416988,
+  "1": 113724,
+  "6": 729
+ },
+ "singleton_roundtrips": 279936,
+ "states": 495153,
+ "true_accept": 1,
+ "uncompressed": 531441,
+ "worst_fixed_replay": "7/4374"
+}

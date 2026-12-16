@@ -1,0 +1,32 @@
+{
+ "reduced_sets": 26,
+ "successive_filter_counts": [
+  65780,
+  11380,
+  9684,
+  788,
+  498,
+  8,
+  0
+ ],
+ "tables": [
+  {
+   "chosen": 1,
+   "hits_each": 1,
+   "pairs": 36,
+   "states": 1
+  },
+  {
+   "chosen": 2,
+   "hits_each": 1,
+   "pairs": 36,
+   "states": 2
+  },
+  {
+   "chosen": 3,
+   "hits_each": 1,
+   "pairs": 36,
+   "states": 9
+  }
+ ]
+}
