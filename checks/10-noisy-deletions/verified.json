@@ -1,0 +1,28 @@
+{
+  "digest": "9fb40642fc7611869be410a82e149580abfd9c3eac0aafd92da97da264422603",
+  "histories": 28020,
+  "max_ratio": "1",
+  "records": 7783,
+  "routes": {
+    "collapsed": 2212,
+    "constant": 899,
+    "phase": 1767,
+    "slots": 320,
+    "sorted": 2580,
+    "translated": 5
+  },
+  "tests": {
+    "boundary": 1830,
+    "chain_histories": 1800,
+    "exact": 177,
+    "forced_histories": 960,
+    "large": 996,
+    "lattice_histories": 21060,
+    "omitted": 1667,
+    "rational_histories": 3500,
+    "several_chains": 478,
+    "sliding_histories": 700,
+    "trailing_rejected": 200,
+    "windows": 2217
+  }
+}

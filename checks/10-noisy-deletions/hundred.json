@@ -1,0 +1,17 @@
+{
+  "bits": 12,
+  "checks": {
+    "across": 3188724,
+    "decoded": 5102,
+    "within": 63801
+  },
+  "k": 50,
+  "limit": 100500000,
+  "m": 100,
+  "old_bits": 0,
+  "pairs": 3252525,
+  "range": 100500001,
+  "record_sha256": "81cb9339e60835ab8a2e61f95e428b3d0be7423e50675ed594273300538e6ccb",
+  "scale": 1000000,
+  "states": 2551
+}

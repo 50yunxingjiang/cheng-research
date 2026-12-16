@@ -1,0 +1,15 @@
+{
+  "beyond_two": 60,
+  "clique_pairs": 8709,
+  "multi_cliques": 24,
+  "multi_histories": 28740,
+  "multi_random": 5300,
+  "relay_cliques": 165,
+  "relay_pairs": 15884,
+  "single_constant": 1763,
+  "single_stairs": 356,
+  "single_total": 1308,
+  "single_two": 1873,
+  "two_compact": 283,
+  "two_long": 1590
+}

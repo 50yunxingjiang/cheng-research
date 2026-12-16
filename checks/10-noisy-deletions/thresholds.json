@@ -1,0 +1,133 @@
+{
+ "cases": [
+  {
+   "F": 17,
+   "L": 3,
+   "fall": 66,
+   "m": 3,
+   "n": 1,
+   "near": 0,
+   "omitted": 0,
+   "total": 1140
+  },
+  {
+   "F": 17,
+   "L": 4,
+   "fall": 0,
+   "m": 4,
+   "n": 1,
+   "near": 0,
+   "omitted": 0,
+   "total": 5985
+  },
+  {
+   "F": 8,
+   "L": 4,
+   "fall": 36,
+   "m": 4,
+   "n": 1,
+   "near": 1,
+   "omitted": 0,
+   "total": 495
+  },
+  {
+   "F": 11,
+   "L": 4,
+   "fall": 263,
+   "m": 4,
+   "n": 1,
+   "near": 160,
+   "omitted": 0,
+   "total": 1365
+  },
+  {
+   "F": 17,
+   "L": 3,
+   "fall": 900,
+   "m": 5,
+   "n": 2,
+   "near": 0,
+   "omitted": 0,
+   "total": 26334
+  },
+  {
+   "F": 12,
+   "L": 3,
+   "fall": 0,
+   "m": 6,
+   "n": 2,
+   "near": 1,
+   "omitted": 0,
+   "total": 18564
+  },
+  {
+   "F": 13,
+   "L": 3,
+   "fall": 28,
+   "m": 6,
+   "n": 2,
+   "near": 48,
+   "omitted": 0,
+   "total": 27132
+  },
+  {
+   "F": 17,
+   "L": 3,
+   "fall": 4938,
+   "m": 6,
+   "n": 2,
+   "near": 0,
+   "omitted": 0,
+   "total": 100947
+  },
+  {
+   "F": 16,
+   "L": 3,
+   "fall": 0,
+   "m": 5,
+   "n": 3,
+   "near": 0,
+   "omitted": 0,
+   "total": 20349
+  },
+  {
+   "F": 19,
+   "L": 2,
+   "fall": 512,
+   "m": 6,
+   "n": 4,
+   "near": 0,
+   "omitted": 96208,
+   "total": 177100
+  },
+  {
+   "F": 14,
+   "L": 1,
+   "fall": 0,
+   "m": 7,
+   "n": 5,
+   "near": 0,
+   "omitted": 88940,
+   "total": 116280
+  },
+  {
+   "F": 12,
+   "L": 1,
+   "fall": 0,
+   "m": 7,
+   "n": 6,
+   "near": 0,
+   "omitted": 41049,
+   "total": 50388
+  }
+ ],
+ "checked": 546079,
+ "declines": 6743,
+ "edge": {
+  "drop_pivots": 12536,
+  "plain_only": 4752,
+  "tests": 14480
+ },
+ "saturated": 210,
+ "small_cells_omitted": 226197
+}

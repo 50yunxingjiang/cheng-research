@@ -1,0 +1,77 @@
+{
+  "checked_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "sources": {
+    "Bags.lean": {
+      "checked": [
+        "FirstJump.Bags.Instance.first_step",
+        "FirstJump.Bags.Instance.hundred_zero",
+        "FirstJump.Bags.Instance.hundred_jump",
+        "FirstJump.Bags.Instance.ordered",
+        "FirstJump.Bags.Instance.constant_case",
+        "FirstJump.Bags.Instance.exact_count"
+      ],
+      "sha256": "35b9ad7024b362e85768ea11ae7944e2e06ef5622c79855a6f397336b6b27074"
+    },
+    "Cut.lean": {
+      "checked": [
+        "FirstJump.Conflict.last_rank",
+        "FirstJump.Conflict.stair_lt",
+        "FirstJump.Encoder.encode",
+        "FirstJump.Conflict.separates",
+        "FirstJump.diameter",
+        "FirstJump.Decoder.finite_cut",
+        "FirstJump.Decoder.central_interval",
+        "FirstJump.Decoder.monotone",
+        "FirstJump.Decoder.correct"
+      ],
+      "sha256": "8a9ba9f2d776096dc5d0c51a3642fa07a4c3539829047713b505496f913adc27"
+    },
+    "Join.lean": {
+      "checked": [
+        "FirstJump.Join.staircase_bijective",
+        "FirstJump.Join.partition_count",
+        "FirstJump.Join.history",
+        "FirstJump.Join.encode_valid",
+        "FirstJump.Join.necessary",
+        "FirstJump.Join.optimal"
+      ],
+      "sha256": "445c34bf40825ad3126ae13337442229daa08b610ec23209bda5eb61e93dc6b9"
+    },
+    "Ladder.lean": {
+      "checked": [
+        "Ladder.Params.count",
+        "Ladder.Params.row_injective",
+        "Ladder.Params.row_mono",
+        "Ladder.Params.row_bounds",
+        "Ladder.Params.pairwise_clash",
+        "Ladder.Params.lower_bound"
+      ],
+      "sha256": "1fe3e616d109e234869f50c4f54d2f80f6a1e13a2e0ad0ed02c0902233a4cea3"
+    },
+    "Sensor.lean": {
+      "checked": [
+        "FirstJump.Sensor.Model.correct",
+        "FirstJump.Sensor.Model.decode_mono",
+        "FirstJump.Sensor.Model.decode_range",
+        "FirstJump.Sensor.Model.induced_valid",
+        "FirstJump.Sensor.Model.necessary",
+        "FirstJump.Sensor.Model.optimal"
+      ],
+      "sha256": "86d566d0cf79843e1a885732fde1b6323c015fd72b2eba64f551c82f47e85c08"
+    },
+    "Uncross.lean": {
+      "checked": [
+        "Uncross.prefix_crossing",
+        "Uncross.sorted_match",
+        "Uncross.matching_iff",
+        "Uncross.three_matches_iff"
+      ],
+      "sha256": "4a15fda5eac27b950e100bbda908e901d7e25696b0c6252063512cfb5a746c32"
+    }
+  },
+  "version": "4.23.0"
+}
