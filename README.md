@@ -10,7 +10,7 @@ What can you decide before you have checked everything? Sometimes an extra obser
 
 ## 10 · Memory for recovering deleted values from noisy unordered observations
 
-[English manuscript](papers/en/10-noisy-deletions.pdf) · [中文论文](papers/zh/10-noisy-deletions.pdf) · [Six Lean proofs and executable readers](checks/10-noisy-deletions/)
+[English manuscript](papers/en/10-noisy-deletions.pdf) · [中文论文](papers/zh/10-noisy-deletions.pdf) · [Six Lean proofs and executable readers](checks/10-noisy-deletions/) · [alphaXiv AI Track](https://www.alphaxiv.org/abs/2612.memory-noisy-unordered-deletions)
 
 One hundred values are measured exactly. Fifty vanish. Each surviving value is measured again with an error of at most one. To recover the missing values in sorted order with worst-case error at most 50.25, how much of the first measurement must be retained?
 

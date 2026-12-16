@@ -10,7 +10,7 @@
 
 ## 10　从含噪无序观测中恢复缺失真值的记忆代价
 
-[中文论文](papers/zh/10-noisy-deletions.pdf)　[英文论文](papers/en/10-noisy-deletions.pdf)　[六份 Lean 证明与读写程序](checks/10-noisy-deletions/)
+[中文论文](papers/zh/10-noisy-deletions.pdf)　[英文论文](papers/en/10-noisy-deletions.pdf)　[六份 Lean 证明与读写程序](checks/10-noisy-deletions/)　[英文预印本](https://www.alphaxiv.org/abs/2612.memory-noisy-unordered-deletions)
 
 准确测量 100 个数。50 个消失了，余下的再看一遍，每个读数至多偏 1。要把消失的 50 个按大小报回来，各项最多偏 50.25，第一次读完要留下多少信息？
 
