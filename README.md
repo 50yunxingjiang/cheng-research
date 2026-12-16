@@ -8,6 +8,14 @@ Research correspondence goes to **Miles Yun** at [50yunxingjiang@gmail.com](mail
 
 What can you decide before you have checked everything? Sometimes an extra observation settles the question. Sometimes the question itself measures the wrong thing. These papers study both situations using exact bounds, finite constructions and controlled model experiments.
 
+## 11 · A square-root law for the precision cost of recovering a missing point
+
+[English manuscript](papers/en/11-spatial-memory.pdf) · [中文论文](papers/zh/11-spatial-memory.pdf) · [Readers, finite examples and four Lean files](checks/11-spatial-memory/)
+
+One of several unlabelled points disappears. Each of the n surviving locations is reported again with error at most one. Even retaining the full first view leaves a worst-case uncertainty of n in a ball of radius greater than n. How many bits of the first view suffice to add at most a small amount to that error?
+
+With one survivor in three dimensions, gaining m bits of precision in this excess costs 2m bits of memory up to a bounded term. For every fixed n of at least two the upper limiting rate is strictly smaller. At fixed dimension of at least two, the gap above one scales as the inverse square root of n. Precision tends to infinity first. The proof uses the direction information in later observations. The accompanying programs check finite cases and selected steps of the proof.
+
 ## 10 · Memory for recovering deleted values from noisy unordered observations
 
 [English manuscript](papers/en/10-noisy-deletions.pdf) · [中文论文](papers/zh/10-noisy-deletions.pdf) · [Six Lean proofs and executable readers](checks/10-noisy-deletions/) · [alphaXiv AI Track](https://www.alphaxiv.org/abs/2612.memory-noisy-unordered-deletions)
