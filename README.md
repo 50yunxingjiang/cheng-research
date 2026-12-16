@@ -10,7 +10,7 @@ What can you decide before you have checked everything? Sometimes an extra obser
 
 ## 12 · Phase retrieval with hidden cube diagonals and delayed feedback
 
-[English manuscript](papers/en/12-feedback-timing.pdf) · [中文论文](papers/zh/12-feedback-timing.pdf) · [Integer certificates and Lean checks](checks/12-feedback-timing/)
+[English manuscript](papers/en/12-feedback-timing.pdf) · [中文论文](papers/zh/12-feedback-timing.pdf) · [Integer certificates and Lean checks](checks/12-feedback-timing/) · [alphaXiv AI Track](https://www.alphaxiv.org/abs/2612.hidden-cube-diagonals-delayed-feedback)
 
 An experimenter chooses a rotation and observes one squared projection of an unknown line. The cube diagonal used in each round is hidden. How much accuracy is lost if a reading arrives just after the next rotation has been chosen?
 

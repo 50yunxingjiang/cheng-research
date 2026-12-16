@@ -10,7 +10,7 @@
 
 ## 12　立方体对角线标号未知时的相位恢复与反馈延迟
 
-[中文论文](papers/zh/12-feedback-timing.pdf)　[英文论文](papers/en/12-feedback-timing.pdf)　[整数算例与 Lean 核验](checks/12-feedback-timing/)
+[中文论文](papers/zh/12-feedback-timing.pdf)　[英文论文](papers/en/12-feedback-timing.pdf)　[整数算例与 Lean 核验](checks/12-feedback-timing/)　[英文预印本](https://www.alphaxiv.org/abs/2612.hidden-cube-diagonals-delayed-feedback)
 
 每次选一个旋转，测一条未知直线在立方体某条体对角线上的投影平方。用的是哪条对角线，读者始终不知道。若有一次读数没赶上下一次选择，后来却照样交到手里，最终精度还会受影响吗？
 
