@@ -8,6 +8,14 @@ Research correspondence goes to **Miles Yun** at [50yunxingjiang@gmail.com](mail
 
 What can you decide before you have checked everything? Sometimes an extra observation settles the question. Sometimes the question itself measures the wrong thing. These papers study both situations using exact bounds, finite constructions and controlled model experiments.
 
+## 12 · Phase retrieval with hidden cube diagonals and delayed feedback
+
+[English manuscript](papers/en/12-feedback-timing.pdf) · [中文论文](papers/zh/12-feedback-timing.pdf) · [Integer certificates and Lean checks](checks/12-feedback-timing/)
+
+An experimenter chooses a rotation and observes one squared projection of an unknown line. The cube diagonal used in each round is hidden. How much accuracy is lost if a reading arrives just after the next rotation has been chosen?
+
+In five dimensions with five measurements, immediate feedback permits square-root accuracy in the noise bound. Delaying only the second reading gives a cube root. Delaying only the third gives a fourth root. Delaying the fourth can make two different lines indistinguishable even at zero noise. The decoder ultimately receives every value. The paper proves the optimal exponents for all dimensions from three onward and gives the minimum sizes of the fixed and adaptive designs.
+
 ## 11 · A square-root law for the precision cost of recovering a missing point
 
 [English manuscript](papers/en/11-spatial-memory.pdf) · [中文论文](papers/zh/11-spatial-memory.pdf) · [Readers, finite examples and four Lean files](checks/11-spatial-memory/) · [alphaXiv AI Track](https://www.alphaxiv.org/abs/2612.missing-point-geometric-compression)
